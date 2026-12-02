@@ -151,7 +151,7 @@ export function contactThanksEmail(o: { name: string; services: string[]; messag
     ) +
     `<p style="margin:0 0 8px;font-family:${SANS};font-size:13px;color:${C.muted}">Your message</p>` +
     quote(esc(o.message.length > 600 ? o.message.slice(0, 600) + "…" : o.message)) +
-    p(`Want to talk sooner? Pick a time that suits you for a <strong>free 30-minute consultation</strong>, or message me on WhatsApp.`) +
+    p(`Want to talk sooner? Pick a time that suits you for a <strong>free 1-hour consultation</strong>, or message me on WhatsApp.`) +
     button("Book a free call", `${site.url}/book`) +
     button("WhatsApp Alisa", site.whatsappPlain, "outline") +
     steps("What happens next", [
@@ -162,7 +162,7 @@ export function contactThanksEmail(o: { name: string; services: string[]; messag
   return {
     subject: `Thank you for contacting ALISA PR, ${o.name.trim().split(/\s+/)[0]}. Alisa will reply within 1 business day`,
     html: layout({ preheader: "Your message is with Alisa. Expect a personal reply within one business day.", eyebrow: "Message received", title: "Thank you for getting in touch.", body }),
-    text: `Hi ${o.name},\n\nThank you for reaching out to ALISA PR. Your message is with Alisa personally, and she'll reply within one business day.\n\nWant to talk sooner? Book a free 30-minute call: ${site.url}/book\nWhatsApp: ${site.phone}\n\nAlisa D'Souza\nFounder & PR Consultant, ALISA PR`,
+    text: `Hi ${o.name},\n\nThank you for reaching out to ALISA PR. Your message is with Alisa personally, and she'll reply within one business day.\n\nWant to talk sooner? Book a free 1-hour call: ${site.url}/book\nWhatsApp: ${site.phone}\n\nAlisa D'Souza\nFounder & PR Consultant, ALISA PR`,
   };
 }
 
@@ -174,7 +174,7 @@ export function bookingConfirmedEmail(o: { name: string; whenLocal: string; when
       [
         ["Date & time", esc(o.whenLocal)],
         ["UAE time", o.sameZone ? "" : esc(o.whenUAE)],
-        ["Duration", "30 minutes"],
+        ["Duration", "1 hour"],
         ["Where", "Google Meet (video call)"],
         ["Topic", esc(o.service || "Free consultation")],
       ],
@@ -183,14 +183,14 @@ export function bookingConfirmedEmail(o: { name: string; whenLocal: string; when
     (o.meet ? button("Join Google Meet", o.meet) : "") +
     button("Reschedule", `mailto:${site.email}?subject=${encodeURIComponent("Reschedule my consultation")}`, "outline") +
     `<p style="margin:6px 0 0;font-family:${SANS};font-size:13px;color:${C.muted}">A Google Calendar invite has also been sent to this email address.</p>` +
-    steps("To make the most of our 30 minutes", [
+    steps("To make the most of our hour together", [
       ["Think about your goal", "Awareness, a launch, leads, reputation or entering a new market. What would success look like?"],
       ["Bring any links", "Your website, social profiles, past coverage or a deck. Anything that helps me understand your story."],
       ["Ask me anything", "Budgets, timelines, media, search, ads. I'll give you honest, practical advice."],
     ]);
   return {
     html: layout({ preheader: `Confirmed for ${o.whenLocal}. Your Google Meet link is inside.`, eyebrow: "Booking confirmed", title: "See you soon. Your call is booked.", body }),
-    text: `Hi ${o.name},\n\nYour free 30-minute consultation with Alisa D'Souza is confirmed.\n\nWhen: ${o.whenLocal}${o.sameZone ? "" : `\nUAE time: ${o.whenUAE}`}\nWhere: Google Meet${o.meet ? ` ${o.meet}` : ""}\n\nA calendar invite has also been sent to this email. Need to reschedule? Reply to this email or WhatsApp ${site.phone}.\n\nAlisa D'Souza\nFounder & PR Consultant, ALISA PR`,
+    text: `Hi ${o.name},\n\nYour free 1-hour consultation with Alisa D'Souza is confirmed.\n\nWhen: ${o.whenLocal}${o.sameZone ? "" : `\nUAE time: ${o.whenUAE}`}\nWhere: Google Meet${o.meet ? ` ${o.meet}` : ""}\n\nA calendar invite has also been sent to this email. Need to reschedule? Reply to this email or WhatsApp ${site.phone}.\n\nAlisa D'Souza\nFounder & PR Consultant, ALISA PR`,
   };
 }
 
@@ -202,7 +202,7 @@ export function bookingReceivedEmail(o: { name: string; whenLocal: string; whenU
       [
         ["Requested time", esc(o.whenLocal)],
         ["UAE time", o.sameZone ? "" : esc(o.whenUAE)],
-        ["Duration", "30 minutes"],
+        ["Duration", "1 hour"],
         ["Topic", esc(o.service || "Free consultation")],
         ["Status", `<span style="color:${C.orangeDeep}">Awaiting confirmation</span>`],
       ],

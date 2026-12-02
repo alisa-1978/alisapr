@@ -17,7 +17,7 @@ export const homeFaqs = [
   },
   {
     q: "How do I start working with ALISA PR?",
-    a: "Book a free 30-minute consultation on the website. You'll receive a Google Meet invite straight away. After the call, Alisa sends a tailored proposal with scope, timeline and fees.",
+    a: "Book a free 1-hour consultation on the website. You'll receive a Google Meet invite straight away. After the call, Alisa sends a tailored proposal with scope, timeline and fees.",
   },
   {
     q: "How much does PR cost in Dubai?",

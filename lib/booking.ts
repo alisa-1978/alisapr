@@ -4,7 +4,7 @@ export const BOOKING = {
   days: [1, 2, 3, 4, 5], // 0 = Sun … 6 = Sat (Mon–Fri)
   startHour: 10, // first slot starts 10:00 UAE
   endHour: 18, // last slot ends by 18:00 UAE
-  slotMinutes: 30, // length of each call
+  slotMinutes: 60, // length of each call (1 hour)
   minNoticeHours: 12, // earliest booking from now
   maxDaysAhead: 30, // how far ahead people can book
 };

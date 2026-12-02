@@ -31,7 +31,7 @@ export default async function ContactPage({ searchParams }: { searchParams: Prom
             </a>
             <Link href="/book" className="flex items-center gap-4 rounded-[24px] bg-orange p-6 text-white transition hover:-translate-y-0.5">
               <CalendarDays className="h-8 w-8" />
-              <div><p className="font-semibold">Book a free 30-min call</p><p className="text-sm text-white/85">Google Meet link sent instantly</p></div>
+              <div><p className="font-semibold">Book a free 1-hour call</p><p className="text-sm text-white/85">Google Meet link sent instantly</p></div>
             </Link>
             <div className="rounded-[24px] border border-line bg-white p-6">
               <ul className="space-y-4 text-[15px]">

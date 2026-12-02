@@ -9,7 +9,7 @@ import { Magnetic } from "./Magnetic";
 
 export function CTASection({
   title = <>Ready for your story to be <em className="text-peach">heard?</em></>,
-  text = "Book a free 30-minute consultation with Alisa. You'll get honest advice on what will move the needle for your brand, and a Google Meet invite straight to your inbox.",
+  text = "Book a free 1-hour consultation with Alisa. You'll get honest advice on what will move the needle for your brand, and a Google Meet invite straight to your inbox.",
 }: { title?: React.ReactNode; text?: string }) {
   return (
     <section className="container-x py-20 lg:py-28">
@@ -22,7 +22,7 @@ export function CTASection({
           <div aria-hidden className="absolute -right-10 -top-10 h-52 w-52 rounded-full border border-white/20" />
           <div className="relative grid gap-10 lg:grid-cols-[1.4fr_1fr] lg:items-end">
             <div>
-              <p className="text-xs font-semibold tracking-[0.22em] uppercase text-white/75">Free consultation · 30 minutes</p>
+              <p className="text-xs font-semibold tracking-[0.22em] uppercase text-white/75">Free consultation · 1 hour</p>
               <h2 className="mt-4 font-display text-4xl font-medium leading-[1.03] sm:text-6xl">{title}</h2>
               <p className="mt-6 max-w-xl text-lg leading-relaxed text-white/85">{text}</p>
             </div>

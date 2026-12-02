@@ -59,7 +59,7 @@ export const services: Service[] = [
       { q: "What does a PR agency in Dubai actually do?", a: "A PR agency earns media coverage and builds your reputation. That means crafting your story, writing press materials, pitching journalists, managing interviews and events, handling crises, and reporting on results. ALISA PR does all of this with Alisa personally leading strategy and media relationships." },
       { q: "How long before we see PR results?", a: "Most brands see first coverage within 4–8 weeks of launch, once messaging and press materials are ready. Reputation compounds, so the strongest results come from consistent activity over 6–12 months." },
       { q: "Do you work with brands outside the UAE?", a: "Yes. ALISA PR is headquartered in Dubai and works with brands entering or growing in the Middle East, and with regional brands reaching audiences in Europe, Asia and the Americas." },
-      { q: "Do you offer PR on retainer or per project?", a: "Both. Ongoing retainers suit brands that need steady visibility; project fees suit launches, events, announcements or crisis support. You get a clear proposal after a free 30-minute consultation." },
+      { q: "Do you offer PR on retainer or per project?", a: "Both. Ongoing retainers suit brands that need steady visibility; project fees suit launches, events, announcements or crisis support. You get a clear proposal after a free 1-hour consultation." },
     ],
     metaTitle: "PR Agency in Dubai | Media Relations & Brand PR | ALISA PR",
     metaDescription:

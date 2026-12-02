@@ -168,7 +168,7 @@ export default function AboutPage() {
         </div>
       </section>
 
-      <CTASection title={<>Tell me about <em className="text-peach">your story.</em></>} text="Book 30 minutes with me. We'll talk about your goals, your market and what will actually get your brand noticed. You'll get a Google Meet invite instantly." />
+      <CTASection title={<>Tell me about <em className="text-peach">your story.</em></>} text="Book an hour with me. We'll talk about your goals, your market and what will actually get your brand noticed. You'll get a Google Meet invite instantly." />
     </>
   );
 }

@@ -9,7 +9,7 @@ import { serviceOptions } from "@/content/services";
 
 export const metadata = pageMeta({
   title: "Book a Free PR Consultation with Alisa D'Souza | ALISA PR",
-  description: "Book a free 30-minute consultation with Alisa D'Souza. Pick a time in your timezone and get a Google Meet invite instantly.",
+  description: "Book a free 1-hour consultation with Alisa D'Souza. Pick a time in your timezone and get a Google Meet invite instantly.",
   path: "/book",
 });
 
@@ -27,7 +27,7 @@ export default async function BookPage({ searchParams }: { searchParams: Promise
         <div className="mt-10 grid gap-12 lg:grid-cols-[0.85fr_1.15fr]">
           <Reveal>
             <p className="eyebrow">Free consultation</p>
-            <h1 className="h-display mt-5 !text-5xl sm:!text-6xl">30 minutes with <em className="text-orange">Alisa.</em></h1>
+            <h1 className="h-display mt-5 !text-5xl sm:!text-6xl">An hour with <em className="text-orange">Alisa.</em></h1>
             <p className="lead mt-6">Pick a time that suits you. You&apos;ll both receive a Google Calendar invite with a Meet link straight away.</p>
             <ul className="mt-8 space-y-3">
               {["Honest advice on what will move the needle", "Ideas for media angles, channels and timing", "A tailored proposal after the call, no obligation"].map((x) => (

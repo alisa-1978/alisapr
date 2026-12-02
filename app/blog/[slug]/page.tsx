@@ -66,7 +66,7 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
           <aside className="lg:sticky lg:top-32 lg:self-start">
             <div className="rounded-[26px] bg-ink p-7 text-white">
               <p className="font-display text-2xl leading-snug">Want Alisa&apos;s advice on your brand?</p>
-              <p className="mt-3 text-sm text-white/70">30 minutes, free, with a Google Meet link sent instantly.</p>
+              <p className="mt-3 text-sm text-white/70">One hour, free, with a Google Meet link sent instantly.</p>
               <Link href="/book" className="btn-primary mt-6 w-full"><CalendarDays className="h-4 w-4" /> Book a call</Link>
             </div>
           </aside>

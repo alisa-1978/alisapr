@@ -159,7 +159,7 @@ export function BookingWidget({ days, maxDaysAhead, timezone, defaultService }: 
             {i < 2 && <span className="mx-1 h-px w-6 bg-line sm:w-10" />}
           </div>
         ))}
-        <span className="ml-auto hidden items-center gap-1.5 text-xs text-muted md:flex"><Clock className="h-3.5 w-3.5" /> 30 min · Google Meet</span>
+        <span className="ml-auto hidden items-center gap-1.5 text-xs text-muted md:flex"><Clock className="h-3.5 w-3.5" /> 1 hour · Google Meet</span>
       </div>
 
       <div className="p-6 sm:p-8">
@@ -220,7 +220,7 @@ export function BookingWidget({ days, maxDaysAhead, timezone, defaultService }: 
                 <CalendarCheck2 className="h-6 w-6 shrink-0 text-orange" />
                 <div className="text-sm">
                   <p className="font-semibold">{longDate(slot.start, visitorTz)} · {t(slot.start, visitorTz)}</p>
-                  <p className="text-muted">Your time ({tzName(visitorTz)}) · 30-minute Google Meet with Alisa D&apos;Souza{!sameTz && ` · ${t(slot.start, timezone)} UAE time`}</p>
+                  <p className="text-muted">Your time ({tzName(visitorTz)}) · 1-hour Google Meet with Alisa D&apos;Souza{!sameTz && ` · ${t(slot.start, timezone)} UAE time`}</p>
                 </div>
               </div>
               <div className="mt-6 grid gap-4 sm:grid-cols-2">
