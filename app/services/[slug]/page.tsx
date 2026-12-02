@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ArrowUpRight, CalendarDays, Check } from "lucide-react";
+import { ArrowUpRight, CalendarDays, Check, Zap } from "lucide-react";
 import { PageHero } from "@/components/PageHero";
 import { SectionHeading } from "@/components/SectionHeading";
 import { Reveal, Stagger, StaggerItem } from "@/components/Reveal";
@@ -44,7 +44,10 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
         aside={
           <div className="relative overflow-hidden rounded-[32px] bg-ink p-8 text-white">
             <div className="absolute -right-16 -top-16 h-56 w-56 rounded-full bg-orange/30 blur-3xl" />
-            <span className="relative grid h-14 w-14 place-items-center rounded-2xl bg-orange text-white"><Icon name={s.icon} className="h-7 w-7" /></span>
+            <div className="relative flex flex-wrap items-center gap-3">
+              <span className="grid h-14 w-14 place-items-center rounded-2xl bg-orange text-white"><Icon name={s.icon} className="h-7 w-7" /></span>
+              {s.highlight && <span className="inline-flex items-center gap-1.5 rounded-full bg-orange/20 px-3.5 py-1.5 text-sm font-semibold text-orange-bright ring-1 ring-orange/40"><Zap className="h-4 w-4" />{s.highlight}</span>}
+            </div>
             <p className="relative mt-6 font-display text-2xl leading-snug">{s.summary}</p>
             <ul className="relative mt-6 space-y-2 text-[15px] text-white/80">
               {s.outcomes.map((o) => <li key={o} className="flex gap-2.5"><Check className="mt-0.5 h-4 w-4 shrink-0 text-orange-bright" />{o}</li>)}

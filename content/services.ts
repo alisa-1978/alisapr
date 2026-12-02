@@ -14,6 +14,7 @@ export type Service = {
   metaTitle: string;
   metaDescription: string;
   keywords: string[];
+  highlight?: string;
   pillars?: { icon: string; title: string; tag?: string; text: string; items: string[] }[];
   stack?: { layer: string; desc: string; tech: string; color: string }[];
   why?: {
@@ -300,10 +301,12 @@ export const services: Service[] = [
     group: "growth",
     icon: "MonitorSmartphone",
     summary: "Websites, e-commerce, web apps, cloud and AI automation, built by one team across every layer.",
+    highlight: "Basic website live in 48 hours",
     headline: "Websites and web apps that perform.",
     intro:
-      "Your website is where PR, ads and search all land. We design and build fast, secure, conversion-focused websites, storefronts and custom web products, from the frontend to the cloud, with SEO, AEO and analytics built in from day one.",
+      "Your website is where PR, ads and search all land. We design and build fast, secure, conversion-focused websites, storefronts and custom web products, from the frontend to the cloud, with SEO, AEO and analytics built in from day one. Need to be online fast? We can deliver a basic website with a polished look and feel and good UI/UX within 48 hours.",
     included: [
+      "Basic website with polished UI/UX in 48 hours",
       "Brand and marketing websites",
       "E-commerce storefronts",
       "Landing pages and conversion paths",
@@ -317,7 +320,7 @@ export const services: Service[] = [
       { icon: "Code2", title: "Full-stack product engineering", text: "Web apps, portals and SaaS products built end to end: responsive frontend, Node.js APIs and a well-designed database.", items: ["React / Next.js frontends", "Node.js services & REST APIs", "Auth, payments & integrations"] },
       { icon: "Cloud", title: "AWS cloud & DevOps", text: "Production infrastructure on AWS from scratch: secure, automated and ready to scale with demand.", items: ["Infrastructure setup & IaC", "CI/CD pipelines & monitoring", "Autoscaling, CDN & cost control"] },
       { icon: "WandSparkles", title: "AI integration & automation", text: "Put AI and automation to work with assistants, smart workflows and integrations that remove manual effort.", items: ["LLM features & chat assistants", "Email, WhatsApp & CRM workflows", "Data sync across your tools"] },
-      { icon: "LayoutTemplate", title: "Websites & e-commerce", text: "Fast, trustworthy websites and storefronts designed to turn visitors into customers.", items: ["Brand & marketing websites", "E-commerce storefronts", "Landing pages & conversion paths"] },
+      { icon: "LayoutTemplate", title: "Websites & e-commerce", text: "Fast, trustworthy websites and storefronts designed to turn visitors into customers.", items: ["Basic website live in 48 hours", "Brand & marketing websites", "E-commerce storefronts & landing pages"] },
       { icon: "ChartNoAxesCombined", title: "Dashboards & analytics", text: "One shared view of orders, revenue and demand sources, so every decision is backed by data.", items: ["Revenue & order reporting", "Source attribution", "Custom admin portals"] },
       { icon: "Gauge", title: "Performance & security audits", text: "A senior review of existing products to fix what slows them down or puts them at risk.", items: ["Core Web Vitals & load speed", "Security hardening (CSP, SRI, headers)", "Architecture & cloud-cost review"] },
     ],
@@ -347,7 +350,7 @@ export const services: Service[] = [
       ],
       compare: [
         { criteria: "End-to-end ownership (UI → API → cloud)", freelancer: "Usually one layer", agency: "Split across teams", us: "One accountable team" },
-        { criteria: "Speed to first release", freelancer: "Varies", agency: "Slow, process-heavy", us: "Fast, AI-accelerated" },
+        { criteria: "Speed to first release", freelancer: "Varies", agency: "Slow, process-heavy", us: "Basic website in 48 hours" },
         { criteria: "Production-grade cloud setup", freelancer: "Often skipped", agency: "Extra cost", us: "Included from day one" },
         { criteria: "Security standards", freelancer: "Ad hoc", agency: "Depends on the team", us: "Banking-grade by default" },
         { criteria: "Direct access to a senior engineer", freelancer: "Yes", agency: "Via account managers", us: "Always" },
@@ -360,9 +363,10 @@ export const services: Service[] = [
       { title: "Deploy", text: "Automated CI/CD to production on AWS, with monitoring, backups and security in place from the start." },
       { title: "Scale", text: "Track results, remove bottlenecks and scale infrastructure as the business grows." },
     ],
-    outcomes: ["Fast, secure, mobile-first builds", "Higher enquiry and conversion rates", "SEO, AEO & analytics built in"],
+    outcomes: ["Basic website live within 48 hours", "Fast, secure, mobile-first builds", "Higher enquiry and conversion rates", "SEO, AEO & analytics built in"],
     faqs: [
-      { q: "How long does a website take?", a: "A focused brand website typically takes 3–6 weeks; e-commerce stores and custom web apps take longer depending on scope. You get a working demo every week." },
+      { q: "How long does a website take?", a: "A basic website with a polished look and feel and good UI/UX can be live within 48 hours. A fuller brand website typically takes 3–6 weeks; e-commerce stores and custom web apps take longer depending on scope. You get a working demo every week." },
+      { q: "Can you really build a website in 48 hours?", a: "Yes, for a basic website. Share your logo, brand colours, key content and images, and within 48 hours you get a responsive, professionally designed site with clear navigation, a contact form or WhatsApp button and on-page SEO basics, live on your domain. You can grow it later with more pages, e-commerce or custom features." },
       { q: "What does \"end to end\" include?", a: "Discovery, UI/UX design, frontend, Node.js backend and APIs, database design, AWS infrastructure, CI/CD, monitoring and post-launch support. You can also choose only the parts you need." },
       { q: "How does AI make delivery faster?", a: "AI helps with scaffolding, code generation, tests, documentation and reviews, while a senior engineer owns the architecture and reviews every change. You get speed without cutting corners." },
       { q: "Can you work with our existing website, code or cloud?", a: "Yes. We audit what exists, fix the highest-risk issues first (performance, security and cost) and improve step by step, without forcing a rewrite." },
@@ -372,8 +376,8 @@ export const services: Service[] = [
     ],
     metaTitle: "Website Development Dubai | Web Apps, E-commerce, AWS & AI | ALISA PR",
     metaDescription:
-      "Website and web app development in Dubai: Next.js websites, e-commerce, custom portals, AWS cloud, AI automation, dashboards and performance audits.",
-    keywords: ["website development Dubai", "web app development UAE", "ecommerce website Dubai", "Next.js developer Dubai", "AI automation UAE"],
+      "Website and web app development in Dubai: basic websites live in 48 hours, Next.js websites, e-commerce, custom portals, AWS cloud, AI automation, dashboards and performance audits.",
+    keywords: ["website development Dubai", "website in 48 hours Dubai", "web app development UAE", "ecommerce website Dubai", "Next.js developer Dubai", "AI automation UAE"],
   },
 ];
 
