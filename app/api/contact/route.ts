@@ -1,5 +1,6 @@
 import { NextResponse } from "next/server";
-import { emailTemplate, esc, mailConfigured, sendMail } from "@/lib/mail";
+import { mailConfigured, sendMail } from "@/lib/mail";
+import { button, contactThanksEmail, esc, internalEmail } from "@/lib/emails";
 import { clean, clientIp, isEmail, rateLimit } from "@/lib/rate";
 import { site } from "@/lib/site";
 
@@ -24,23 +25,34 @@ export async function POST(req: Request) {
     return NextResponse.json({ error: `Sorry, the form isn't connected yet. Please email ${site.email} or WhatsApp ${site.phone}.` }, { status: 503 });
   }
 
-  const rows = [["Name", name], ["Email", email], ["Phone", phone], ["Company", company], ["Services", services.join(", ")]].filter(([, v]) => v);
-  const table = rows.map(([k, v]) => `<tr><td style="padding:6px 12px 6px 0;color:#6e6058">${k}</td><td style="padding:6px 0"><strong>${esc(v)}</strong></td></tr>`).join("");
+  const wa = phone ? `https://wa.me/${phone.replace(/[^0-9]/g, "")}` : "";
+  const rows: [string, string][] = [
+    ["Name", esc(name)],
+    ["Email", `<a href="mailto:${esc(email)}" style="color:#b9430a">${esc(email)}</a>`],
+    ["Phone / WhatsApp", phone ? `<a href="${wa}" style="color:#b9430a">${esc(phone)}</a>` : ""],
+    ["Company", esc(company)],
+    ["Services", esc(services.join(", "))],
+  ];
 
   try {
     await sendMail({
       to: process.env.SMTP_USER || site.email,
       replyTo: email,
-      subject: `New enquiry: ${name}${company ? ` (${company})` : ""}${services.length ? ` · ${services[0]}` : ""}`,
-      text: rows.map(([k, v]) => `${k}: ${v}`).join("\n") + `\n\nMessage:\n${message}`,
-      html: emailTemplate("New website enquiry", `<table>${table}</table><p style="margin-top:20px;white-space:pre-wrap;background:#fff7f0;padding:16px;border-radius:12px">${esc(message)}</p>`),
+      subject: `[Website Enquiry] ${services.length ? services.join(", ") : "General enquiry"} | ${name}${company ? ` – ${company}` : ""}`,
+      text: `Name: ${name}\nEmail: ${email}\nPhone: ${phone}\nCompany: ${company}\nServices: ${services.join(", ")}\n\nMessage:\n${message}`,
+      html: internalEmail({
+        preheader: `${name}${company ? ` (${company})` : ""}: ${message.slice(0, 90)}`,
+        eyebrow: "New enquiry from the website",
+        title: `${esc(name.split(" ")[0])} sent you a message`,
+        actions:
+          button("Reply now", `mailto:${encodeURIComponent(email)}?subject=${encodeURIComponent("Re: your enquiry to ALISA PR")}`) +
+          (wa ? button("WhatsApp", wa, "outline") : ""),
+        rows,
+        message,
+      }),
     });
-    await sendMail({
-      to: email, replyTo: site.email,
-      subject: "Thanks for getting in touch · ALISA PR",
-      text: `Hi ${name},\n\nThank you for reaching out. Alisa will personally reply within one business day.\n\nIf it's urgent, WhatsApp ${site.phone}.\n\nALISA PR`,
-      html: emailTemplate("Thank you for reaching out", `<p>Hi ${esc(name)},</p><p>Thanks for your message. Alisa will personally get back to you within one business day.</p><p>Want to talk sooner? <a href="${site.url}/book" style="color:#ec5b13">Book a free 30-minute call</a> or WhatsApp <strong>${site.phone}</strong>.</p>`),
-    }).catch(() => {});
+    const thanks = contactThanksEmail({ name, services, message });
+    await sendMail({ to: email, replyTo: site.email, subject: thanks.subject, text: thanks.text, html: thanks.html }).catch(() => {});
     return NextResponse.json({ ok: true });
   } catch (e) {
     console.error("[contact]", e);
