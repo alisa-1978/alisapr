@@ -1,0 +1,161 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #16120f;
+  --color-ink-soft: #2a231e;
+  --color-muted: #6e6058;
+  --color-line: #ecdccf;
+  --color-cream: #fffaf5;
+  --color-sand: #f8eee5;
+  --color-peach: #ffd9bd;
+  --color-peach-soft: #fff0e5;
+  --color-orange: #ec5b13;
+  --color-orange-bright: #ff7a2e;
+  --color-orange-deep: #b9430a;
+  --color-ember: #8f2f05;
+
+  --font-display: "Fraunces Variable", "Fraunces", Georgia, serif;
+  --font-sans: "Inter Variable", "Inter", ui-sans-serif, system-ui, sans-serif;
+
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+
+  --animate-marquee: marquee var(--marquee-duration, 40s) linear infinite;
+  --animate-marquee-rev: marquee-rev var(--marquee-duration, 40s) linear infinite;
+  --animate-float: float 7s ease-in-out infinite;
+  --animate-spin-slow: spin 22s linear infinite;
+
+  @keyframes marquee {
+    from { transform: translateX(0); }
+    to { transform: translateX(-50%); }
+  }
+  @keyframes marquee-rev {
+    from { transform: translateX(-50%); }
+    to { transform: translateX(0); }
+  }
+  @keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+  }
+}
+
+@utility btn {
+  @apply relative inline-flex items-center justify-center gap-2 rounded-full px-6 py-3.5 text-[15px] font-semibold transition-all duration-300 ease-out-expo;
+}
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+    scroll-padding-top: 6rem;
+  }
+  body {
+    @apply bg-cream text-ink font-sans;
+    font-feature-settings: "ss01", "cv11";
+  }
+  ::selection {
+    background: var(--color-orange);
+    color: white;
+  }
+  h1, h2, h3 {
+    font-family: var(--font-display);
+    font-optical-sizing: auto;
+    letter-spacing: -0.02em;
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-orange);
+    outline-offset: 3px;
+    border-radius: 6px;
+  }
+}
+
+@layer components {
+  .container-x {
+    @apply mx-auto w-full max-w-[1320px] px-5 sm:px-8 lg:px-12;
+  }
+  .eyebrow {
+    @apply inline-flex items-center gap-2 text-[11px] font-semibold tracking-[0.22em] uppercase text-orange-deep;
+  }
+  .eyebrow::before {
+    content: "";
+    @apply inline-block h-px w-6 bg-orange;
+  }
+  .h-display {
+    @apply font-display text-[2.6rem] leading-[1.02] sm:text-6xl lg:text-[5.4rem] font-medium;
+  }
+  .h-section {
+    @apply font-display text-[2.1rem] leading-[1.06] sm:text-5xl lg:text-[3.6rem] font-medium;
+  }
+  .lead {
+    @apply text-lg leading-relaxed text-muted sm:text-xl;
+  }
+  .btn-primary {
+    @apply btn bg-orange text-white shadow-[0_10px_30px_-10px_rgba(236,91,19,0.7)] hover:bg-orange-deep hover:-translate-y-0.5;
+  }
+  .btn-dark {
+    @apply btn bg-ink text-white hover:bg-ink-soft hover:-translate-y-0.5;
+  }
+  .btn-ghost {
+    @apply btn border border-ink/15 bg-white/60 text-ink backdrop-blur hover:border-ink/40 hover:bg-white;
+  }
+  .btn-light {
+    @apply btn bg-white text-ink hover:bg-peach-soft hover:-translate-y-0.5;
+  }
+  .input {
+    @apply w-full rounded-xl border border-line bg-cream/60 px-4 py-3 text-[15px] text-ink outline-none transition placeholder:text-muted/60 focus:border-orange focus:bg-white focus:ring-4 focus:ring-orange/10;
+  }
+  .card {
+    @apply rounded-[28px] border border-line bg-white/80 backdrop-blur-sm;
+  }
+  .glass {
+    @apply rounded-2xl border border-white/70 bg-white/85 shadow-[0_20px_50px_-20px_rgba(70,30,10,0.35)] backdrop-blur-md;
+  }
+  .link-underline {
+    background-image: linear-gradient(currentColor, currentColor);
+    background-size: 0% 1px;
+    background-position: 0 100%;
+    background-repeat: no-repeat;
+    transition: background-size 0.4s var(--ease-out-expo);
+  }
+  .link-underline:hover {
+    background-size: 100% 1px;
+  }
+  .grain {
+    position: relative;
+  }
+  .grain::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    opacity: 0.05;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+  .prose-alisa p {
+    @apply mb-5 text-[17px] leading-[1.8] text-ink/85;
+  }
+  .prose-alisa h2 {
+    @apply mt-12 mb-4 text-3xl font-medium;
+  }
+  .prose-alisa ul {
+    @apply mb-6 space-y-3;
+  }
+  .prose-alisa li {
+    @apply relative pl-7 text-[17px] leading-[1.7] text-ink/85;
+  }
+  .prose-alisa li::before {
+    content: "";
+    @apply absolute left-0 top-[0.7em] h-2 w-2 rounded-full bg-orange;
+  }
+}
+
+.lenis.lenis-smooth { scroll-behavior: auto !important; }
+.lenis.lenis-stopped { overflow: hidden; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
