@@ -239,7 +239,7 @@ export function BookingWidget({ days, maxDaysAhead, timezone, defaultService }: 
                 </Field>
                 <input tabIndex={-1} autoComplete="off" aria-hidden className="hidden" value={form.company_website} onChange={(e) => setForm({ ...form, company_website: e.target.value })} />
               </div>
-              {error && <p className="mt-4 rounded-xl bg-red-50 p-3 text-sm text-red-700">{error} <a href={site.whatsapp} className="font-semibold underline">WhatsApp Alisa</a></p>}
+              {error && <p className="mt-4 rounded-xl bg-red-50 p-3 text-sm text-red-700">{error} <a href={site.whatsapp} className="underline"><span>Talk to <strong className="font-bold">ALISA PR</strong> on WhatsApp</span></a></p>}
               <button disabled={submitting} className="btn-primary mt-6 w-full !py-4 text-base disabled:opacity-60">
                 {submitting ? <Loader2 className="h-5 w-5 animate-spin" /> : <>Confirm booking <ArrowRight className="h-4 w-4" /></>}
               </button>

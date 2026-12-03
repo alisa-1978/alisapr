@@ -148,7 +148,7 @@ export function Header() {
 
             <div className="flex items-center gap-2">
               <Link href="/contact" className="hidden px-3 py-2 text-[15px] font-medium text-ink/80 hover:text-ink md:inline-flex">
-                Talk to Alisa
+                Talk to&nbsp;<strong className="font-bold">ALISA PR</strong>
               </Link>
               <Link href="/book" className="btn-primary hidden !py-2.5 sm:inline-flex">
                 <CalendarDays className="h-4 w-4" /> Book a call
@@ -202,7 +202,7 @@ export function Header() {
               </ul>
               <div className="mt-6 grid gap-3">
                 <Link href="/book" className="btn-primary w-full"><CalendarDays className="h-4 w-4" /> Book a free consultation</Link>
-                <a href={site.whatsapp} target="_blank" rel="noopener" className="btn-ghost w-full"><WhatsAppIcon className="h-4 w-4 text-[#25D366]" /> WhatsApp Alisa</a>
+                <a href={site.whatsapp} target="_blank" rel="noopener" className="btn-ghost w-full"><WhatsAppIcon className="h-4 w-4 text-[#25D366]" /> <span>Talk to <strong className="font-bold">ALISA PR</strong> on WhatsApp</span></a>
               </div>
               <div className="mt-6 flex gap-3">
                 <a href={site.social.instagram} target="_blank" rel="noopener" aria-label="Instagram" className="grid h-11 w-11 place-items-center rounded-full border border-line"><InstagramIcon /></a>

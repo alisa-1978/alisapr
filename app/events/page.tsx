@@ -33,7 +33,7 @@ export default function EventsPage() {
     <>
       <PageHero crumbs={[{ label: "Events", href: "/events" }]} eyebrow="Events & experiences" title={<>Moments made for <em className="text-orange">headlines.</em></>} intro="We plan every event around one question: what will the media and creators want to say about it afterwards?">
         <div className="mt-8 flex flex-wrap gap-3">
-          <Link href="/book?service=Events%20%26%20Launches" className="btn-primary">Plan an event with Alisa</Link>
+          <Link href="/book?service=Events%20%26%20Launches" className="btn-primary"><span>Talk to <strong className="font-bold">ALISA PR</strong> about your event</span></Link>
           <Link href="/services/events-launches" className="btn-ghost">Event PR service</Link>
         </div>
       </PageHero>

@@ -57,7 +57,7 @@ export function Hero() {
 
   const words = [
     { t: "Your story,", c: "" },
-    { t: "heard around", c: "italic text-orange" },
+    { t: "heard around", c: "font-semibold text-orange" },
     { t: "the world.", c: "" },
   ];
 
@@ -89,18 +89,7 @@ export function Hero() {
                   animate={{ y: 0 }}
                   transition={{ duration: 1.1, delay: 0.15 + i * 0.12, ease }}
                 >
-                  {i === 1 ? (
-                    <span className="relative inline-block">
-                      {w.t}
-                      <svg viewBox="0 0 420 24" className="absolute -bottom-[0.12em] left-0 h-[0.16em] w-full text-orange/45" preserveAspectRatio="none" aria-hidden>
-                        <motion.path
-                          d="M3 17 C 90 4, 200 4, 417 13"
-                          fill="none" stroke="currentColor" strokeWidth="6" strokeLinecap="round"
-                          initial={{ pathLength: 0 }} animate={{ pathLength: 1 }} transition={{ duration: 1.2, delay: 1, ease }}
-                        />
-                      </svg>
-                    </span>
-                  ) : w.t}
+                  {w.t}
                 </motion.span>
               </span>
             ))}
@@ -124,7 +113,7 @@ export function Hero() {
             </Magnetic>
             <Magnetic strength={0.2}>
               <Link href="/contact" className="btn-ghost !px-7 !py-4 text-base">
-                <MessageSquareText className="h-4 w-4" /> Talk to Alisa
+                <MessageSquareText className="h-4 w-4" /> <span>Talk to <strong className="font-bold">ALISA PR</strong></span>
               </Link>
             </Magnetic>
           </motion.div>
@@ -134,7 +123,7 @@ export function Hero() {
             initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.9 }}
             className="mt-5 inline-flex items-center gap-2 text-sm font-medium text-muted hover:text-ink"
           >
-            <WhatsAppIcon className="h-4 w-4 text-[#25D366]" /> Prefer WhatsApp? Message Alisa directly
+            <WhatsAppIcon className="h-4 w-4 text-[#25D366]" /> Prefer WhatsApp? <span>Talk to <strong className="font-bold text-ink">ALISA PR</strong> directly</span>
           </motion.a>
 
           <motion.dl

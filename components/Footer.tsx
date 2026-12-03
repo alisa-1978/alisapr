@@ -64,7 +64,7 @@ export function Footer() {
           </div>
 
           <div>
-            <h3 className="font-sans text-xs font-semibold tracking-[0.2em] uppercase text-white/45">Talk to Alisa</h3>
+            <h3 className="font-sans text-xs font-semibold tracking-[0.2em] uppercase text-white/45"><span>Talk to <strong className="font-bold text-white/70">ALISA PR</strong></span></h3>
             <ul className="mt-5 space-y-4 text-[15px]">
               <li><a href={site.phoneHref} className="flex items-center gap-3 hover:text-white"><Phone className="h-4 w-4 text-orange" />{site.phone}</a></li>
               <li><a href={site.whatsapp} target="_blank" rel="noopener" className="flex items-center gap-3 hover:text-white"><WhatsAppIcon className="h-4 w-4 text-orange" />WhatsApp</a></li>
