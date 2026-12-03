@@ -10,13 +10,14 @@ export default function manifest(): MetadataRoute.Manifest {
     background_color: "#fffaf5",
     theme_color: "#ec5b13",
     icons: [
+      { src: "/favicon.ico", sizes: "16x16 24x24 32x32 48x48 64x64", type: "image/x-icon" },
       { src: "/icon-192.png", sizes: "192x192", type: "image/png" },
       { src: "/icon-512.png", sizes: "512x512", type: "image/png" },
       { src: "/icon-maskable-512.png", sizes: "512x512", type: "image/png", purpose: "maskable" },
     ],
     shortcuts: [
       { name: "Book a call", url: "/book" },
-      { name: "WhatsApp Alisa", url: "https://wa.me/971507858298" },
+      { name: "Talk to ALISA PR on WhatsApp", url: "https://wa.me/971507858298" },
     ],
   };
 }
