@@ -39,7 +39,7 @@ export const organizationLd = {
     "Generative engine optimisation", "Website development", "Digital marketing",
   ],
   founder: { "@id": site.url + "/#alisa" },
-  sameAs: [site.social.linkedinCompany, site.social.facebookPage, site.social.instagram, site.social.linkedinAlisa],
+  sameAs: [site.social.instagram, site.social.facebook, site.social.x, site.social.linkedinAlisa],
   contactPoint: [{ "@type": "ContactPoint", telephone: site.phone.replace(/\s/g, ""), email: site.email, contactType: "customer service", areaServed: "Worldwide", availableLanguage: ["English"] }],
   openingHoursSpecification: [{ "@type": "OpeningHoursSpecification", dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], opens: "09:00", closes: "18:00" }],
 };
@@ -56,7 +56,7 @@ export const personLd = {
   homeLocation: { "@type": "Place", name: "Dubai, United Arab Emirates" },
   knowsAbout: ["Public relations", "Media relations", "Brand strategy", "Crisis communication", "Digital marketing"],
   award: ["PR & Marketing Recognition, Business Frontier Leadership Conclave & Awards, Dubai 2026"],
-  sameAs: [site.social.linkedinAlisa, site.social.instagram, site.social.facebookAlisa],
+  sameAs: [site.social.linkedinAlisa],
 };
 
 export const faqLd = (items: { q: string; a: string }[]) => ({

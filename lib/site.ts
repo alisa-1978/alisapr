@@ -10,24 +10,23 @@ export const site = {
   email: "alisa@alisapr.com",
   phone: "+971 50 785 8298",
   phoneHref: "tel:+971507858298",
-  whatsapp: "https://wa.me/971507858298?text=" + encodeURIComponent("Hi Alisa, I found you on alisapr.com and would like to talk about PR for my brand."),
+  whatsapp: "https://wa.me/971507858298?text=" + encodeURIComponent("Hi Alisa, I found you through alisapr.com and would like to discuss your PR and Marketing services for my brand."),
   whatsappPlain: "https://wa.me/971507858298",
   city: "Dubai",
   country: "United Arab Emirates",
   founded: "2017",
   hours: "Mon–Fri, 9:00–18:00 GST",
   social: {
-    linkedinCompany: "https://www.linkedin.com/company/alisa-pr/",
-    linkedinAlisa: "https://ae.linkedin.com/in/alisadsouza",
-    instagram: "https://www.instagram.com/alisadsouza",
-    facebookPage: "https://www.facebook.com/share/1JbXR7JQnS/",
-    facebookAlisa: "https://www.facebook.com/share/1HmeoWFHRW/",
+    linkedinAlisa: "https://www.linkedin.com/in/alisadsouza/",
+    instagram: "https://www.instagram.com/alisaprme/",
+    facebook: "https://www.facebook.com/alisaprme/",
+    x: "https://x.com/alisaprme",
   },
   stats: [
-    { value: 20, suffix: "+", label: "years in PR leadership" },
-    { value: 70, suffix: "+", label: "brands represented" },
-    { value: 5, suffix: "", label: "specialist sectors" },
-    { value: 2017, suffix: "", label: "independent since", plain: true },
+    { value: 20, suffix: "+", label: "years of PR & Marketing experience" },
+    { value: 100, suffix: "+", label: "brands represented" },
+    { value: 11, suffix: "", label: "industry sectors" },
+    { value: 2017, suffix: "", label: "ALISA PR established", plain: true },
   ],
   markets: ["UAE & GCC", "Saudi Arabia", "Europe", "Asia", "Americas"],
 } as const;
@@ -35,7 +34,7 @@ export const site = {
 export type NavItem = { label: string; href: string; children?: { label: string; href: string; desc?: string }[] };
 
 export const mainNav: NavItem[] = [
-  { label: "About Alisa", href: "/about" },
+  { label: "About ALISA PR", href: "/about" },
   { label: "Services", href: "/services" },
   { label: "Clients", href: "/client-experience" },
   {

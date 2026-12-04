@@ -184,7 +184,7 @@ export function Header() {
               <ul className="divide-y divide-line border-y border-line">
                 {[
                   { label: "Home", href: "/" },
-                  { label: "About Alisa", href: "/about" },
+                  { label: "About ALISA PR", href: "/about" },
                   { label: "Services", href: "/services" },
                   { label: "Clients & experience", href: "/client-experience" },
                   { label: "Press", href: "/press" },

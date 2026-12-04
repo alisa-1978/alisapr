@@ -4,15 +4,13 @@ import { Logo } from "./Logo";
 import { site } from "@/lib/site";
 import { services } from "@/content/services";
 import { sectors } from "@/content/sectors";
-import { FacebookIcon, InstagramIcon, LinkedInIcon, WhatsAppIcon } from "./SocialIcons";
+import { FacebookIcon, InstagramIcon, LinkedInIcon, WhatsAppIcon, XIcon } from "./SocialIcons";
 
 export const socials = [
-  { label: "LinkedIn · ALISA PR", href: site.social.linkedinCompany, Icon: LinkedInIcon },
-  { label: "Facebook · ALISA PR", href: site.social.facebookPage, Icon: FacebookIcon },
-  { label: "Instagram · Alisa D'Souza", href: site.social.instagram, Icon: InstagramIcon },
-  { label: "LinkedIn · Alisa D'Souza", href: site.social.linkedinAlisa, Icon: LinkedInIcon },
-  { label: "Facebook · Alisa D'Souza", href: site.social.facebookAlisa, Icon: FacebookIcon },
-  { label: "WhatsApp", href: site.whatsapp, Icon: WhatsAppIcon },
+  { label: "LinkedIn · Alisa D'Souza", handle: "Alisa D'Souza", href: site.social.linkedinAlisa, Icon: LinkedInIcon },
+  { label: "Instagram · ALISA PR", handle: "@alisaprme", href: site.social.instagram, Icon: InstagramIcon },
+  { label: "Facebook · ALISA PR", handle: "ALISA PR", href: site.social.facebook, Icon: FacebookIcon },
+  { label: "X · ALISA PR", handle: "@alisaprme", href: site.social.x, Icon: XIcon },
 ];
 
 export function Footer() {
@@ -49,7 +47,7 @@ export function Footer() {
             <h3 className="font-sans text-xs font-semibold tracking-[0.2em] uppercase text-white/45">Explore</h3>
             <ul className="mt-5 space-y-2.5 text-[15px]">
               {[
-                ["About Alisa", "/about"], ["Client experience", "/client-experience"], ["Press", "/press"], ["Events", "/events"],
+                ["About ALISA PR", "/about"], ["Client experience", "/client-experience"], ["Press", "/press"], ["Events", "/events"],
                 ["Blog", "/blog"], ["Contact", "/contact"], ["Book a call", "/book"],
               ].map(([l, h]) => (
                 <li key={h}><Link className="link-underline hover:text-white" href={h}>{l}</Link></li>

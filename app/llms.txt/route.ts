@@ -37,7 +37,7 @@ ${press.map((p) => `- ${p.title} (${p.outlet})${p.url ? `: ${p.url}` : ""}`).joi
 ${posts.map((p) => `- [${p.title}](${site.url}/blog/${p.slug}): ${p.answer}`).join("\n")}
 
 ## Pages
-- [About Alisa D'Souza](${site.url}/about)
+- [About ALISA PR and Alisa D'Souza](${site.url}/about)
 - [Clients & client experience](${site.url}/client-experience)
 - [Press](${site.url}/press)
 - [Events](${site.url}/events)

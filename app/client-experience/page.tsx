@@ -12,7 +12,7 @@ import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta({
   title: "Clients & Client Experience | Brands Represented by ALISA PR",
-  description: "Samsung, Huawei, Herman Miller, Collinson, Burjeel, Arab Fashion Week and 70+ more brands. See who ALISA PR works with and what it's like to work with Alisa.",
+  description: "Samsung, Huawei, Herman Miller, Collinson, Burjeel, Arab Fashion Week and 100+ brands. See who ALISA PR works with and what it's like to work with Alisa.",
   path: "/client-experience",
 });
 
@@ -26,7 +26,7 @@ const journey = [
 export default function ClientsPage() {
   return (
     <>
-      <PageHero crumbs={[{ label: "Client experience", href: "/client-experience" }]} eyebrow="Clients & experience" title={<>70+ brands. <em className="text-orange">One trusted voice.</em></>} intro="From global electronics leaders and hospital groups to Dubai's favourite restaurants and fashion weeks, here's who has trusted ALISA PR with their story." />
+      <PageHero crumbs={[{ label: "Client experience", href: "/client-experience" }]} eyebrow="Clients & experience" title={<>100+ brands. <em className="text-orange">One trusted voice.</em></>} intro="From global electronics leaders and hospital groups to Dubai's favourite restaurants and fashion weeks, here's who has trusted ALISA PR with their story." />
 
       <section className="pb-20">
         <div className="container-x">

@@ -123,7 +123,7 @@ export function layout({ preheader, eyebrow, title, body, sign = true }: { prehe
           <p style="margin:0;font-family:${SERIF};font-size:18px;color:#ffffff">Your story, <em style="color:#ff9a5c">heard around the world.</em></p>
           <p style="margin:14px 0 0;font-family:${SANS};font-size:13px;line-height:1.9;color:#cbbfb6">
             ${link("WhatsApp " + site.phone, site.whatsappPlain)} &nbsp;·&nbsp; ${link(site.email, "mailto:" + site.email)}<br>
-            ${link("LinkedIn", site.social.linkedinCompany)} &nbsp;·&nbsp; ${link("Instagram", site.social.instagram)} &nbsp;·&nbsp; ${link("alisapr.com", site.url)}
+            ${link("LinkedIn", site.social.linkedinAlisa)} &nbsp;·&nbsp; ${link("Instagram", site.social.instagram)} &nbsp;·&nbsp; ${link("alisapr.com", site.url)}
           </p>
           <p style="margin:16px 0 0;font-family:${SANS};font-size:11px;color:#8a7d74">${site.legalName} · Dubai, United Arab Emirates</p>
         </td></tr>

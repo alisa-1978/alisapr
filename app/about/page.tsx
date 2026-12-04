@@ -1,28 +1,29 @@
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowUpRight, CalendarDays, Mail, Quote } from "lucide-react";
+import { ArrowUpRight, CalendarDays, Mail, MessageSquareText, Quote } from "lucide-react";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { SectionHeading } from "@/components/SectionHeading";
 import { Reveal, Stagger, StaggerItem } from "@/components/Reveal";
 import { CTASection } from "@/components/CTASection";
 import { Counter } from "@/components/Counter";
-import { FacebookIcon, InstagramIcon, LinkedInIcon, WhatsAppIcon } from "@/components/SocialIcons";
+import { WhatsAppIcon } from "@/components/SocialIcons";
+import { socials } from "@/components/Footer";
 import { pageMeta } from "@/lib/seo";
 import { site } from "@/lib/site";
 
 export const metadata = pageMeta({
-  title: "About Alisa D'Souza | Founder of ALISA PR, Dubai",
+  title: "About ALISA PR | Alisa D'Souza, PR & Marketing Consultant, Dubai",
   description:
-    "Meet Alisa D'Souza, founder of ALISA PR. 20 years in public relations across multinational, regional and local brands, leading every client personally from Dubai.",
+    "ALISA PR is an independent PR and marketing consultancy established in Dubai in 2017 by Alisa D'Souza, with 20+ years of experience across 100+ brands and 11 industry sectors.",
   path: "/about",
 });
 
 const timeline = [
-  { y: "Dubai roots", t: "Raised in Dubai", d: "Growing up in the city gave Alisa an instinct for its cultures, its media and the way stories travel across the region." },
-  { y: "20 years", t: "PR leadership", d: "Two decades of hands-on PR for multinational, regional and local brands across healthcare, technology, lifestyle, finance and corporate sectors." },
-  { y: "2017", t: "ALISA PR founded", d: "An independent consultancy built on one promise: senior expertise and personal attention for every client." },
-  { y: "Mandates", t: "Brands that chose Alisa", d: "From Arab Fashion Week to global grooming, F&B and technology brands, appointments covered across regional marketing media." },
-  { y: "2026", t: "Recognised", d: "PR & Marketing Recognition at the Business Frontier Leadership Conclave & Awards in Dubai." },
+  { y: "Dubai roots", t: "Raised in Dubai", d: "A lifelong connection to Dubai, with an instinctive understanding of its cultures, media and regional landscape." },
+  { y: "20+ years", t: "20+ Years of PR & Marketing Experience", d: "Building brands and shaping communications across multinational, regional and local businesses and industries." },
+  { y: "2017", t: "ALISA PR Founded in 2017", d: "An independent consultancy built on senior expertise, a personal approach and direct client relationships." },
+  { y: "Clients", t: "Brands That Chose ALISA PR", d: "From global names such as Samsung, Huawei, MillerKnoll, Herman Miller, Collinson, Priority Pass and TCL to regional leaders including Arab Fashion Week, Burjeel, VPS Healthcare, YouGotaGift, Whish Money, Loylogic, Meridian Grooming and Sumo Sushi & Bento." },
+  { y: "2026", t: "Industry Recognition in 2026", d: "Recognised for PR & Marketing at the Business Frontier Leadership Conclave & Awards in Dubai." },
 ];
 
 const beliefs = [
@@ -32,14 +33,6 @@ const beliefs = [
   { t: "PR and digital are one conversation.", d: "Coverage, social, search and AI answers should all tell the same story. When they do, growth follows." },
 ];
 
-const connect = [
-  { label: "Instagram", handle: "@alisadsouza", href: site.social.instagram, Icon: InstagramIcon },
-  { label: "LinkedIn", handle: "Alisa D'Souza", href: site.social.linkedinAlisa, Icon: LinkedInIcon },
-  { label: "LinkedIn", handle: "ALISA PR company page", href: site.social.linkedinCompany, Icon: LinkedInIcon },
-  { label: "Facebook", handle: "Alisa D'Souza", href: site.social.facebookAlisa, Icon: FacebookIcon },
-  { label: "Facebook", handle: "ALISA PR", href: site.social.facebookPage, Icon: FacebookIcon },
-  { label: "WhatsApp", handle: site.phone, href: site.whatsapp, Icon: WhatsAppIcon },
-];
 
 export default function AboutPage() {
   return (
@@ -47,17 +40,21 @@ export default function AboutPage() {
       <section className="relative overflow-hidden pb-20 pt-32 sm:pt-40">
         <div className="pointer-events-none absolute -right-40 -top-32 h-[640px] w-[640px] rounded-full bg-peach/70 blur-[120px]" />
         <div className="container-x relative">
-          <Breadcrumbs items={[{ label: "About Alisa", href: "/about" }]} />
+          <Breadcrumbs items={[{ label: "About ALISA PR", href: "/about" }]} />
           <div className="mt-10 grid items-center gap-14 lg:grid-cols-[1.1fr_0.9fr]">
             <Reveal>
-              <p className="eyebrow">Founder · PR & marketing consultant</p>
+              <p className="eyebrow">Founder · PR & Marketing Consultant</p>
               <h1 className="h-display mt-5">Hi, I&apos;m Alisa. <em className="text-orange">I tell stories</em> that build brands.</h1>
-              <p className="lead mt-7 max-w-2xl">
-                For twenty years I&apos;ve helped brands evolve, promote and protect their reputation, from Dubai&apos;s newest restaurants to global technology and healthcare leaders. When you work with ALISA PR, you work with me.
-              </p>
+              <div className="mt-7 max-w-2xl space-y-4 text-[17px] leading-relaxed text-muted">
+                <p className="lead !text-ink/80">For over 20 years, I&apos;ve helped brands build visibility, evolve, connect with audiences and protect their reputations. From emerging businesses and ambitious entrepreneurs to established regional and international brands, my experience spans a diverse range of industries and markets.</p>
+                <p>Established in Dubai in 2017, <strong className="font-semibold text-ink">ALISA PR</strong> is an independent consultancy built around hands-on expertise, strategic thinking and established media relationships.</p>
+                <p>When you work with <strong className="font-semibold text-ink">ALISA PR</strong>, you work directly with me, supported by specialist talent brought in to meet your needs.</p>
+                <p>At the heart of it all is experience, insight and an understanding of what makes communication work.</p>
+              </div>
               <div className="mt-9 flex flex-wrap gap-3">
-                <Link href="/book" className="btn-primary"><CalendarDays className="h-4 w-4" /> Book a call with me</Link>
-                <a href={site.whatsapp} target="_blank" rel="noopener" className="btn-ghost"><WhatsAppIcon className="h-4 w-4 text-[#25D366]" /> WhatsApp me</a>
+                <Link href="/book" className="btn-primary"><CalendarDays className="h-4 w-4" /> Book a Call</Link>
+                <a href={site.whatsapp} target="_blank" rel="noopener" className="btn-ghost"><WhatsAppIcon className="h-4 w-4 text-[#25D366]" /> WhatsApp Me</a>
+                <Link href="/contact" className="btn-ghost"><MessageSquareText className="h-4 w-4" /> <span>Talk to <strong className="font-bold">ALISA PR</strong></span></Link>
               </div>
               <dl className="mt-12 grid max-w-xl grid-cols-2 gap-6 border-t border-ink/10 pt-8 sm:grid-cols-4">
                 {site.stats.map((s) => (
@@ -74,7 +71,7 @@ export default function AboutPage() {
               </div>
               <div className="glass absolute -bottom-6 left-0 max-w-[260px] p-5 sm:-left-6">
                 <Quote className="h-6 w-6 text-orange" />
-                <p className="mt-2 font-display text-lg leading-snug">Every brand deserves a global stage.</p>
+                <p className="mt-2 font-display text-lg leading-snug">Your brand. Your voice. Your influence.</p>
               </div>
             </Reveal>
           </div>
@@ -86,9 +83,12 @@ export default function AboutPage() {
           <div className="lg:sticky lg:top-32 lg:self-start">
             <SectionHeading eyebrow="My story" title={<>From Dubai, <em className="text-orange">for the world.</em></>} />
             <Reveal delay={0.1}>
-              <p className="mt-6 text-[17px] leading-relaxed text-muted">
-                I bring a blend of professionalism, strategic perspective, hard-core PR operations, extensive knowledge of the region&apos;s media industry, client relationship management, creativity and team leadership. I believe brand communication should be built on strategic ideas that connect to your audience, and I understand the power of storytelling to build credibility, create transparency and spread your message across the stakeholder universe.
-              </p>
+              <div className="mt-6 space-y-4 text-[17px] leading-relaxed text-muted">
+                <p>With over 20 years of experience in PR, Marketing and Brand Strategy, I bring together hands-on expertise, an in-depth understanding of the UAE and GCC markets, and an international network and perspective to deliver communications and brand-building initiatives across the Middle East, Asia, Europe, the US and Africa.</p>
+                <p>I help businesses build visibility, strengthen credibility and create connections that open doors across markets and borders.</p>
+                <p>I believe effective communication goes beyond being seen. It&apos;s about understanding your audience, finding the right story, building relationships and creating credibility that lasts, wherever in the world your brand operates.</p>
+                <p>From shaping brand narratives and managing media relationships to developing integrated communication strategies that make an impact, my approach combines regional insight, global perspective, creativity and execution.</p>
+              </div>
             </Reveal>
           </div>
           <ol className="relative border-l border-line pl-8 sm:pl-12">
@@ -106,32 +106,13 @@ export default function AboutPage() {
         </div>
       </section>
 
-      <section className="relative overflow-hidden bg-ink py-20 text-white lg:py-28">
-        <Image src="/images/dubai-burj-golden-hour.webp" alt="" fill sizes="100vw" className="object-cover opacity-20" />
-        <div className="absolute inset-0 bg-gradient-to-r from-ink via-ink/85 to-ink/60" />
-        <div className="container-x relative">
-          <SectionHeading light eyebrow="My thoughts" title={<>What I <em className="text-orange-bright">believe</em> about PR.</>} />
-          <Stagger className="mt-12 grid gap-5 md:grid-cols-2">
-            {beliefs.map((b) => (
-              <StaggerItem key={b.t}>
-                <div className="h-full rounded-[26px] border border-white/10 bg-white/[0.05] p-8 backdrop-blur">
-                  <Quote className="h-7 w-7 text-orange-bright" strokeWidth={1.4} />
-                  <h3 className="mt-5 text-2xl font-medium leading-snug">{b.t}</h3>
-                  <p className="mt-3 text-[16px] leading-relaxed text-white/70">{b.d}</p>
-                </div>
-              </StaggerItem>
-            ))}
-          </Stagger>
-        </div>
-      </section>
-
       <section className="py-20 lg:py-28">
         <div className="container-x">
-          <SectionHeading align="center" eyebrow="Our values" title="Truth. Trust. Transparency." intro="Three words that have guided ALISA PR since day one." />
+          <SectionHeading align="center" eyebrow="Our values" title={<>Your name should open doors.<br className="hidden sm:block" /> <span className="text-orange">Build a reputation that does the talking.</span></>} intro="Truth. Trust. Transparency." />
           <Stagger className="mt-12 grid gap-5 md:grid-cols-3">
             {[
-              ["Truth", "We tell stories that are accurate and honest, because credibility is the only currency in media."],
-              ["Trust", "Journalists, partners and clients rely on our word. We protect that relationship carefully."],
+              ["Truth", "We tell stories that are accurate, honest and meaningful, because credibility is the foundation of good communications."],
+              ["Trust", "Journalists, partners and clients rely on our word. We value those relationships and protect them carefully."],
               ["Transparency", "Clear plans, honest advice and reporting you can see. No smoke, no mirrors."],
             ].map(([t, d], i) => (
               <StaggerItem key={t}>
@@ -146,20 +127,39 @@ export default function AboutPage() {
         </div>
       </section>
 
+      <section className="relative overflow-hidden bg-ink py-20 text-white lg:py-28">
+        <Image src="/images/dubai-burj-golden-hour.webp" alt="" fill sizes="100vw" className="object-cover opacity-20" />
+        <div className="absolute inset-0 bg-gradient-to-r from-ink via-ink/85 to-ink/60" />
+        <div className="container-x relative">
+          <SectionHeading light eyebrow="My thoughts" title="What I believe about PR." />
+          <Stagger className="mt-12 grid gap-5 md:grid-cols-2">
+            {beliefs.map((b) => (
+              <StaggerItem key={b.t}>
+                <div className="h-full rounded-[26px] border border-white/10 bg-white/[0.05] p-8 backdrop-blur">
+                  <Quote className="h-7 w-7 text-orange-bright" strokeWidth={1.4} />
+                  <h3 className="mt-5 text-2xl font-medium leading-snug">{b.t}</h3>
+                  <p className="mt-3 text-[16px] leading-relaxed text-white/70">{b.d}</p>
+                </div>
+              </StaggerItem>
+            ))}
+          </Stagger>
+        </div>
+      </section>
+
       <section className="bg-sand/60 py-20 lg:py-28" id="connect">
         <div className="container-x grid gap-12 lg:grid-cols-[0.8fr_1.2fr]">
           <div>
-            <SectionHeading eyebrow="Connect with me" title={<>Let&apos;s stay <em className="text-orange">in touch.</em></>} intro="I share PR thinking, client wins and life in Dubai across my channels. Follow along, or say hello directly." />
+            <SectionHeading eyebrow="Connect with me" title={<>Let&apos;s stay <em className="text-orange">in touch.</em></>} intro="I share thoughts on PR, Marketing and Brand Strategy, client work, industry perspectives and a little life in Dubai along the way. Follow along, or get in touch directly." />
             <Reveal delay={0.1}>
               <a href={`mailto:${site.email}`} className="mt-8 inline-flex items-center gap-2 font-semibold text-orange-deep hover:underline"><Mail className="h-4 w-4" /> {site.email}</a>
             </Reveal>
           </div>
           <Stagger className="grid gap-4 sm:grid-cols-2">
-            {connect.map(({ label, handle, href, Icon }) => (
+            {socials.map(({ label, handle, href, Icon }) => (
               <StaggerItem key={href}>
                 <a href={href} target="_blank" rel="noopener" className="group flex items-center gap-4 rounded-2xl border border-line bg-white p-5 transition hover:-translate-y-0.5 hover:border-orange/40">
                   <span className="grid h-12 w-12 place-items-center rounded-xl bg-peach-soft text-orange transition group-hover:bg-orange group-hover:text-white"><Icon className="h-5 w-5" /></span>
-                  <span className="flex-1"><span className="block font-semibold">{label}</span><span className="block text-sm text-muted">{handle}</span></span>
+                  <span className="flex-1"><span className="block font-semibold">{label.split(" · ")[0]}</span><span className="block text-sm text-muted">{handle}</span></span>
                   <ArrowUpRight className="h-5 w-5 text-muted transition group-hover:text-orange" />
                 </a>
               </StaggerItem>
@@ -168,7 +168,7 @@ export default function AboutPage() {
         </div>
       </section>
 
-      <CTASection title={<>Tell me about <em className="text-peach">your story.</em></>} text="Book an hour with me. We'll talk about your goals, your market and what will actually get your brand noticed. You'll get a Google Meet invite instantly." />
+      <CTASection title={<>Tell me about <em className="text-peach">your story.</em></>} text="Book a Google Meet with me. We'll talk about your goals, your market and what will actually get your brand noticed." />
     </>
   );
 }

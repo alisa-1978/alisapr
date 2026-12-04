@@ -49,7 +49,7 @@ export default function Home() {
       {/* TRUST */}
       <section className="border-y border-line bg-white/60 py-12" aria-label="Clients">
         <div className="container-x mb-8 flex flex-col items-center justify-between gap-3 text-center sm:flex-row sm:text-left">
-          <p className="text-xs font-semibold tracking-[0.22em] uppercase text-muted">Trusted by 70+ brands across the UAE & beyond</p>
+          <p className="text-xs font-semibold tracking-[0.22em] uppercase text-muted">Trusted by 100+ brands across the UAE & beyond</p>
           <Link href="/client-experience" className="inline-flex items-center gap-1 text-sm font-semibold text-orange-deep hover:underline">
             See all clients <ArrowUpRight className="h-4 w-4" />
           </Link>
