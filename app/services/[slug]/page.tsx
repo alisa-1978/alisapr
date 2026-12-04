@@ -13,6 +13,8 @@ import { Icon } from "@/components/Icon";
 import { JsonLd } from "@/components/JsonLd";
 import { WhatsAppIcon } from "@/components/SocialIcons";
 import { StackVisual } from "@/components/StackVisual";
+import { WorkShowcase } from "@/components/WorkShowcase";
+import { webWork } from "@/content/work";
 import { Tilt } from "@/components/Tilt";
 import { getService, services } from "@/content/services";
 import { featuredClients } from "@/content/clients";
@@ -134,6 +136,8 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
           </div>
         </section>
       )}
+
+      {s.slug === "website-development" && <WorkShowcase items={webWork} />}
 
       {s.why && (
         <section className="py-20 lg:py-28" id="why-us">
