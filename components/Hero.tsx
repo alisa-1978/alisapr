@@ -123,7 +123,7 @@ export function Hero() {
             initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.9 }}
             className="mt-5 inline-flex items-center gap-2 text-sm font-medium text-muted hover:text-ink"
           >
-            <WhatsAppIcon className="h-4 w-4 text-[#25D366]" /> Prefer WhatsApp? <span>Talk to <strong className="font-bold text-ink">ALISA PR</strong> directly</span>
+            <WhatsAppIcon className="h-4 w-4 text-[#25D366]" /> Prefer WhatsApp? <span>Talk to <strong className="font-bold text-ink">ALISA PR</strong></span>
           </motion.a>
 
           <motion.dl
