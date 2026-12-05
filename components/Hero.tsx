@@ -6,7 +6,7 @@ import { motion, useMotionValue, useSpring, useTransform, useReducedMotion, useS
 import { useRef } from "react";
 import { Orbs } from "./Orbs";
 import { Magnetic } from "./Magnetic";
-import { ArrowRight, Award, Globe2, MessageSquareText } from "lucide-react";
+import { ArrowRight, Award, MessageSquareText } from "lucide-react";
 import { site } from "@/lib/site";
 import { Counter } from "./Counter";
 import { WhatsAppIcon } from "./SocialIcons";
@@ -73,14 +73,7 @@ export function Hero() {
       <div className="container-x relative grid items-center gap-14 lg:grid-cols-[1.08fr_1fr] lg:gap-8">
         {/* copy */}
         <motion.div className="relative z-10" style={reduce ? undefined : { y: copyY, opacity: copyOpacity }}>
-          <motion.div
-            initial={{ opacity: 0, y: 14 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8, ease }}
-            className="inline-flex items-center gap-2 rounded-full border border-orange/20 bg-white/70 px-4 py-2 text-[11px] font-semibold tracking-[0.18em] uppercase text-orange-deep backdrop-blur sm:text-xs"
-          >
-            <Globe2 className="h-4 w-4 shrink-0" /><span><span className="hidden sm:inline">Headquartered in </span><span className="sm:hidden">Based in </span>Dubai · Working worldwide</span>
-          </motion.div>
-
-          <h1 className="mt-7 font-display text-[3.1rem] font-medium leading-[0.98] sm:text-7xl lg:text-[5.2rem] xl:text-[5.8rem]">
+          <h1 className="font-display text-[3.1rem] font-medium leading-[0.98] sm:text-7xl lg:text-[5.2rem] xl:text-[5.8rem]">
             {words.map((w, i) => (
               <span key={w.t} className="block overflow-hidden pb-[0.14em]">
                 <motion.span
