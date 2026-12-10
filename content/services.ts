@@ -46,7 +46,7 @@ export const services: Service[] = [
       "Newsletters, press kits, website content and blogs",
       "Media and influencer outreach",
       "Strategic partnerships",
-      "Arabic and English translation",
+      "Multilingual translation",
       "Media monitoring and coverage reporting",
     ],
     approach: [
