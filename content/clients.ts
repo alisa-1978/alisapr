@@ -28,6 +28,11 @@ export const clients: Client[] = [
   c("Sumo Sushi & Bento", "sumo-sushi-bento", "consumer-lifestyle", true),
   c("GES", "ges", "corporate", true),
   c("Eureka Forbes", "eureka-forbes", "trade-technology", true),
+  c("World Aquatics Swimming Championships Beijing 26", "world-aquatics-beijing-26", "corporate"),
+  c("World Realty Congress 2026", "world-realty-congress", "business-finance"),
+  c("Employee Happiness Awards UAE 2026", "employee-happiness-awards", "corporate"),
+  c("Business Frontier Leadership Conclave & Awards", "business-frontier", "corporate"),
+  c("Hamilton Aquatics", "hamilton-aquatics", "consumer-lifestyle"),
   c("Medeor Hospital Dubai", "medeor-dubai", "healthcare"),
   c("Medeor Hospital Al Ain", "medeor-al-ain", "healthcare"),
   c("Bareen International Hospital", "bareen-hospital", "healthcare"),
@@ -45,9 +50,7 @@ export const clients: Client[] = [
   c("Reigate Grammar School", "reigate-grammar-school", "corporate"),
   c("Jumeirah International Nurseries", "jumeirah-international-nurseries", "corporate"),
   c("Royal Kids Nursery", "royal-kids-nursery", "corporate"),
-  c("Crayons Communications", "crayons", "corporate"),
   c("Eventyst Global", "eventyst", "corporate"),
-  c("PTC", "ptc", "corporate"),
   c("Middle East Fuji", "me-fuji", "trade-technology"),
   c("Meeram Technologies", "meeram", "trade-technology"),
   c("TechAccess", "techaccess", "trade-technology"),
@@ -74,11 +77,8 @@ export const clients: Client[] = [
   c("KOBEYa", "kobeya", "consumer-lifestyle"),
   c("Pahadi", "pahadi", "consumer-lifestyle"),
   c("Pet Corner", "pet-corner", "consumer-lifestyle"),
-  c("Mosaic Live", "mosaic", "consumer-lifestyle"),
-  c("360", "360", "consumer-lifestyle"),
   c("Eros Group", "eros", "consumer-lifestyle"),
   c("My Sports Academy", "my-sports-academy", "consumer-lifestyle"),
-  c("Neha Bali", "neha-bali", "consumer-lifestyle"),
 ];
 
 export const featuredClients = clients.filter((x) => x.featured);
