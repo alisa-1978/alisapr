@@ -46,12 +46,12 @@ export const clients: Client[] = [
   c("Clédor", "cledor", "real-estate"),
   c("Tranquil Developers", "tranquil-developers", "real-estate"),
   c("iBuy Real Estate", "ibuy", "real-estate"),
-  c("New System Engineering", null, "real-estate"),
-  c("Indigo Properties", null, "real-estate"),
+  c("New System Engineering", "new-system-engineering", "real-estate"),
+  c("Indigo Properties", "indigo-properties", "real-estate"),
 
   // Design & Architecture
-  c("LoveThatDesign", null, "design-architecture"),
-  c("Neocasa Interiors", null, "design-architecture"),
+  c("LoveThatDesign", "lovethatdesign", "design-architecture"),
+  c("Neocasa Interiors", "neocasa-interiors", "design-architecture"),
   c("Designer's Hub – Al Shamsi Enterprises", null, "design-architecture"),
 
   // Fintech, Blockchain & Cryptocurrency
@@ -77,7 +77,7 @@ export const clients: Client[] = [
   c("World Aquatics Swimming Championships Beijing 26", "world-aquatics-beijing-26", "sports"),
   c("Hamilton Aquatics", "hamilton-aquatics", "sports"),
   c("My Sports Academy", "my-sports-academy", "sports"),
-  c("Dubai School Games", null, "sports"),
+  c("Dubai Schools Games", "dubai-school-games", "sports"),
 
   // Consumer Electronics & Technology
   c("Eros Group", "eros", "consumer-electronics"),
@@ -139,7 +139,7 @@ export const clients: Client[] = [
   c("LifePharma", "lifepharma", "healthcare"),
   c("Life Dx", "life-dx", "healthcare"),
   c("Neck Doctor", "neck-doctor", "healthcare"),
-  c("Welcare Hospital", null, "healthcare"),
+  c("Welcare Hospital", "welcare-hospital", "healthcare"),
   c("Belhoul Speciality Hospital", null, "healthcare"),
   c("LINET Group", "linet", "healthcare"),
 
@@ -149,7 +149,7 @@ export const clients: Client[] = [
   c("Daiso Japan", "daiso", "retail"),
   c("Intercoil", "intercoil", "retail"),
   c("Arabian Centre", "arabian-centre", "retail"),
-  c("Lamcy Plaza", null, "retail"),
+  c("Lamcy Plaza", "lamcy-plaza", "retail"),
 
   // Loyalty & Rewards
   c("Loylogic", "loylogic", "loyalty-rewards"),
