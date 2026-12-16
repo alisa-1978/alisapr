@@ -69,7 +69,7 @@ export default function ClientsPage() {
                 <h3 className="text-2xl font-medium">{ind.title}</h3>
                 <Link href={`/sectors/${ind.sector}`} className="inline-flex shrink-0 items-center gap-1 text-sm font-semibold text-orange-deep hover:underline">Sector PR <ArrowUpRight className="h-4 w-4" /></Link>
               </Reveal>
-              <Stagger className="mt-5 grid grid-cols-2 gap-3 sm:grid-cols-4 lg:grid-cols-6">
+              <Stagger className="mt-5 grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-4 lg:grid-cols-5">
                 {list.map((c) => (
                   <StaggerItem key={c.name}><ClientTile client={c} /></StaggerItem>
                 ))}
