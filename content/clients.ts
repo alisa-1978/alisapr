@@ -59,7 +59,7 @@ export const clients: Client[] = [
   c("BurjX", "burjx", "fintech"),
   c("Paxful", "paxful", "fintech"),
   c("Prepay Nation", "prepay-nation", "fintech"),
-  c("TransCash", null, "fintech"),
+  c("TransCash", "transcash", "fintech"),
   c("Wall Street Exchange", null, "fintech"),
   c("Invest Bank", null, "fintech"),
 
@@ -91,7 +91,7 @@ export const clients: Client[] = [
   c("Middle East Fuji", "me-fuji", "consumer-electronics"),
   c("Meeram Technologies", "meeram", "consumer-electronics"),
   c("BIOS", "bios", "consumer-electronics"),
-  c("Metra Group", null, "consumer-electronics"),
+  c("Metra Group", "metra-group", "consumer-electronics"),
 
   // Lifestyle & Hospitality
   c("Swiss-Belhotel International", "swiss-belhotel", "lifestyle-hospitality"),
@@ -141,14 +141,14 @@ export const clients: Client[] = [
   c("Neck Doctor", "neck-doctor", "healthcare"),
   c("Welcare Hospital", null, "healthcare"),
   c("Belhoul Speciality Hospital", null, "healthcare"),
-  c("LINET Group", null, "healthcare"),
+  c("LINET Group", "linet", "healthcare"),
 
   // Retail
   c("Lals Group", "lals-group", "retail"),
   c("Carter's", "carters", "retail"),
   c("Daiso Japan", "daiso", "retail"),
   c("Intercoil", "intercoil", "retail"),
-  c("Arabian Centre", null, "retail"),
+  c("Arabian Centre", "arabian-centre", "retail"),
   c("Lamcy Plaza", null, "retail"),
 
   // Loyalty & Rewards
@@ -166,7 +166,7 @@ export const clients: Client[] = [
   // Government & Non-Profit
   c("Human Appeal International", "human-appeal-international", "government-non-profit"),
   c("Expo 2020 Singapore Pavilion", "expo-2020-singapore", "government-non-profit"),
-  c("Emirates Foundation", null, "government-non-profit"),
+  c("Emirates Foundation", "emirates-foundation", "government-non-profit"),
 
   // Awards & Industry Events
   c("Employee Happiness Awards", "employee-happiness-awards", "awards-events"),
