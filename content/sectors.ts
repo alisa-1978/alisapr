@@ -21,7 +21,7 @@ export const sectors: Sector[] = [
     intro:
       "Healthcare PR in the UAE demands accuracy, sensitivity and regulatory awareness. ALISA PR has supported leading hospital groups, specialist clinics and life-science brands with doctor profiling, health awareness campaigns and launch communications.",
     focus: ["Doctor and specialist profiling", "Hospital and clinic launches", "Health awareness days and campaigns", "Patient-story content handled with care", "Crisis and reputation readiness"],
-    services: ["public-relations", "media-training", "reputation-crisis-communication", "google-ranking-seo"],
+    services: ["public-relations", "media-training", "reputation-crisis-communication", "seo-aeo-geo-website-development"],
     metaTitle: "Healthcare PR Agency Dubai | Hospital & Clinic PR | ALISA PR",
     metaDescription: "Healthcare PR in Dubai and the UAE for hospitals, clinics, pharma and diagnostics. Doctor profiling, launches and health campaigns.",
   },
@@ -33,7 +33,7 @@ export const sectors: Sector[] = [
     intro:
       "From Arab Fashion Week to Dubai's favourite restaurants, we create the moments, media coverage and creator buzz that consumer and lifestyle brands depend on.",
     focus: ["Restaurant and venue openings", "Fashion and beauty launches", "Influencer and creator programmes", "Media tastings and experiences", "Social content and Meta ads"],
-    services: ["public-relations", "events-launches", "social-media-content", "meta-ads-performance-marketing"],
+    services: ["public-relations", "influencer-creator-marketing", "events-launches", "social-media-content"],
     metaTitle: "Lifestyle PR Agency Dubai | F&B, Fashion & Hospitality PR | ALISA PR",
     metaDescription: "Consumer and lifestyle PR in Dubai for F&B, fashion, hospitality and retail brands. Launches, influencers and media buzz.",
   },
@@ -45,7 +45,7 @@ export const sectors: Sector[] = [
     intro:
       "Financial and real-estate brands win on credibility. We place founders and executives in business media, translate complex products into clear stories, and support funding, partnership and market-entry announcements.",
     focus: ["Business and trade media relations", "Funding and partnership announcements", "Executive thought leadership", "Real-estate project launches", "Market entry into the UAE and GCC"],
-    services: ["public-relations", "media-training", "google-ranking-seo", "meta-ads-performance-marketing"],
+    services: ["public-relations", "media-training", "seo-aeo-geo-website-development", "meta-ads-performance-marketing"],
     metaTitle: "Financial PR Agency Dubai | Fintech & Real Estate PR | ALISA PR",
     metaDescription: "Business and financial PR in Dubai for fintech, loyalty, payments, investment and real-estate brands.",
   },
@@ -57,7 +57,7 @@ export const sectors: Sector[] = [
     intro:
       "We have launched devices for global electronics leaders and helped enterprise technology firms explain their value to regional media and buyers, with launch events, product reviews and executive interviews.",
     focus: ["Product launches and reviews", "Tech and trade media relations", "Enterprise case studies", "Trade show and exhibition PR", "B2B LinkedIn and search"],
-    services: ["public-relations", "events-launches", "google-ranking-seo", "website-development"],
+    services: ["public-relations", "brand-strategy-communications", "events-launches", "seo-aeo-geo-website-development"],
     metaTitle: "Technology PR Agency Dubai | Tech & B2B PR UAE | ALISA PR",
     metaDescription: "Technology and trade PR in Dubai for electronics, enterprise tech, telecoms and trade organisations.",
   },

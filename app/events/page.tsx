@@ -6,6 +6,7 @@ import { SectionHeading } from "@/components/SectionHeading";
 import { Reveal, Stagger, StaggerItem } from "@/components/Reveal";
 import { CTASection } from "@/components/CTASection";
 import { pageMeta } from "@/lib/seo";
+import { shimmer } from "@/lib/shimmer";
 
 export const metadata = pageMeta({
   title: "Events, Launches & Media Experiences in Dubai | ALISA PR",
@@ -33,7 +34,7 @@ export default function EventsPage() {
     <>
       <PageHero crumbs={[{ label: "Events", href: "/events" }]} eyebrow="Events & experiences" title={<>Moments made for <em className="text-orange">headlines.</em></>} intro="We plan every event around one question: what will the media and creators want to say about it afterwards?">
         <div className="mt-8 flex flex-wrap gap-3">
-          <Link href="/book?service=Events%20%26%20Launches" className="btn-primary"><span>Talk to <strong className="font-bold">ALISA PR</strong> about your event</span></Link>
+          <Link href="/book?service=Events%2C%20Launches%20%26%20Experiential" className="btn-primary"><span>Talk to <strong className="font-bold">ALISA PR</strong> about your event</span></Link>
           <Link href="/services/events-launches" className="btn-ghost">Event PR service</Link>
         </div>
       </PageHero>
@@ -43,9 +44,9 @@ export default function EventsPage() {
           <Stagger className="grid gap-5 md:grid-cols-3">
             {highlights.map((h) => (
               <StaggerItem key={h.t}>
-                <article className="group flex h-full flex-col overflow-hidden rounded-[28px] border border-line bg-white">
-                  <div className="relative aspect-[4/3] shrink-0 overflow-hidden">
-                    <Image src={h.img} alt={h.t} fill sizes="(max-width:768px) 100vw, 33vw" className="object-cover object-top transition-transform duration-[1.2s] ease-out-expo group-hover:scale-105" />
+                <article className="group flex h-full flex-col overflow-clip rounded-[28px] border border-line bg-white">
+                  <div className="relative aspect-[4/3] shrink-0 overflow-clip">
+                    <Image placeholder={shimmer} src={h.img} alt={h.t} fill sizes="(max-width:768px) 100vw, 33vw" className="object-cover object-top transition-transform duration-[1.2s] ease-out-expo group-hover:scale-105" />
                     <span className="absolute left-4 top-4 rounded-full bg-white/90 px-3 py-1 text-xs font-semibold">{h.tag}</span>
                   </div>
                   <div className="p-6">

@@ -9,7 +9,7 @@ export function ServiceCard({ s, index }: { s: Service; index?: number }) {
     <Tilt className="group h-full rounded-[26px]">
     <Link
       href={`/services/${s.slug}`}
-      className="group relative flex h-full flex-col overflow-hidden rounded-[26px] border border-line bg-white p-6 transition-all duration-500 ease-out-expo hover:-translate-y-1 hover:border-orange/40 hover:shadow-[0_30px_60px_-30px_rgba(236,91,19,0.45)] sm:p-7"
+      className="group relative flex h-full flex-col overflow-clip rounded-[26px] border border-line bg-white p-6 transition-all duration-500 ease-out-expo hover:-translate-y-1 hover:border-orange/40 hover:shadow-[0_30px_60px_-30px_rgba(236,91,19,0.45)] sm:p-7"
     >
       <div className="absolute -right-16 -top-16 h-40 w-40 rounded-full bg-peach/0 transition-all duration-700 group-hover:bg-peach/70" />
       <div className="relative flex items-start justify-between">

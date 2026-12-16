@@ -3,6 +3,7 @@ import { ArrowUpRight, Landmark, TrendingUp } from "lucide-react";
 import { SectionHeading } from "./SectionHeading";
 import { Stagger, StaggerItem } from "./Reveal";
 import type { WorkItem } from "@/content/work";
+import { shimmer } from "@/lib/shimmer";
 
 export function WorkShowcase({ items }: { items: WorkItem[] }) {
   const shown = items.filter((w) => w.image);
@@ -14,10 +15,10 @@ export function WorkShowcase({ items }: { items: WorkItem[] }) {
         <Stagger className="mt-12 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
           {shown.map((w) => (
             <StaggerItem key={w.name}>
-              <article className="group flex h-full flex-col overflow-hidden rounded-[28px] border border-line bg-white transition duration-500 hover:-translate-y-1 hover:border-orange/40 hover:shadow-[0_30px_60px_-35px_rgba(185,67,10,0.45)]">
-                <div className="relative aspect-[16/10] overflow-hidden bg-ink">
+              <article className="group flex h-full flex-col overflow-clip rounded-[28px] border border-line bg-white transition duration-500 hover:-translate-y-1 hover:border-orange/40 hover:shadow-[0_30px_60px_-35px_rgba(185,67,10,0.45)]">
+                <div className="relative aspect-[16/10] overflow-clip bg-ink">
                   {w.image ? (
-                    <Image src={w.image} alt={`${w.name} website`} fill sizes="(max-width:768px) 100vw, (max-width:1024px) 50vw, 33vw" className="object-cover object-top transition duration-700 group-hover:scale-[1.04]" />
+                    <Image placeholder={shimmer} src={w.image} alt={`${w.name} website`} fill sizes="(max-width:768px) 100vw, (max-width:1024px) 50vw, 33vw" className="object-cover object-top transition duration-700 group-hover:scale-[1.04]" />
                   ) : (
                     <div className="absolute inset-0 grid place-items-center bg-[radial-gradient(circle_at_30%_20%,rgba(236,91,19,0.35),transparent_60%)]">
                       <Landmark className="h-14 w-14 text-white/70" strokeWidth={1.2} />

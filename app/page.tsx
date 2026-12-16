@@ -15,13 +15,14 @@ import { Tilt } from "@/components/Tilt";
 import { KineticBand } from "@/components/KineticBand";
 import { RevealImage, Parallax } from "@/components/Parallax";
 import { ProcessLine } from "@/components/ProcessLine";
-import { clients, featuredClients } from "@/content/clients";
+import { clients, featuredClients, logoClients } from "@/content/clients";
 import { getService, growthServices, prServices } from "@/content/services";
 import { sectors } from "@/content/sectors";
 import { press } from "@/content/press";
 import { posts } from "@/content/posts";
 import { homeFaqs } from "@/content/faqs";
 import { faqLd, pageMeta } from "@/lib/seo";
+import { shimmer } from "@/lib/shimmer";
 
 export const metadata = pageMeta({
   title: "ALISA PR | Founder-led PR & Digital Marketing Agency in Dubai",
@@ -40,7 +41,8 @@ const process = [
 
 export default function Home() {
   const pr = getService("public-relations")!;
-  const half = Math.ceil(clients.length / 2);
+  const rest = logoClients.filter((c) => !c.featured);
+  const half = Math.ceil(rest.length / 2);
 
   return (
     <>
@@ -55,19 +57,19 @@ export default function Home() {
           </Link>
         </div>
         <div className="space-y-4">
-          <LogoMarquee items={[...featuredClients, ...clients.slice(18, half)]} />
-          <LogoMarquee items={clients.slice(half)} reverse duration={65} />
+          <LogoMarquee items={[...featuredClients, ...rest.slice(0, half)]} />
+          <LogoMarquee items={rest.slice(half)} reverse duration={75} />
         </div>
       </section>
 
       {/* FOUNDER */}
-      <section className="relative overflow-hidden py-24 lg:py-32">
+      <section className="relative overflow-clip py-24 lg:py-32">
         <div className="container-x grid items-center gap-14 lg:grid-cols-[1fr_1.1fr] lg:gap-20">
           <Reveal className="relative">
             <RevealImage className="aspect-[4/5] rounded-[32px]">
-              <Image src="/images/dubai-burj-golden-hour.webp" alt="Dubai skyline with the Burj Khalifa at golden hour" fill sizes="(max-width:1024px) 100vw, 45vw" className="object-cover" />
+              <Image placeholder={shimmer} src="/images/dubai-burj-golden-hour.webp" alt="Dubai skyline with the Burj Khalifa at golden hour" fill sizes="(max-width:1024px) 100vw, 45vw" className="object-cover" />
             </RevealImage>
-            <div className="pointer-events-none absolute inset-0 overflow-hidden rounded-[32px]">
+            <div className="pointer-events-none absolute inset-0 overflow-clip rounded-[32px]">
               <div className="absolute inset-0 bg-gradient-to-t from-ink/85 via-ink/20 to-transparent" />
               <div className="absolute inset-x-0 bottom-0 p-7 text-white sm:p-10">
                 <Quote className="h-9 w-9 text-orange-bright" strokeWidth={1.4} />
@@ -79,8 +81,8 @@ export default function Home() {
             </div>
             <Parallax speed={50} className="absolute -right-4 -top-6 hidden w-40 sm:block lg:-right-10 lg:w-48">
               <Tilt className="group rounded-3xl" max={12}>
-                <div className="overflow-hidden rounded-3xl border-[6px] border-cream shadow-xl">
-                  <Image src="/images/alisa-portrait.webp" alt="Portrait of Alisa D'Souza" width={400} height={540} className="aspect-[4/5] object-cover object-top" />
+                <div className="overflow-clip rounded-3xl border-[6px] border-cream shadow-xl">
+                  <Image placeholder={shimmer} src="/images/alisa-portrait.webp" alt="Portrait of Alisa D'Souza" width={400} height={540} className="aspect-[4/5] object-cover object-top" />
                 </div>
               </Tilt>
             </Parallax>
@@ -127,7 +129,7 @@ export default function Home() {
           <div className="mt-14 grid gap-5 lg:grid-cols-[1.15fr_1fr]">
             <Reveal className="h-full">
               <Tilt className="group h-full rounded-[32px]" max={5}>
-              <Link href={`/services/${pr.slug}`} className="grain group relative flex h-full min-h-[520px] flex-col overflow-hidden rounded-[32px] bg-gradient-to-br from-orange via-[#e8530f] to-orange-deep p-8 text-white sm:p-10">
+              <Link href={`/services/${pr.slug}`} className="grain group relative flex h-full min-h-[520px] flex-col overflow-clip rounded-[32px] bg-gradient-to-br from-orange via-[#e8530f] to-orange-deep p-8 text-white sm:p-10">
                 <div className="absolute -right-24 -top-24 h-80 w-80 rounded-full border border-white/20" />
                 <div className="absolute -right-10 -top-10 h-56 w-56 rounded-full border border-white/20" />
                 <span className="text-xs font-semibold tracking-[0.22em] uppercase text-white/75">Primary service</span>
@@ -162,7 +164,7 @@ export default function Home() {
           <Reveal className="mt-20">
             <p className="eyebrow">Growth & digital services</p>
           </Reveal>
-          <Stagger className="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+          <Stagger className="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
             {growthServices.map((s, i) => (
               <StaggerItem key={s.slug}><ServiceCard s={s} index={i} /></StaggerItem>
             ))}
@@ -192,7 +194,7 @@ export default function Home() {
       </section>
 
       {/* SECTORS */}
-      <section className="relative overflow-hidden bg-ink py-24 text-white lg:py-32">
+      <section className="relative overflow-clip bg-ink py-24 text-white lg:py-32">
         <Image src="/images/dubai-business-bay-dusk.webp" alt="" fill sizes="100vw" className="object-cover opacity-20" />
         <div className="absolute inset-0 bg-gradient-to-b from-ink via-ink/80 to-ink" />
         <div className="container-x relative">
@@ -222,15 +224,15 @@ export default function Home() {
         <div className="container-x">
           <div className="grid gap-12 lg:grid-cols-[0.9fr_1.1fr] lg:gap-16">
             <Reveal>
-              <div className="relative overflow-hidden rounded-[32px] bg-peach-soft p-8 sm:p-10">
+              <div className="relative overflow-clip rounded-[32px] bg-peach-soft p-8 sm:p-10">
                 <p className="eyebrow">Recognition</p>
                 <h2 className="mt-4 font-display text-4xl font-medium leading-tight">PR & Marketing Recognition 2026</h2>
                 <p className="mt-3 text-muted">Business Frontier Leadership Conclave & Awards, Dubai</p>
                 <div className="mt-8 grid grid-cols-[1fr_auto] items-end gap-5">
                   <Tilt className="group max-w-[240px] rounded-2xl" max={14} scale={1.04}>
-                    <Image src="/images/award-business-frontier-2026.webp" alt="Business Frontier Leadership Conclave & Awards certificate for ALISA PR" width={500} height={625} className="w-full rounded-2xl shadow-[0_30px_60px_-25px_rgba(60,25,5,0.5)]" />
+                    <Image placeholder={shimmer} src="/images/award-business-frontier-2026.webp" alt="Business Frontier Leadership Conclave & Awards certificate for ALISA PR" width={500} height={625} className="w-full rounded-2xl shadow-[0_30px_60px_-25px_rgba(60,25,5,0.5)]" />
                   </Tilt>
-                  <Image src="/images/award-employee-happiness.webp" alt="Employee Happiness Awards UAE badge" width={253} height={190} className="w-24 rounded-xl bg-white p-2" />
+                  <Image placeholder={shimmer} src="/images/award-employee-happiness.webp" alt="Employee Happiness Awards UAE badge" width={253} height={190} className="w-24 rounded-xl bg-white p-2" />
                 </div>
               </div>
             </Reveal>
@@ -271,8 +273,8 @@ export default function Home() {
             {posts.slice(0, 3).map((p) => (
               <StaggerItem key={p.slug} className="h-full">
                 <Tilt className="group h-full rounded-[26px]" max={6}>
-                <Link href={`/blog/${p.slug}`} className="group block h-full overflow-hidden rounded-[26px] border border-line bg-white">
-                  <div className="relative aspect-[16/10] overflow-hidden">
+                <Link href={`/blog/${p.slug}`} className="group block h-full overflow-clip rounded-[26px] border border-line bg-white">
+                  <div className="relative aspect-[16/10] overflow-clip">
                     <Image src={p.image} alt="" fill sizes="(max-width:768px) 100vw, 33vw" className="object-cover transition-transform duration-[1.2s] ease-out-expo group-hover:scale-105" />
                     <span className="absolute left-4 top-4 rounded-full bg-white/90 px-3 py-1 text-xs font-semibold backdrop-blur">{p.category}</span>
                   </div>

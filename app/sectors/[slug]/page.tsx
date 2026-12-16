@@ -1,4 +1,3 @@
-import Image from "next/image";
 import { notFound } from "next/navigation";
 import { Check } from "lucide-react";
 import { PageHero } from "@/components/PageHero";
@@ -9,6 +8,7 @@ import { CTASection } from "@/components/CTASection";
 import { Icon } from "@/components/Icon";
 import { getSector, sectors } from "@/content/sectors";
 import { clients } from "@/content/clients";
+import { ClientTile } from "@/components/ClientTile";
 import { getService } from "@/content/services";
 import { pageMeta } from "@/lib/seo";
 
@@ -49,9 +49,7 @@ export default async function SectorPage({ params }: { params: Promise<{ slug: s
           <Stagger className="mt-10 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-5">
             {list.map((c) => (
               <StaggerItem key={c.name}>
-                <div className="flex aspect-[2/1] items-center justify-center rounded-2xl border border-line bg-white p-4" title={c.name}>
-                  <Image src={c.logo} alt={`${c.name} logo`} width={360} height={180} className="max-h-full w-auto object-contain" />
-                </div>
+                <ClientTile client={c} />
               </StaggerItem>
             ))}
           </Stagger>

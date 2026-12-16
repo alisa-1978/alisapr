@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { motion } from "motion/react";
 import { ArrowRight, CheckCircle2, Loader2 } from "lucide-react";
 import { serviceOptions } from "@/content/services";
@@ -11,6 +11,15 @@ export function ContactForm({ defaultService }: { defaultService?: string }) {
   const [services, setServices] = useState<string[]>(defaultService ? [defaultService] : []);
   const [state, setState] = useState<"idle" | "sending" | "done" | "error">("idle");
   const [error, setError] = useState("");
+
+  // Pre-select a service from the link (?service=… or ?topic=events) without making the page dynamic.
+  useEffect(() => {
+    if (defaultService) return;
+    const q = new URLSearchParams(window.location.search);
+    const svc = q.get("service");
+    const pick = svc && serviceOptions.includes(svc) ? svc : q.get("topic") === "events" ? "Events, Launches & Experiential" : null;
+    if (pick) setServices([pick]);
+  }, [defaultService]);
 
   const toggle = (s: string) => setServices((v) => (v.includes(s) ? v.filter((x) => x !== s) : [...v, s]));
 

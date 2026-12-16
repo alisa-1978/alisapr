@@ -1,4 +1,3 @@
-import Image from "next/image";
 import Link from "next/link";
 import { ArrowUpRight, CalendarCheck, FileText, MessagesSquare, BarChart3 } from "lucide-react";
 import { PageHero } from "@/components/PageHero";
@@ -7,7 +6,8 @@ import { Reveal, Stagger, StaggerItem } from "@/components/Reveal";
 import { Testimonials } from "@/components/Testimonials";
 import { CTASection } from "@/components/CTASection";
 import { clients } from "@/content/clients";
-import { sectors } from "@/content/sectors";
+import { industries } from "@/content/industries";
+import { ClientTile } from "@/components/ClientTile";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta({
@@ -24,6 +24,7 @@ const journey = [
 ];
 
 export default function ClientsPage() {
+  const groups = industries.map((ind) => ({ ind, list: clients.filter((c) => c.industry === ind.slug) })).filter((g) => g.list.length);
   return (
     <>
       <PageHero crumbs={[{ label: "Client experience", href: "/client-experience" }]} eyebrow="Clients & experience" title={<>100+ brands. <em className="text-orange">One trusted voice.</em></>} intro="From global electronics leaders and hospital groups to Dubai's favourite restaurants and fashion weeks, here's who has trusted ALISA PR with their story." />
@@ -54,20 +55,23 @@ export default function ClientsPage() {
 
       <section className="py-20 lg:py-28" id="clients">
         <div className="container-x">
-          <SectionHeading eyebrow="Client list" title="Brands we've represented" />
-          {sectors.map((s) => (
-            <div key={s.slug} className="mt-14">
-              <Reveal className="flex items-baseline justify-between border-b border-line pb-3">
-                <h3 className="text-2xl font-medium">{s.title}</h3>
-                <Link href={`/sectors/${s.slug}`} className="inline-flex items-center gap-1 text-sm font-semibold text-orange-deep hover:underline">{s.title} PR <ArrowUpRight className="h-4 w-4" /></Link>
+          <SectionHeading eyebrow="Client list" title="Brands we've represented" intro={`${clients.length}+ brands across ${industries.length} industries, from global names to regional leaders.`} />
+          <nav aria-label="Jump to an industry" className="mt-8 flex flex-wrap gap-2">
+            {groups.map(({ ind, list }) => (
+              <a key={ind.slug} href={`#${ind.slug}`} className="rounded-full border border-line bg-white px-3.5 py-1.5 text-sm font-medium text-ink/80 transition hover:border-orange hover:text-orange-deep">
+                {ind.title} <span className="text-muted">{list.length}</span>
+              </a>
+            ))}
+          </nav>
+          {groups.map(({ ind, list }) => (
+            <div key={ind.slug} id={ind.slug} className="mt-14 scroll-mt-28">
+              <Reveal className="flex items-baseline justify-between gap-4 border-b border-line pb-3">
+                <h3 className="text-2xl font-medium">{ind.title}</h3>
+                <Link href={`/sectors/${ind.sector}`} className="inline-flex shrink-0 items-center gap-1 text-sm font-semibold text-orange-deep hover:underline">Sector PR <ArrowUpRight className="h-4 w-4" /></Link>
               </Reveal>
-              <Stagger gap={0.03} className="mt-5 grid grid-cols-2 gap-3 sm:grid-cols-4 lg:grid-cols-6">
-                {clients.filter((c) => c.sector === s.slug).map((c) => (
-                  <StaggerItem key={c.name}>
-                    <div className="group flex aspect-[2/1] items-center justify-center rounded-2xl border border-line bg-white p-4 transition hover:border-orange/40" title={c.name}>
-                      <Image src={c.logo} alt={`${c.name} logo`} width={360} height={180} className="max-h-full w-auto object-contain grayscale-[30%] transition group-hover:grayscale-0" />
-                    </div>
-                  </StaggerItem>
+              <Stagger className="mt-5 grid grid-cols-2 gap-3 sm:grid-cols-4 lg:grid-cols-6">
+                {list.map((c) => (
+                  <StaggerItem key={c.name}><ClientTile client={c} /></StaggerItem>
                 ))}
               </Stagger>
             </div>

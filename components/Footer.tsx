@@ -15,14 +15,14 @@ export const socials = [
 
 export function Footer() {
   return (
-    <footer className="relative overflow-hidden bg-ink pb-28 pt-20 text-white/80 lg:pb-10">
-      <div className="pointer-events-none absolute -top-40 right-[-10%] h-[520px] w-[520px] rounded-full bg-orange/25 blur-[120px]" />
+    <footer className="relative overflow-clip bg-ink pb-28 pt-20 text-white/80 lg:pb-10">
+      <div className="pointer-events-none absolute -top-40 right-[-10%] h-[520px] w-[520px] rounded-full bg-[radial-gradient(closest-side,rgba(236,91,19,0.28),rgba(236,91,19,0.1)_55%,transparent)]" />
       <div className="container-x relative">
         <div className="grid gap-12 lg:grid-cols-[1.4fr_1fr_1fr_1.1fr]">
           <div>
             <Logo light />
             <p className="mt-6 max-w-sm text-[15px] leading-relaxed text-white/65">
-              Founder-led PR, media relations and digital marketing from Dubai to every market that matters. Built on truth, trust and transparency.
+              Founder-led PR, media relations and digital marketing. From Dubai to every market that matters. Built on truth, trust and transparency.
             </p>
             <div className="mt-6 flex flex-wrap gap-2">
               {socials.map(({ label, href, Icon }) => (

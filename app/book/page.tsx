@@ -5,7 +5,7 @@ import { BookingWidget } from "@/components/BookingWidget";
 import { Reveal } from "@/components/Reveal";
 import { bookingConfig } from "@/lib/booking";
 import { pageMeta } from "@/lib/seo";
-import { serviceOptions } from "@/content/services";
+import { shimmer } from "@/lib/shimmer";
 
 export const metadata = pageMeta({
   title: "Book a Free PR Consultation with Alisa D'Souza | ALISA PR",
@@ -13,19 +13,15 @@ export const metadata = pageMeta({
   path: "/book",
 });
 
-export const dynamic = "force-dynamic";
-
-export default async function BookPage({ searchParams }: { searchParams: Promise<{ service?: string }> }) {
-  const sp = await searchParams;
+export default function BookPage() {
   const cfg = bookingConfig();
-  const def = sp.service && serviceOptions.includes(sp.service) ? sp.service : undefined;
   return (
-    <section className="relative overflow-hidden pb-24 pt-32 sm:pt-40">
-      <div className="pointer-events-none absolute -left-40 top-0 h-[600px] w-[600px] rounded-full bg-peach/70 blur-[120px]" />
+    <section className="relative overflow-clip pb-24 pt-32 sm:pt-40">
+      <div className="pointer-events-none absolute -left-40 top-0 h-[600px] w-[600px] rounded-full bg-[radial-gradient(closest-side,rgba(255,217,189,0.75),rgba(255,217,189,0.3)_55%,transparent)]" />
       <div className="container-x relative">
         <Breadcrumbs items={[{ label: "Book a call", href: "/book" }]} />
         <div className="mt-10 grid gap-12 lg:grid-cols-[0.85fr_1.15fr]">
-          <Reveal>
+          <Reveal immediate>
             <p className="eyebrow">Free consultation</p>
             <h1 className="h-display mt-5 !text-5xl sm:!text-6xl">Talk to <strong className="font-bold text-orange">ALISA PR.</strong></h1>
             <p className="lead mt-6">Pick a time that suits you. You&apos;ll both receive a Google Calendar invite with a Meet link straight away.</p>
@@ -35,12 +31,12 @@ export default async function BookPage({ searchParams }: { searchParams: Promise
               ))}
             </ul>
             <div className="mt-10 flex items-center gap-4 rounded-[24px] border border-line bg-white p-4">
-              <Image src="/images/alisa-portrait.webp" alt="Alisa D'Souza" width={72} height={72} className="h-16 w-16 rounded-2xl object-cover object-top" />
+              <Image placeholder={shimmer} src="/images/alisa-portrait.webp" alt="Alisa D'Souza" width={72} height={72} className="h-16 w-16 rounded-2xl object-cover object-top" />
               <div><p className="font-semibold">Alisa D&apos;Souza</p><p className="text-sm text-muted">Founder & PR Consultant · 20 years in PR</p></div>
             </div>
           </Reveal>
-          <Reveal delay={0.1}>
-            <BookingWidget days={cfg.days} maxDaysAhead={cfg.maxDaysAhead} timezone={cfg.timezone} defaultService={def} />
+          <Reveal immediate delay={0.1}>
+            <BookingWidget days={cfg.days} maxDaysAhead={cfg.maxDaysAhead} timezone={cfg.timezone} />
           </Reveal>
         </div>
       </div>

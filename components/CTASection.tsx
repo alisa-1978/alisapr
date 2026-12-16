@@ -15,7 +15,7 @@ export function CTASection({
     <section className="container-x py-20 lg:py-28">
       <Reveal>
         <Tilt className="group rounded-[36px]" max={3} scale={1.005}>
-        <div className="grain relative overflow-hidden rounded-[36px] bg-gradient-to-br from-orange via-[#e4500c] to-ember px-6 py-16 text-white sm:px-12 lg:px-16 lg:py-20">
+        <div className="grain relative overflow-clip rounded-[36px] bg-gradient-to-br from-orange via-[#e4500c] to-ember px-6 py-16 text-white sm:px-12 lg:px-16 lg:py-20">
           <Image src="/images/dubai-skyline-sunset.webp" alt="" fill sizes="100vw" className="object-cover opacity-25 mix-blend-multiply" />
           <div className="absolute inset-0 bg-gradient-to-r from-orange/90 via-orange/60 to-transparent" />
           <div aria-hidden className="absolute -right-24 -top-24 h-80 w-80 animate-spin-slow rounded-full border border-dashed border-white/30" />

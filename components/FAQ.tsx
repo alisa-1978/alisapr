@@ -30,7 +30,7 @@ export function FAQ({ items }: { items: { q: string; a: string }[] }) {
                   animate={{ height: "auto", opacity: 1 }}
                   exit={{ height: 0, opacity: 0 }}
                   transition={{ duration: 0.45, ease: [0.16, 1, 0.3, 1] }}
-                  className="overflow-hidden"
+                  className="overflow-clip"
                 >
                   <p className="max-w-3xl pb-6 text-[17px] leading-relaxed text-muted">{f.a}</p>
                 </motion.div>

@@ -1,8 +1,4 @@
-"use client";
-import { motion, useScroll, useSpring } from "motion/react";
-
+/** Reading-progress bar driven by a CSS scroll timeline (no JavaScript). */
 export function ScrollProgress() {
-  const { scrollYProgress } = useScroll();
-  const scaleX = useSpring(scrollYProgress, { stiffness: 120, damping: 25, restDelta: 0.001 });
-  return <motion.div aria-hidden className="fixed inset-x-0 top-0 z-[70] h-[3px] origin-left bg-gradient-to-r from-orange-bright via-orange to-orange-deep" style={{ scaleX }} />;
+  return <div aria-hidden className="sd-progress pointer-events-none fixed inset-x-0 top-0 z-[70] h-[3px] origin-left bg-gradient-to-r from-orange-bright via-orange to-orange-deep" />;
 }

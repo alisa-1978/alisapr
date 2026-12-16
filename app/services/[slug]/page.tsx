@@ -44,7 +44,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
         title={s.headline}
         intro={s.intro}
         aside={
-          <div className="relative overflow-hidden rounded-[32px] bg-ink p-8 text-white">
+          <div className="relative overflow-clip rounded-[32px] bg-ink p-8 text-white">
             <div className="absolute -right-16 -top-16 h-56 w-56 rounded-full bg-orange/30 blur-3xl" />
             <div className="relative flex flex-wrap items-center gap-3">
               <span className="grid h-14 w-14 place-items-center rounded-2xl bg-orange text-white"><Icon name={s.icon} className="h-7 w-7" /></span>
@@ -65,7 +65,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
       {s.pillars ? (
         <section className="py-16 lg:py-24">
           <div className="container-x">
-            <SectionHeading eyebrow="What we do" title={s.slug === "website-development" ? <>One team across <em className="text-orange">every layer.</em></> : <>What&apos;s <em className="text-orange">included.</em></>} intro={s.slug === "google-ranking-seo" ? "Three disciplines, one programme. Each builds on the others." : undefined} />
+            <SectionHeading eyebrow="What we do" title={s.slug === "seo-aeo-geo-website-development" ? <>One team across <em className="text-orange">every layer.</em></> : <>What&apos;s <em className="text-orange">included.</em></>} intro={s.slug === "seo-aeo-geo-website-development" ? "Search, answers, AI recommendations and the website they all land on, built as one programme." : undefined} />
             <Stagger className={`mt-12 grid gap-5 md:grid-cols-2 ${s.pillars.length % 3 === 0 ? "lg:grid-cols-3" : "lg:grid-cols-2"}`}>
               {s.pillars.map((p) => (
                 <StaggerItem key={p.title} className="h-full">
@@ -87,7 +87,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
                 </StaggerItem>
               ))}
             </Stagger>
-            {s.slug !== "website-development" && (
+            {s.slug !== "seo-aeo-geo-website-development" && (
               <Reveal className="mt-10 flex flex-wrap gap-2">
                 {s.included.map((i) => <span key={i} className="rounded-full border border-line bg-white px-4 py-2 text-sm">{i}</span>)}
               </Reveal>
@@ -113,7 +113,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
       )}
 
       {s.stack && (
-        <section className="relative overflow-hidden bg-sand/60 py-20 lg:py-28">
+        <section className="relative overflow-clip bg-sand/60 py-20 lg:py-28">
           <div className="container-x grid items-center gap-10 lg:grid-cols-[1fr_1fr]">
             <div>
               <SectionHeading eyebrow="The stack" title={<>Designed together, so the <em className="text-orange">whole product performs.</em></>} intro="Frontend, backend, data, cloud and AI, built by one team with modern, proven technology." />
@@ -137,13 +137,13 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
         </section>
       )}
 
-      {s.slug === "website-development" && <WorkShowcase items={webWork} />}
+      {s.slug === "seo-aeo-geo-website-development" && <WorkShowcase items={webWork} />}
 
       {s.why && (
         <section className="py-20 lg:py-28" id="why-us">
           <div className="container-x">
             <SectionHeading eyebrow="Why us" title={s.why.title} intro={s.why.intro} />
-            <Stagger className="mt-12 grid grid-cols-2 gap-px overflow-hidden rounded-[26px] border border-line bg-line lg:grid-cols-4">
+            <Stagger className="mt-12 grid grid-cols-2 gap-px overflow-clip rounded-[26px] border border-line bg-line lg:grid-cols-4">
               {s.why.stats.map((st) => (
                 <StaggerItem key={st.label} className="h-full">
                   <div className="h-full bg-white p-6 sm:p-8">
@@ -174,7 +174,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
 
             <Reveal className="mt-20"><p className="eyebrow">How we compare</p><h3 className="mt-3 text-3xl font-medium sm:text-4xl">Freelancer, agency, or one accountable team?</h3></Reveal>
             <Reveal className="mt-8">
-              <div className="hidden overflow-hidden rounded-[26px] border border-line bg-white md:block">
+              <div className="hidden overflow-clip rounded-[26px] border border-line bg-white md:block">
                 <table className="w-full text-left text-[15px]">
                   <thead>
                     <tr className="border-b border-line">
@@ -213,7 +213,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
         </section>
       )}
 
-      <section className="relative overflow-hidden bg-ink py-20 text-white lg:py-28">
+      <section className="relative overflow-clip bg-ink py-20 text-white lg:py-28">
         <Image src="/images/dubai-skyline-sunset.webp" alt="" fill sizes="100vw" className="object-cover opacity-15" />
         <div className="container-x relative">
           <SectionHeading light eyebrow="Our strategy" title={<>How we approach <em className="text-orange-bright">{s.short}</em></>} />

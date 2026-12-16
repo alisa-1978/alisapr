@@ -14,8 +14,8 @@
   --color-orange-deep: #b9430a;
   --color-ember: #8f2f05;
 
-  --font-display: "Fraunces Variable", "Fraunces", Georgia, serif;
-  --font-sans: "Inter Variable", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-fraunces), Georgia, serif;
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
 
   --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
 
@@ -23,6 +23,10 @@
   --animate-marquee-rev: marquee-rev var(--marquee-duration, 40s) linear infinite;
   --animate-float: float 7s ease-in-out infinite;
   --animate-spin-slow: spin 22s linear infinite;
+  --animate-rise: rise 1s cubic-bezier(0.16, 1, 0.3, 1) both;
+  --animate-fade-in: fade-in 0.9s cubic-bezier(0.16, 1, 0.3, 1) both;
+  --animate-shimmer: shimmer 1.4s linear infinite;
+  --animate-sheen: sheen 8.4s ease-in-out 1.4s infinite;
 
   @keyframes marquee {
     from { transform: translateX(0); }
@@ -31,6 +35,22 @@
   @keyframes marquee-rev {
     from { transform: translateX(-50%); }
     to { transform: translateX(0); }
+  }
+  @keyframes rise {
+    from { transform: translateY(var(--rise-from, 24px)); }
+    to { transform: none; }
+  }
+  @keyframes fade-in {
+    from { opacity: 0; transform: translateY(16px) scale(0.97); }
+    to { opacity: 1; transform: none; }
+  }
+  @keyframes sheen {
+    0% { transform: translateX(-120%); }
+    28%, 100% { transform: translateX(120%); }
+  }
+  @keyframes shimmer {
+    from { background-position: 150% 0; }
+    to { background-position: -50% 0; }
   }
   @keyframes float {
     0%, 100% { transform: translateY(0); }
@@ -148,6 +168,125 @@
     @apply absolute left-0 top-[0.7em] h-2 w-2 rounded-full bg-orange;
   }
 }
+
+/* ---------- Loading skeletons (shimmer) ---------- */
+.shimmer {
+  background-color: #f6e9de;
+  background-image: linear-gradient(100deg, transparent 20%, rgba(255, 255, 255, 0.75) 50%, transparent 80%);
+  background-size: 200% 100%;
+  background-repeat: no-repeat;
+  animation: var(--animate-shimmer);
+}
+.shimmer-dark {
+  background-color: rgba(255, 255, 255, 0.08);
+  background-image: linear-gradient(100deg, transparent 20%, rgba(255, 255, 255, 0.12) 50%, transparent 80%);
+  background-size: 200% 100%;
+  background-repeat: no-repeat;
+  animation: var(--animate-shimmer);
+}
+
+/* ---------- Motion without JavaScript ----------
+   Entrance and scroll effects run on the compositor with CSS scroll-driven
+   animations, so content is visible at first paint (fast FCP/LCP), nothing
+   waits for hydration and the main thread stays free (low TBT/INP).
+   Browsers without scroll timelines simply show the content without motion. */
+.page-in { animation: rise 0.6s cubic-bezier(0.16, 1, 0.3, 1) both; --rise-from: 14px; }
+
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .sd-reveal {
+      animation: sd-reveal linear both;
+      animation-timeline: view();
+      animation-range: entry 0px entry 220px;
+    }
+    .sd-item {
+      transform-origin: 50% 100%;
+      animation: sd-item linear both;
+      animation-timeline: view();
+      animation-range: entry 0px entry 260px;
+    }
+    .sd-eyebrow {
+      animation: sd-eyebrow linear both;
+      animation-timeline: view();
+      animation-range: entry 0px entry 160px;
+    }
+    .sd-heading {
+      transform-origin: 50% 100%;
+      animation: sd-heading linear both;
+      animation-timeline: view();
+      animation-range: entry 0px entry 220px;
+    }
+    .sd-parallax {
+      animation: sd-parallax linear both;
+      animation-timeline: view();
+      animation-range: cover;
+    }
+    .sd-reveal-img {
+      animation: sd-reveal-img linear both;
+      animation-timeline: view();
+      animation-range: entry 0% cover 35%;
+    }
+    .sd-drift {
+      animation: sd-drift linear both;
+      animation-timeline: view();
+      animation-range: cover;
+    }
+    .sd-slide-l, .sd-slide-r {
+      animation: sd-slide-l linear both;
+      animation-timeline: view();
+      animation-range: cover;
+    }
+    .sd-slide-r { animation-name: sd-slide-r; }
+    .sd-draw {
+      animation: sd-draw linear both;
+      animation-timeline: view();
+      animation-range: entry 0px entry 320px;
+    }
+    .sd-stack {
+      animation: sd-stack linear both;
+      animation-timeline: view();
+      animation-range: entry 0px entry var(--stack-end, 260px);
+    }
+    .sd-page-y {
+      animation: sd-page-y linear both;
+      animation-timeline: scroll(root);
+      animation-range: 0 900px;
+    }
+    .sd-hero-copy {
+      animation: sd-hero-copy linear both;
+      animation-timeline: scroll(root);
+      animation-range: 0 100vh;
+    }
+    .sd-hero-visual {
+      animation: sd-hero-visual linear both;
+      animation-timeline: scroll(root);
+      animation-range: 0 100vh;
+    }
+  }
+  .sd-progress {
+    animation: sd-progress linear both;
+    animation-timeline: scroll(root);
+  }
+}
+@supports not (animation-timeline: view()) {
+  .sd-progress { display: none; }
+}
+
+@keyframes sd-reveal { from { opacity: 0; transform: translateY(28px); } to { opacity: 1; transform: none; } }
+@keyframes sd-item { from { opacity: 0; transform: perspective(1000px) translateY(40px) rotateX(-14deg) scale(0.97); } to { opacity: 1; transform: none; } }
+@keyframes sd-eyebrow { from { opacity: 0; transform: translateX(-16px); } to { opacity: 1; transform: none; } }
+@keyframes sd-heading { from { opacity: 0; transform: perspective(900px) translateY(50px) rotateX(-40deg); } to { opacity: 1; transform: none; } }
+@keyframes sd-parallax { from { transform: translateY(var(--speed, 60px)); } to { transform: translateY(calc(var(--speed, 60px) * -1)); } }
+@keyframes sd-reveal-img { from { clip-path: inset(18% 12% 18% 12% round 32px); opacity: 0.4; } to { clip-path: inset(0 0 0 0 round 32px); opacity: 1; } }
+@keyframes sd-drift { from { transform: translateY(-6%); } to { transform: translateY(6%); } }
+@keyframes sd-slide-l { from { transform: translateX(0); } to { transform: translateX(-30%); } }
+@keyframes sd-slide-r { from { transform: translateX(-30%); } to { transform: translateX(0); } }
+@keyframes sd-page-y { from { transform: none; } to { transform: translateY(var(--depth, -160px)); } }
+@keyframes sd-hero-copy { 0% { transform: none; opacity: 1; } 75% { opacity: 0; } 100% { transform: translateY(140px); opacity: 0; } }
+@keyframes sd-hero-visual { from { transform: none; } to { transform: translateY(-80px) scale(0.92); } }
+@keyframes sd-draw { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+@keyframes sd-stack { from { opacity: 0; transform: translateY(var(--y-from)); } to { opacity: 1; transform: translateY(var(--y-to)); } }
+@keyframes sd-progress { from { transform: scaleX(0); } to { transform: scaleX(1); } }
 
 .lenis.lenis-smooth { scroll-behavior: auto !important; }
 .lenis.lenis-stopped { overflow: hidden; }

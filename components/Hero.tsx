@@ -2,16 +2,14 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { motion, useMotionValue, useSpring, useTransform, useReducedMotion, useScroll } from "motion/react";
-import { useRef } from "react";
+import { motion, useMotionValue, useSpring, useTransform, useReducedMotion } from "motion/react";
 import { Orbs } from "./Orbs";
 import { Magnetic } from "./Magnetic";
 import { ArrowRight, Award, MessageSquareText } from "lucide-react";
 import { site } from "@/lib/site";
 import { Counter } from "./Counter";
 import { WhatsAppIcon } from "./SocialIcons";
-
-const ease = [0.16, 1, 0.3, 1] as const;
+import { shimmer } from "@/lib/shimmer";
 
 function Float({ children, depth = 20, className = "", delay = 0, mx, my }: {
   children: React.ReactNode; depth?: number; className?: string; delay?: number;
@@ -20,14 +18,10 @@ function Float({ children, depth = 20, className = "", delay = 0, mx, my }: {
   const x = useTransform(mx, (v) => v * depth);
   const y = useTransform(my, (v) => v * depth);
   return (
-    <motion.div
-      style={{ x, y, z: 60 }}
-      initial={{ opacity: 0, scale: 0.9, y: 20 }}
-      animate={{ opacity: 1, scale: 1, y: 0 }}
-      transition={{ duration: 1, delay, ease }}
-      className={`absolute ${className}`}
-    >
-      <div className="animate-float" style={{ animationDelay: `${delay * 2}s` }}>{children}</div>
+    <motion.div style={{ x, y, z: 60 }} className={`absolute ${className}`}>
+      <div className="animate-fade-in" style={{ animationDelay: `${delay}s` }}>
+        <div className="animate-float" style={{ animationDelay: `${delay * 2}s` }}>{children}</div>
+      </div>
     </motion.div>
   );
 }
@@ -39,12 +33,6 @@ export function Hero() {
   const mx = useSpring(rawX, { stiffness: 60, damping: 18 });
   const my = useSpring(rawY, { stiffness: 60, damping: 18 });
 
-  const sectionRef = useRef<HTMLElement>(null);
-  const { scrollYProgress } = useScroll({ target: sectionRef, offset: ["start start", "end start"] });
-  const copyY = useTransform(scrollYProgress, [0, 1], [0, 140]);
-  const copyOpacity = useTransform(scrollYProgress, [0, 0.75], [1, 0]);
-  const visualY = useTransform(scrollYProgress, [0, 1], [0, -80]);
-  const visualScale = useTransform(scrollYProgress, [0, 1], [1, 0.92]);
   const archRotY = useTransform(mx, (v) => v * 14);
   const archRotX = useTransform(my, (v) => v * -10);
 
@@ -62,42 +50,40 @@ export function Hero() {
   ];
 
   return (
-    <section ref={sectionRef} onMouseMove={onMove} className="grain relative overflow-hidden pb-16 pt-28 sm:pt-36 lg:pb-24 lg:pt-40">
+    <section onMouseMove={onMove} className="grain relative overflow-clip pb-16 pt-28 sm:pt-36 lg:pb-24 lg:pt-40">
       {/* backdrop */}
       <div className="pointer-events-none absolute inset-0">
         <div className="absolute -right-[15%] -top-[25%] h-[900px] w-[900px] rounded-full bg-[radial-gradient(circle,rgba(255,190,140,0.75)_0%,rgba(255,217,189,0.35)_40%,transparent_70%)]" />
-        <div className="absolute -left-40 bottom-0 h-[420px] w-[420px] rounded-full bg-orange/[0.07] blur-[80px]" />
+        <div className="absolute -left-40 bottom-0 h-[420px] w-[420px] rounded-full bg-[radial-gradient(closest-side,rgba(236,91,19,0.08),transparent)]" />
       </div>
       <Orbs />
 
       <div className="container-x relative grid items-center gap-14 lg:grid-cols-[1.08fr_1fr] lg:gap-8">
         {/* copy */}
-        <motion.div className="relative z-10" style={reduce ? undefined : { y: copyY, opacity: copyOpacity }}>
+        <div className="sd-hero-copy relative z-10">
           <h1 className="font-display text-[3.1rem] font-medium leading-[0.98] sm:text-7xl lg:text-[5.2rem] xl:text-[5.8rem]">
             {words.map((w, i) => (
-              <span key={w.t} className="block overflow-hidden pb-[0.14em]">
-                <motion.span
-                  className={`block ${w.c}`}
-                  initial={reduce ? false : { y: "110%" }}
-                  animate={{ y: 0 }}
-                  transition={{ duration: 1.1, delay: 0.15 + i * 0.12, ease }}
+              <span key={w.t} className="block overflow-clip pb-[0.14em]">
+                <span
+                  className={`block animate-rise ${w.c}`}
+                  style={{ ["--rise-from" as string]: "110%", animationDuration: "1.1s", animationDelay: `${0.1 + i * 0.1}s` }}
                 >
                   {w.t}
-                </motion.span>
+                </span>
               </span>
             ))}
           </h1>
 
-          <motion.p
-            initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.9, delay: 0.55, ease }}
-            className="mt-7 max-w-xl text-lg leading-relaxed text-muted sm:text-xl"
+          <p
+            style={{ ["--rise-from" as string]: "16px", animationDelay: "0.35s" }}
+            className="animate-rise mt-7 max-w-xl text-lg leading-relaxed text-muted sm:text-xl"
           >
             Research-driven PR, media relations and digital marketing that helps brands <strong className="font-semibold text-ink">evolve, promote and protect</strong> their reputation, from the UAE to every market that matters.
-          </motion.p>
+          </p>
 
-          <motion.div
-            initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.9, delay: 0.7, ease }}
-            className="mt-9 flex flex-wrap items-center gap-3"
+          <div
+            style={{ ["--rise-from" as string]: "16px", animationDelay: "0.45s" }}
+            className="animate-rise mt-9 flex flex-wrap items-center gap-3"
           >
             <Magnetic>
               <Link href="/book" className="btn-primary !px-7 !py-4 text-base">
@@ -109,19 +95,19 @@ export function Hero() {
                 <MessageSquareText className="h-4 w-4" /> <span>Talk to <strong className="font-bold">ALISA PR</strong></span>
               </Link>
             </Magnetic>
-          </motion.div>
+          </div>
 
-          <motion.a
+          <a
             href={site.whatsapp} target="_blank" rel="noopener"
-            initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.9 }}
-            className="mt-5 inline-flex items-center gap-2 text-sm font-medium text-muted hover:text-ink"
+            style={{ animationDelay: "0.6s" }}
+            className="animate-fade-in mt-5 inline-flex items-center gap-2 text-sm font-medium text-muted hover:text-ink"
           >
             <WhatsAppIcon className="h-4 w-4 text-[#25D366]" /> Prefer WhatsApp? <span>Talk to <strong className="font-bold text-ink">ALISA PR</strong></span>
-          </motion.a>
+          </a>
 
-          <motion.dl
-            initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.95, duration: 1 }}
-            className="mt-12 grid max-w-xl grid-cols-3 gap-6 border-t border-ink/10 pt-8"
+          <dl
+            style={{ animationDelay: "0.7s" }}
+            className="animate-fade-in mt-12 grid max-w-xl grid-cols-3 gap-6 border-t border-ink/10 pt-8"
           >
             {site.stats.slice(0, 3).map((s) => (
               <div key={s.label}>
@@ -130,11 +116,11 @@ export function Hero() {
                 <p className="mt-1 text-[13px] leading-snug text-muted sm:text-sm">{s.label}</p>
               </div>
             ))}
-          </motion.dl>
-        </motion.div>
+          </dl>
+        </div>
 
         {/* visual */}
-        <motion.div className="relative mx-auto w-full max-w-[560px] [perspective:1400px] lg:max-w-none" style={reduce ? undefined : { y: visualY, scale: visualScale }}>
+        <div className="sd-hero-visual relative mx-auto w-full max-w-[560px] [perspective:1400px] lg:max-w-none">
           <motion.div className="relative mx-auto aspect-[4/5] w-[82%] [transform-style:preserve-3d] sm:w-[72%] lg:w-[78%]" style={reduce ? undefined : { rotateY: archRotY, rotateX: archRotX }}>
             {/* orbit rings */}
             <div className="absolute left-1/2 top-[45%] h-[135%] w-[135%] -translate-x-1/2 -translate-y-1/2 rounded-full border border-orange/20" />
@@ -144,13 +130,11 @@ export function Hero() {
             <div className="absolute left-1/2 top-[45%] h-[112%] w-[112%] -translate-x-1/2 -translate-y-1/2 rounded-full border border-dashed border-ink/10" />
 
             {/* arch portrait */}
-            <motion.div
-              initial={{ opacity: 0, y: 40, scale: 0.96 }}
-              animate={{ opacity: 1, y: 0, scale: 1 }}
-              transition={{ duration: 1.3, delay: 0.2, ease }}
-              className="relative h-full w-full rounded-t-[999px] rounded-b-[40px] bg-gradient-to-b from-orange-bright via-orange to-orange-deep p-[6px] shadow-[0_50px_100px_-40px_rgba(185,67,10,0.7)]"
+            <div
+              style={{ ["--rise-from" as string]: "40px", animationDuration: "1.3s" }}
+              className="animate-rise relative h-full w-full rounded-t-[999px] rounded-b-[40px] bg-gradient-to-b from-orange-bright via-orange to-orange-deep p-[6px] shadow-[0_50px_100px_-40px_rgba(185,67,10,0.7)]"
             >
-              <div className="relative h-full w-full overflow-hidden rounded-t-[999px] rounded-b-[34px] bg-ink">
+              <div className="relative h-full w-full overflow-clip rounded-t-[999px] rounded-b-[34px] bg-ink">
                 <Image
                   src="/images/alisa-portrait.webp"
                   alt="Alisa D'Souza, founder of ALISA PR, speaking at the Business Frontier Awards in Dubai"
@@ -158,10 +142,9 @@ export function Hero() {
                   className="scale-[1.04] object-cover object-[50%_18%]"
                 />
                 <div className="absolute inset-x-0 bottom-0 h-1/3 bg-gradient-to-t from-ink/60 to-transparent" />
-                <motion.div aria-hidden className="pointer-events-none absolute inset-0 bg-[linear-gradient(115deg,transparent_35%,rgba(255,255,255,0.22)_48%,transparent_60%)]"
-                  initial={{ x: "-120%" }} animate={{ x: "120%" }} transition={{ duration: 2.4, delay: 1.4, ease: "easeInOut", repeat: Infinity, repeatDelay: 6 }} />
+                <div aria-hidden className="animate-sheen pointer-events-none absolute inset-0 bg-[linear-gradient(115deg,transparent_35%,rgba(255,255,255,0.22)_48%,transparent_60%)]" />
               </div>
-            </motion.div>
+            </div>
 
             {/* founder tag */}
             <Float mx={mx} my={my} depth={-14} delay={0.9} className="-bottom-6 left-1/2 w-max -translate-x-1/2 sm:-left-10 sm:translate-x-0">
@@ -227,7 +210,7 @@ export function Hero() {
               </span>
             </Link>
           </motion.div>
-        </motion.div>
+        </div>
       </div>
     </section>
   );

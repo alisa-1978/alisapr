@@ -10,6 +10,7 @@ import { WhatsAppIcon } from "@/components/SocialIcons";
 import { socials } from "@/components/Footer";
 import { pageMeta } from "@/lib/seo";
 import { site } from "@/lib/site";
+import { shimmer } from "@/lib/shimmer";
 
 export const metadata = pageMeta({
   title: "About ALISA PR | Alisa D'Souza, PR & Marketing Consultant, Dubai",
@@ -27,22 +28,22 @@ const timeline = [
 ];
 
 const beliefs = [
-  { t: "Every brand deserves a global stage.", d: "Great stories aren't limited by size or geography. With the right angle, a Dubai brand can be heard in London, Riyadh or Mumbai." },
-  { t: "Relationships beat press release blasts.", d: "Journalists respond to people they trust and stories that respect their readers. That trust is built over years, not campaigns." },
-  { t: "Reputation is built slowly and lost quickly.", d: "That's why truth, trust and transparency aren't slogans for us. They're how we work, every day." },
-  { t: "PR and digital are one conversation.", d: "Coverage, social, search and AI answers should all tell the same story. When they do, growth follows." },
+  { t: "Every brand deserves a global stage.", d: "Good stories have no borders. The right story can take a Dubai brand to the world." },
+  { t: "Relationships over press release blasts.", d: "Trust opens doors. Strong media relationships are built over time, not one campaign at a time." },
+  { t: "Reputation is everything.", d: "It takes years to build and moments to damage. Truth, trust and transparency are non-negotiable." },
+  { t: "PR and digital go hand in hand.", d: "Media, social, search and AI should tell one consistent story. Visibility gets you noticed. Credibility makes you count." },
 ];
 
 
 export default function AboutPage() {
   return (
     <>
-      <section className="relative overflow-hidden pb-20 pt-32 sm:pt-40">
-        <div className="pointer-events-none absolute -right-40 -top-32 h-[640px] w-[640px] rounded-full bg-peach/70 blur-[120px]" />
+      <section className="relative overflow-clip pb-20 pt-32 sm:pt-40">
+        <div className="pointer-events-none absolute -right-40 -top-32 h-[640px] w-[640px] rounded-full bg-[radial-gradient(closest-side,rgba(255,217,189,0.75),rgba(255,217,189,0.3)_55%,transparent)]" />
         <div className="container-x relative">
           <Breadcrumbs items={[{ label: "About ALISA PR", href: "/about" }]} />
           <div className="mt-10 grid items-center gap-14 lg:grid-cols-[1.1fr_0.9fr]">
-            <Reveal>
+            <Reveal immediate>
               <p className="eyebrow">Founder · PR & Marketing Consultant</p>
               <h1 className="h-display mt-5">Hi, I&apos;m Alisa. <em className="text-orange">I tell stories</em> that build brands.</h1>
               <div className="mt-7 max-w-2xl space-y-4 text-[17px] leading-relaxed text-muted">
@@ -65,9 +66,9 @@ export default function AboutPage() {
                 ))}
               </dl>
             </Reveal>
-            <Reveal delay={0.15} className="relative">
-              <div className="relative mx-auto aspect-[4/5] max-w-md overflow-hidden rounded-t-[999px] rounded-b-[36px] border-[6px] border-white shadow-[0_50px_100px_-40px_rgba(185,67,10,0.6)]">
-                <Image src="/images/alisa-portrait.webp" alt="Alisa D'Souza, founder of ALISA PR" fill priority sizes="(max-width:1024px) 90vw, 40vw" className="object-cover object-[50%_15%]" />
+            <Reveal immediate delay={0.15} className="relative">
+              <div className="relative mx-auto aspect-[4/5] max-w-md overflow-clip rounded-t-[999px] rounded-b-[36px] border-[6px] border-white shadow-[0_50px_100px_-40px_rgba(185,67,10,0.6)]">
+                <Image placeholder={shimmer} src="/images/alisa-portrait.webp" alt="Alisa D'Souza, founder of ALISA PR" fill priority sizes="(max-width:1024px) 90vw, 40vw" className="object-cover object-[50%_15%]" />
               </div>
               <div className="glass absolute -bottom-6 left-0 max-w-[260px] p-5 sm:-left-6">
                 <Quote className="h-6 w-6 text-orange" />
@@ -127,7 +128,7 @@ export default function AboutPage() {
         </div>
       </section>
 
-      <section className="relative overflow-hidden bg-ink py-20 text-white lg:py-28">
+      <section className="relative overflow-clip bg-ink py-20 text-white lg:py-28">
         <Image src="/images/dubai-burj-golden-hour.webp" alt="" fill sizes="100vw" className="object-cover opacity-20" />
         <div className="absolute inset-0 bg-gradient-to-r from-ink via-ink/85 to-ink/60" />
         <div className="container-x relative">
@@ -149,7 +150,7 @@ export default function AboutPage() {
       <section className="bg-sand/60 py-20 lg:py-28" id="connect">
         <div className="container-x grid gap-12 lg:grid-cols-[0.8fr_1.2fr]">
           <div>
-            <SectionHeading eyebrow="Connect with me" title={<>Let&apos;s stay <em className="text-orange">in touch.</em></>} intro="I share thoughts on PR, Marketing and Brand Strategy, client work, industry perspectives and a little life in Dubai along the way. Follow along, or get in touch directly." />
+            <SectionHeading eyebrow="Connect with me" title={<>Let&apos;s stay <em className="text-orange">in touch.</em></>} intro="PR, marketing, brand strategy, industry conversations and life beyond the headlines. Follow me on social or simply drop me a line. I'm always up for a good conversation." />
             <Reveal delay={0.1}>
               <a href={`mailto:${site.email}`} className="mt-8 inline-flex items-center gap-2 font-semibold text-orange-deep hover:underline"><Mail className="h-4 w-4" /> {site.email}</a>
             </Reveal>
@@ -168,7 +169,7 @@ export default function AboutPage() {
         </div>
       </section>
 
-      <CTASection title={<>Tell me about <em className="text-peach">your story.</em></>} text="Book a Google Meet with me. We'll talk about your goals, your market and what will actually get your brand noticed." />
+      <CTASection title={<>Tell me about <em className="text-peach">your story.</em></>} text="Let's get to the point. Book a Google Meet and let's talk about your ambitions, goals, challenges and market — and what it takes to make your brand stand out." />
     </>
   );
 }

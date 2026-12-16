@@ -23,8 +23,8 @@ export default function BlogPage() {
       <section className="pb-24">
         <div className="container-x">
           <Reveal>
-            <Link href={`/blog/${first.slug}`} className="group grid overflow-hidden rounded-[32px] border border-line bg-white lg:grid-cols-2">
-              <div className="relative aspect-[16/10] overflow-hidden lg:aspect-auto">
+            <Link href={`/blog/${first.slug}`} className="group grid overflow-clip rounded-[32px] border border-line bg-white lg:grid-cols-2">
+              <div className="relative aspect-[16/10] overflow-clip lg:aspect-auto">
                 <Image src={first.image} alt="" fill priority sizes="(max-width:1024px) 100vw, 50vw" className="object-cover transition-transform duration-[1.2s] ease-out-expo group-hover:scale-105" />
               </div>
               <div className="flex flex-col justify-center p-8 sm:p-12">
@@ -38,8 +38,8 @@ export default function BlogPage() {
           <Stagger className="mt-8 grid gap-6 md:grid-cols-2 lg:grid-cols-4">
             {rest.map((p) => (
               <StaggerItem key={p.slug}>
-                <Link href={`/blog/${p.slug}`} className="group block h-full overflow-hidden rounded-[26px] border border-line bg-white">
-                  <div className="relative aspect-[16/10] overflow-hidden"><Image src={p.image} alt="" fill sizes="(max-width:768px) 100vw, 25vw" className="object-cover transition-transform duration-[1.2s] ease-out-expo group-hover:scale-105" /></div>
+                <Link href={`/blog/${p.slug}`} className="group block h-full overflow-clip rounded-[26px] border border-line bg-white">
+                  <div className="relative aspect-[16/10] overflow-clip"><Image src={p.image} alt="" fill sizes="(max-width:768px) 100vw, 25vw" className="object-cover transition-transform duration-[1.2s] ease-out-expo group-hover:scale-105" /></div>
                   <div className="p-6">
                     <p className="text-xs font-semibold tracking-[0.16em] uppercase text-orange-deep">{p.category}</p>
                     <h3 className="mt-2 text-lg font-medium leading-snug group-hover:text-orange-deep">{p.title}</h3>

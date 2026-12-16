@@ -97,7 +97,10 @@ export function BookingWidget({ days, maxDaysAhead, timezone, defaultService }: 
     const aliases: Record<string, string> = { "Asia/Calcutta": "Asia/Kolkata", "Asia/Katmandu": "Asia/Kathmandu", "Asia/Saigon": "Asia/Ho_Chi_Minh", "Europe/Kiev": "Europe/Kyiv" };
     const tz = Intl.DateTimeFormat().resolvedOptions().timeZone || "UTC";
     setVisitorTz(aliases[tz] || tz);
-  }, []);
+    // Pre-select a service from the link (?service=…) without making the page dynamic.
+    const svc = new URLSearchParams(window.location.search).get("service");
+    if (!defaultService && svc && serviceOptions.includes(svc)) setForm((f) => ({ ...f, service: svc }));
+  }, [defaultService]);
   const dates = useMemo(() => dubaiDates(days, maxDaysAhead, timezone), [days, maxDaysAhead, timezone]);
 
   useEffect(() => {
@@ -149,7 +152,7 @@ export function BookingWidget({ days, maxDaysAhead, timezone, defaultService }: 
   }
 
   return (
-    <div className="overflow-hidden rounded-[32px] border border-line bg-white shadow-[0_40px_80px_-50px_rgba(60,25,5,0.45)]">
+    <div className="overflow-clip rounded-[32px] border border-line bg-white shadow-[0_40px_80px_-50px_rgba(60,25,5,0.45)]">
       {/* steps */}
       <div className="flex items-center gap-2 border-b border-line px-6 py-4 text-sm sm:px-8">
         {["Date", "Time", "Details"].map((label, i) => (
@@ -192,7 +195,13 @@ export function BookingWidget({ days, maxDaysAhead, timezone, defaultService }: 
               <h2 className="mt-3 font-display text-3xl font-medium">Choose a time</h2>
               <div className="mt-3 max-w-md"><TimezoneSelect value={visitorTz} onChange={setVisitorTz} compact /></div>
               <p className="mt-2 text-xs text-muted">Times shown in {tzName(visitorTz)} time{!sameTz && ", with UAE time underneath"}.</p>
-              {loadingSlots && <div className="mt-10 flex justify-center"><Loader2 className="h-6 w-6 animate-spin text-orange" /></div>}
+              {loadingSlots && (
+                <div className="mt-6 grid grid-cols-2 gap-2 sm:grid-cols-4" aria-busy="true" aria-label="Loading available times">
+                  {Array.from({ length: 8 }).map((_, i) => (
+                    <div key={i} className={`shimmer rounded-xl ${sameTz ? "h-[50px]" : "h-[66px]"}`} />
+                  ))}
+                </div>
+              )}
               {slots && slots.length === 0 && (
                 <div className="mt-8 rounded-2xl bg-sand p-6 text-center">
                   <p className="font-medium">No times left on this day.</p>

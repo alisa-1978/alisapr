@@ -10,6 +10,7 @@ import { JsonLd } from "@/components/JsonLd";
 import { getPost, posts } from "@/content/posts";
 import { faqLd, pageMeta } from "@/lib/seo";
 import { site } from "@/lib/site";
+import { shimmer } from "@/lib/shimmer";
 
 export function generateStaticParams() {
   return posts.map((p) => ({ slug: p.slug }));
@@ -30,17 +31,17 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
       <article className="pt-32 sm:pt-40">
         <header className="container-x max-w-4xl">
           <Breadcrumbs items={[{ label: "Blog", href: "/blog" }, { label: p.title, href: `/blog/${p.slug}` }]} />
-          <Reveal>
+          <Reveal immediate>
             <p className="mt-8 text-xs font-semibold tracking-[0.18em] uppercase text-orange-deep">{p.category} · {p.readMinutes} min read</p>
             <h1 className="mt-4 font-display text-4xl font-medium leading-[1.05] sm:text-6xl">{p.title}</h1>
             <div className="mt-8 flex items-center gap-3">
-              <Image src="/images/alisa-portrait.webp" alt="Alisa D'Souza" width={48} height={48} className="h-12 w-12 rounded-full object-cover object-top" />
+              <Image placeholder={shimmer} src="/images/alisa-portrait.webp" alt="Alisa D'Souza" width={48} height={48} className="h-12 w-12 rounded-full object-cover object-top" />
               <div className="text-sm"><p className="font-semibold">Alisa D&apos;Souza</p><p className="text-muted">Founder, ALISA PR · {new Date(p.date).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" })}</p></div>
             </div>
           </Reveal>
         </header>
         <div className="container-x mt-10 max-w-6xl">
-          <div className="relative aspect-[21/9] overflow-hidden rounded-[32px]"><Image src={p.image} alt="" fill priority sizes="100vw" className="object-cover" /></div>
+          <div className="relative aspect-[21/9] overflow-clip rounded-[32px]"><Image placeholder={shimmer} src={p.image} alt="" fill priority sizes="(max-width: 1320px) 100vw, 1220px" className="object-cover" /></div>
         </div>
         <div className="container-x mt-14 grid max-w-6xl gap-12 lg:grid-cols-[1fr_300px]">
           <div className="max-w-3xl">

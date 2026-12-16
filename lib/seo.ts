@@ -35,7 +35,7 @@ export const organizationLd = {
   areaServed: ["United Arab Emirates", "Saudi Arabia", "GCC", "Middle East", "Europe", "Asia", "Worldwide"],
   knowsAbout: [
     "Public relations", "Media relations", "Crisis communication", "Reputation management", "Media training",
-    "Event PR", "Social media marketing", "Meta Ads", "Search engine optimisation", "Answer engine optimisation",
+    "Event PR", "Brand strategy", "Influencer marketing", "Social media marketing", "Meta Ads", "Search engine optimisation", "Answer engine optimisation",
     "Generative engine optimisation", "Website development", "Digital marketing",
   ],
   founder: { "@id": site.url + "/#alisa" },

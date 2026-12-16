@@ -24,7 +24,7 @@ export function FloatingActions() {
       >
         <span className="absolute inset-0 animate-ping rounded-full bg-[#25D366]/40 [animation-duration:2.6s]" />
         <WhatsAppIcon className="relative h-6 w-6" />
-        <span className="relative hidden max-w-0 overflow-hidden whitespace-nowrap text-sm font-semibold transition-all duration-500 group-hover:max-w-48 lg:inline"><span>Talk to <strong className="font-bold">ALISA PR</strong></span></span>
+        <span className="relative hidden max-w-0 overflow-clip whitespace-nowrap text-sm font-semibold transition-all duration-500 group-hover:max-w-48 lg:inline"><span>Talk to <strong className="font-bold">ALISA PR</strong></span></span>
       </a>
 
       <div

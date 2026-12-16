@@ -7,9 +7,9 @@ export function Logo({ light = false, className = "" }: { light?: boolean; class
       <Image
         src={light ? "/logo-alisa-pr-light.png" : "/logo-alisa-pr.png"}
         alt="ALISA PR"
-        width={1280}
-        height={499}
-        priority
+        width={104}
+        height={41}
+        priority={!light}
         className="h-9 w-auto sm:h-10"
       />
     </Link>

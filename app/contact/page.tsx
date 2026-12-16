@@ -7,7 +7,6 @@ import { socials } from "@/components/Footer";
 import { WhatsAppIcon } from "@/components/SocialIcons";
 import { pageMeta } from "@/lib/seo";
 import { site } from "@/lib/site";
-import { services } from "@/content/services";
 
 export const metadata = pageMeta({
   title: "Talk to Alisa | Contact ALISA PR in Dubai",
@@ -15,16 +14,14 @@ export const metadata = pageMeta({
   path: "/contact",
 });
 
-export default async function ContactPage({ searchParams }: { searchParams: Promise<{ service?: string; topic?: string }> }) {
-  const sp = await searchParams;
-  const def = sp.service && services.some((s) => s.short === sp.service) ? sp.service : sp.topic === "events" ? "Events & Launches" : undefined;
+export default function ContactPage() {
   return (
     <>
       <PageHero crumbs={[{ label: "Contact", href: "/contact" }]} eyebrow="Talk to ALISA PR" title={<>Let&apos;s talk about <em className="text-orange">your story.</em></>} intro="Tell Alisa what you're working on. She reads every message herself and replies within one business day." />
       <section className="pb-24">
         <div className="container-x grid gap-10 lg:grid-cols-[1.35fr_0.9fr]">
-          <Reveal><ContactForm defaultService={def} /></Reveal>
-          <Reveal delay={0.1} className="space-y-4">
+          <Reveal immediate><ContactForm /></Reveal>
+          <Reveal immediate delay={0.1} className="space-y-4">
             <a href={site.whatsapp} target="_blank" rel="noopener" className="flex items-center gap-4 rounded-[24px] bg-[#25D366] p-6 text-white transition hover:-translate-y-0.5">
               <WhatsAppIcon className="h-8 w-8" />
               <div><p><span>Talk to <strong className="font-bold">ALISA PR</strong> on WhatsApp</span></p><p className="text-sm text-white/85">Fastest reply · {site.phone}</p></div>
