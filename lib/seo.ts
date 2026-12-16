@@ -56,6 +56,15 @@ export const personLd = {
   homeLocation: { "@type": "Place", name: "Dubai, United Arab Emirates" },
   knowsAbout: ["Public relations", "Media relations", "Brand strategy", "Crisis communication", "Digital marketing"],
   award: ["PR & Marketing Recognition, Business Frontier Leadership Conclave & Awards, Dubai 2026"],
+  alumniOf: [
+    { "@type": "CollegeOrUniversity", name: "St. Andrew's College of Arts, Science & Commerce, Mumbai" },
+    { "@type": "HighSchool", name: "St. Mary's Catholic High School, Dubai" },
+  ],
+  hasCredential: [
+    { "@type": "EducationalOccupationalCredential", name: "Bachelor of Commerce (B.Com), First Class" },
+    { "@type": "EducationalOccupationalCredential", name: "Diploma in Crisis Management, Kenyon International Emergency Services" },
+    { "@type": "EducationalOccupationalCredential", name: "Certified Digital Marketing Professional" },
+  ],
   sameAs: [site.social.linkedinAlisa],
 };
 

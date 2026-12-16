@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowUpRight, CalendarDays, Mail, MessageSquareText, Quote } from "lucide-react";
+import { ArrowUpRight, Award, BadgeCheck, BriefcaseBusiness, CalendarDays, GraduationCap, Mail, MessageSquareText, Quote } from "lucide-react";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { SectionHeading } from "@/components/SectionHeading";
 import { Reveal, Stagger, StaggerItem } from "@/components/Reveal";
@@ -10,6 +10,7 @@ import { WhatsAppIcon } from "@/components/SocialIcons";
 import { socials } from "@/components/Footer";
 import { pageMeta } from "@/lib/seo";
 import { site } from "@/lib/site";
+import { career, certifications, education, expertise } from "@/content/credentials";
 import { shimmer } from "@/lib/shimmer";
 
 export const metadata = pageMeta({
@@ -144,6 +145,76 @@ export default function AboutPage() {
               </StaggerItem>
             ))}
           </Stagger>
+        </div>
+      </section>
+
+      <section className="py-20 lg:py-28" id="experience">
+        <div className="container-x">
+          <SectionHeading eyebrow="Experience & credentials" title="20+ years in PR and marketing." intro="From Dubai's leading agencies to an in-house regional role at a global design group, and ALISA PR since 2017." />
+
+          <div className="mt-14 grid gap-14 lg:grid-cols-[1.25fr_0.75fr]">
+            <ol className="relative border-l border-line pl-8 sm:pl-10">
+              {career.map((c) => (
+                <li key={c.org + c.period} className="sd-reveal relative pb-12 last:pb-0">
+                  <span className="absolute -left-[45px] top-0 grid h-9 w-9 place-items-center rounded-full border-4 border-cream bg-orange text-white sm:-left-[53px]"><BriefcaseBusiness className="h-4 w-4" /></span>
+                  <p className="text-xs font-semibold tracking-[0.2em] uppercase text-orange-deep">{c.period}</p>
+                  <h3 className="mt-2 text-2xl font-medium leading-snug">{c.role}</h3>
+                  <p className="mt-1 font-semibold text-ink/80">{c.org} <span className="font-normal text-muted">· {c.place}</span></p>
+                  <ul className="mt-3 space-y-2">
+                    {c.points.map((p) => (
+                      <li key={p} className="relative pl-5 text-[16px] leading-relaxed text-muted before:absolute before:left-0 before:top-[0.65em] before:h-1.5 before:w-1.5 before:rounded-full before:bg-orange">{p}</li>
+                    ))}
+                  </ul>
+                </li>
+              ))}
+            </ol>
+
+            <div className="space-y-5 lg:sticky lg:top-28 lg:self-start">
+              <div className="sd-reveal rounded-[26px] border border-line bg-white p-7">
+                <div className="flex items-center gap-3"><GraduationCap className="h-6 w-6 text-orange" strokeWidth={1.6} /><h3 className="text-xl font-medium">Education</h3></div>
+                <ul className="mt-5 space-y-4">
+                  {education.map((e) => (
+                    <li key={e.title}>
+                      <p className="text-xs font-semibold tracking-[0.18em] uppercase text-orange-deep">{e.year}</p>
+                      <p className="mt-1 font-semibold leading-snug">{e.title}</p>
+                      <p className="text-sm text-muted">{e.org}</p>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+              <div className="sd-reveal rounded-[26px] border border-line bg-white p-7">
+                <div className="flex items-center gap-3"><BadgeCheck className="h-6 w-6 text-orange" strokeWidth={1.6} /><h3 className="text-xl font-medium">Certifications</h3></div>
+                <ul className="mt-5 space-y-4">
+                  {certifications.map((e) => (
+                    <li key={e.title}>
+                      <p className="text-xs font-semibold tracking-[0.18em] uppercase text-orange-deep">{e.year}</p>
+                      <p className="mt-1 font-semibold leading-snug">{e.title}</p>
+                      {e.org && <p className="text-sm text-muted">{e.org}</p>}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+              <div className="sd-reveal flex items-start gap-3 rounded-[26px] bg-ink p-7 text-white">
+                <Award className="mt-0.5 h-6 w-6 shrink-0 text-orange-bright" strokeWidth={1.6} />
+                <p className="leading-relaxed text-white/85">Recognised for PR &amp; Marketing at the Business Frontier Leadership Conclave &amp; Awards, Dubai 2026.</p>
+              </div>
+            </div>
+          </div>
+
+          <div className="mt-20">
+            <h3 className="sd-reveal text-3xl font-medium">Areas of expertise</h3>
+            <Stagger className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+              {expertise.map((x, i) => (
+                <StaggerItem key={x.title}>
+                  <div className="h-full rounded-[22px] border border-line bg-white p-6">
+                    <p className="font-display text-3xl text-orange/40">{String(i + 1).padStart(2, "0")}</p>
+                    <h4 className="mt-3 text-lg font-semibold leading-snug">{x.title}</h4>
+                    <p className="mt-2 text-[15px] leading-relaxed text-muted">{x.text}</p>
+                  </div>
+                </StaggerItem>
+              ))}
+            </Stagger>
+          </div>
         </div>
       </section>
 
