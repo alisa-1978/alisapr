@@ -39,7 +39,7 @@ export const clients: Client[] = [
   c("Philips", "philips", "consumer-electronics", true),
 
   // Real Estate
-  c("World Realty Congress", "world-realty-congress", "real-estate"),
+  c("World Realty Congress", "world-realty-congress", "awards-events"),
   c("ADAAN Developments", "adaan", "real-estate"),
   c("Tuscany Real Estate", "tuscany", "real-estate"),
   c("Clédor", "cledor", "real-estate"),
@@ -86,7 +86,7 @@ export const clients: Client[] = [
   c("Eurostar", "eurostar", "consumer-electronics"),
   c("Admiral Consumer Appliances", "admiral", "consumer-electronics"),
   c("TechAccess", "techaccess", "consumer-electronics"),
-  c("Middle East Fuji", "me-fuji", "consumer-electronics"),
+  c("Middle East Fuji", "me-fuji", "hospitality"),
   c("Meeram Technologies", "meeram", "consumer-electronics"),
   c("BIOS", "bios", "consumer-electronics"),
   c("Metra Group", "metra-group", "consumer-electronics"),
