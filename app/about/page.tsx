@@ -28,7 +28,7 @@ const timeline = [
 ];
 
 const beliefs = [
-  { t: "Every brand deserves a global stage.", d: "Good stories have no borders. The right story can take a Dubai brand to the world." },
+  { t: "Every brand deserves a global stage.", d: "Good stories have no borders. The right strategy, voice and visibility can take a brand from Dubai to the world." },
   { t: "Relationships over press release blasts.", d: "Trust opens doors. Strong media relationships are built over time, not one campaign at a time." },
   { t: "Reputation is everything.", d: "It takes years to build and moments to damage. Truth, trust and transparency are non-negotiable." },
   { t: "PR and digital go hand in hand.", d: "Media, social, search and AI should tell one consistent story. Visibility gets you noticed. Credibility makes you count." },
