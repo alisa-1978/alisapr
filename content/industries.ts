@@ -2,7 +2,7 @@ import type { SectorSlug } from "./clients";
 
 export type IndustrySlug =
   | "real-estate" | "design-architecture" | "fintech" | "education" | "sports" | "consumer-electronics"
-  | "lifestyle-hospitality" | "travel-aviation" | "fashion-beauty" | "food-beverage" | "healthcare" | "retail"
+  | "lifestyle" | "hospitality" | "travel-aviation" | "fashion-beauty" | "food-beverage" | "healthcare" | "retail"
   | "loyalty-rewards" | "motoring" | "oil-gas" | "telecommunications" | "sustainability" | "government-non-profit"
   | "awards-events";
 
@@ -14,10 +14,11 @@ export const industries: { slug: IndustrySlug; title: string; sector: SectorSlug
   { slug: "education", title: "Education", sector: "corporate" },
   { slug: "sports", title: "Sports", sector: "consumer-lifestyle" },
   { slug: "consumer-electronics", title: "Consumer Electronics & Technology", sector: "trade-technology" },
-  { slug: "lifestyle-hospitality", title: "Lifestyle & Hospitality", sector: "consumer-lifestyle" },
+  { slug: "lifestyle", title: "Lifestyle", sector: "consumer-lifestyle" },
+  { slug: "hospitality", title: "Hospitality", sector: "consumer-lifestyle" },
   { slug: "travel-aviation", title: "Travel & Aviation", sector: "consumer-lifestyle" },
   { slug: "fashion-beauty", title: "Fashion & Beauty", sector: "consumer-lifestyle" },
-  { slug: "food-beverage", title: "Food & Beverage", sector: "consumer-lifestyle" },
+  { slug: "food-beverage", title: "Food & Beverage (F&B)", sector: "consumer-lifestyle" },
   { slug: "healthcare", title: "Healthcare", sector: "healthcare" },
   { slug: "retail", title: "Retail", sector: "consumer-lifestyle" },
   { slug: "loyalty-rewards", title: "Loyalty & Rewards", sector: "business-finance" },

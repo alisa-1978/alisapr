@@ -30,7 +30,7 @@ export const clients: Client[] = [
   c("YouGotaGift", "yougotagift", "loyalty-rewards", true),
   c("VPS Healthcare", "vps-healthcare", "healthcare", true),
   c("Digital Turbine", "digital-turbine", "consumer-electronics", true),
-  c("Meridian", "meridian", "lifestyle-hospitality", true),
+  c("Meridian", "meridian", "lifestyle", true),
   c("Sumo Sushi & Bento", "sumo-sushi-bento", "food-beverage", true),
   c("GES", "ges", "awards-events", true),
   c("Eureka Forbes", "eureka-forbes", "consumer-electronics", true),
@@ -93,13 +93,13 @@ export const clients: Client[] = [
   c("Metra Group", "metra-group", "consumer-electronics"),
 
   // Lifestyle & Hospitality
-  c("Swiss-Belhotel International", "swiss-belhotel", "lifestyle-hospitality"),
-  c("Technogym", "technogym", "lifestyle-hospitality"),
-  c("Durex", "durex", "lifestyle-hospitality"),
-  c("BIC", "bic", "lifestyle-hospitality"),
-  c("Vichy", "vichy", "lifestyle-hospitality"),
-  c("Pet Corner", "pet-corner", "lifestyle-hospitality"),
-  c("Thonon", "thonon", "lifestyle-hospitality"),
+  c("Swiss-Belhotel International", "swiss-belhotel", "hospitality"),
+  c("Technogym", "technogym", "lifestyle"),
+  c("Durex", "durex", "lifestyle"),
+  c("BIC", "bic", "lifestyle"),
+  c("Vichy", "vichy", "lifestyle"),
+  c("Pet Corner", "pet-corner", "lifestyle"),
+  c("Thonon", "thonon", "lifestyle"),
 
   // Travel & Aviation
   c("Lufthansa Technik", "lufthansa-technik", "travel-aviation"),
