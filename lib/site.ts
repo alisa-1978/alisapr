@@ -25,7 +25,7 @@ export const site = {
   stats: [
     { value: 20, suffix: "+", label: "years of PR & Marketing experience" },
     { value: 100, suffix: "+", label: "brands represented" },
-    { value: 11, suffix: "", label: "industry sectors" },
+    { value: 20, suffix: "", label: "industry sectors" },
     { value: 2017, suffix: "", label: "ALISA PR established", plain: true },
   ],
   markets: ["UAE & GCC", "Saudi Arabia", "Europe", "Asia", "Americas"],

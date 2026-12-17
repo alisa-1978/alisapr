@@ -3,7 +3,7 @@ import { Mail, MapPin, Phone, ArrowUpRight } from "lucide-react";
 import { Logo } from "./Logo";
 import { site } from "@/lib/site";
 import { services } from "@/content/services";
-import { sectors } from "@/content/sectors";
+import { industries } from "@/content/industries";
 import { FacebookIcon, InstagramIcon, LinkedInIcon, WhatsAppIcon, XIcon } from "./SocialIcons";
 
 export const socials = [
@@ -54,9 +54,9 @@ export function Footer() {
               ))}
             </ul>
             <h3 className="mt-8 font-sans text-xs font-semibold tracking-[0.2em] uppercase text-white/45">Sectors</h3>
-            <ul className="mt-5 space-y-2.5 text-[15px]">
-              {sectors.map((s) => (
-                <li key={s.slug}><Link className="link-underline hover:text-white" href={`/sectors/${s.slug}`}>{s.title}</Link></li>
+            <ul className="mt-5 grid grid-cols-2 gap-x-5 gap-y-2.5 text-[14px] leading-snug sm:grid-cols-1">
+              {industries.map((i) => (
+                <li key={i.slug}><Link className="link-underline hover:text-white" href={`/client-experience#${i.slug}`}>{i.title}</Link></li>
               ))}
             </ul>
           </div>
