@@ -17,7 +17,7 @@ import { RevealImage, Parallax } from "@/components/Parallax";
 import { ProcessLine } from "@/components/ProcessLine";
 import { clients, featuredClients, logoClients } from "@/content/clients";
 import { getService, growthServices, prServices } from "@/content/services";
-import { sectors } from "@/content/sectors";
+import { industries } from "@/content/industries";
 import { press } from "@/content/press";
 import { posts } from "@/content/posts";
 import { homeFaqs } from "@/content/faqs";
@@ -198,20 +198,17 @@ export default function Home() {
         <Image src="/images/dubai-business-bay-dusk.webp" alt="" fill sizes="100vw" className="object-cover opacity-20" />
         <div className="absolute inset-0 bg-gradient-to-b from-ink via-ink/80 to-ink" />
         <div className="container-x relative">
-          <SectionHeading light eyebrow="Specialist sectors" title={<>Deep expertise in <em className="text-orange-bright">five</em> sectors.</>} intro="Years inside these industries mean we already know the media, the regulations and the stories that work." />
-          <Stagger className="mt-14 grid gap-4 md:grid-cols-2 lg:grid-cols-5">
-            {sectors.map((s) => {
-              const names = clients.filter((c) => c.sector === s.slug).slice(0, 3).map((c) => c.name);
+          <SectionHeading light eyebrow="Specialist sectors" title={<>Deep expertise in <em className="text-orange-bright">{industries.length}</em> sectors.</>} intro="Years inside these industries mean we already know the media, the regulations and the stories that work." />
+          <Stagger className="mt-14 grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-4 lg:grid-cols-4">
+            {industries.map((ind) => {
+              const names = clients.filter((c) => c.industry === ind.slug).slice(0, 2).map((c) => c.name);
               return (
-                <StaggerItem key={s.slug} className="h-full">
-                  <Tilt className="group h-full rounded-[26px]" max={10}>
-                  <Link href={`/sectors/${s.slug}`} className="group flex h-full flex-col rounded-[26px] border border-white/10 bg-white/[0.04] p-6 backdrop-blur transition-all duration-500 hover:-translate-y-1 hover:border-orange/60 hover:bg-white/[0.08]">
-                    <span className="grid h-12 w-12 place-items-center rounded-2xl bg-orange/15 text-orange-bright"><Icon name={s.icon} className="h-6 w-6" /></span>
-                    <h3 className="mt-6 text-2xl font-medium">{s.title}</h3>
-                    <p className="mt-2 flex-1 text-sm leading-relaxed text-white/65">{s.summary}</p>
-                    <p className="mt-5 border-t border-white/10 pt-4 text-xs text-white/50">{names.join(" · ")}</p>
+                <StaggerItem key={ind.slug} className="h-full">
+                  <Link href={`/client-experience#${ind.slug}`} className="group flex h-full flex-col rounded-[22px] border border-white/10 bg-white/[0.04] p-4 backdrop-blur transition-all duration-500 hover:-translate-y-1 hover:border-orange/60 hover:bg-white/[0.08] sm:p-5">
+                    <span className="grid h-10 w-10 place-items-center rounded-xl bg-orange/15 text-orange-bright"><Icon name={ind.icon} className="h-5 w-5" /></span>
+                    <h3 className="mt-4 flex-1 text-base font-medium leading-snug sm:text-lg">{ind.title}</h3>
+                    {names.length > 0 && <p className="mt-3 border-t border-white/10 pt-3 text-xs leading-relaxed text-white/50">{names.join(" · ")}</p>}
                   </Link>
-                  </Tilt>
                 </StaggerItem>
               );
             })}

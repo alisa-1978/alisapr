@@ -114,7 +114,7 @@ export const clients: Client[] = [
   c("FitFlop", "fitflop", "fashion-beauty"),
   c("BaByliss", "babyliss", "fashion-beauty"),
   c("Scholl", "scholl", "fashion-beauty"),
-  c("Allukas Jewellery", null, "fashion-beauty"),
+  c("Joyalukkas", "joyalukkas", "fashion-beauty"),
   c("RedTag", "redtag", "fashion-beauty"),
 
   // Food & Beverage
@@ -128,7 +128,6 @@ export const clients: Client[] = [
 
   // Healthcare
   c("Medeor Hospital Dubai", "medeor-dubai", "healthcare"),
-  c("Medeor Hospital Al Ain", "medeor-al-ain", "healthcare"),
   c("NMC Royal Medical Centre", "nmc-royal-medical-centre", "healthcare"),
   c("Bareen International Hospital", "bareen-hospital", "healthcare"),
   c("Adam Vital Hospital", "adam-vital-hospital", "healthcare"),
@@ -137,7 +136,6 @@ export const clients: Client[] = [
   c("Wissner-Bosserhoff", "wissner-bosserhoff", "healthcare"),
   c("LifePharma", "lifepharma", "healthcare"),
   c("Life Dx", "life-dx", "healthcare"),
-  c("Neck Doctor", "neck-doctor", "healthcare"),
   c("Welcare Hospital", "welcare-hospital", "healthcare"),
   c("LINET Group", "linet", "healthcare"),
 

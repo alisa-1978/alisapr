@@ -1,11 +1,12 @@
 import {
   Megaphone, ShieldCheck, Mic, PartyPopper, Sparkles, Target, Search, MessageCircleQuestion, Bot,
-  MonitorSmartphone, LineChart, HeartPulse, ShoppingBag, Landmark, Cpu, Building2, CalendarRange, Clapperboard, MessagesSquare, Crosshair, Palette, Gauge, Code2, Cloud, WandSparkles, LayoutTemplate, ChartNoAxesCombined, Layers, KeyRound, type LucideProps,
+  MonitorSmartphone, LineChart, HeartPulse, ShoppingBag, Landmark, Cpu, Building2, CalendarRange, Clapperboard, MessagesSquare, Crosshair, Palette, Gauge, Code2, Cloud, WandSparkles, LayoutTemplate, ChartNoAxesCombined, Layers, KeyRound, PencilRuler, Wallet, GraduationCap, Trophy, Hotel, Plane, Shirt, UtensilsCrossed, Gift, Car, Fuel, RadioTower, Leaf, Award, type LucideProps,
 } from "lucide-react";
 
 const map = {
   Megaphone, ShieldCheck, Mic, PartyPopper, Sparkles, Target, Search, MessageCircleQuestion, Bot,
   MonitorSmartphone, LineChart, HeartPulse, ShoppingBag, Landmark, Cpu, Building2, CalendarRange, Clapperboard, MessagesSquare, Crosshair, Palette, Gauge, Code2, Cloud, WandSparkles, LayoutTemplate, ChartNoAxesCombined, Layers, KeyRound,
+  PencilRuler, Wallet, GraduationCap, Trophy, Hotel, Plane, Shirt, UtensilsCrossed, Gift, Car, Fuel, RadioTower, Leaf, Award,
 };
 
 export function Icon({ name, ...props }: { name: string } & LucideProps) {
