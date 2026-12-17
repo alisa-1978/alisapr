@@ -166,7 +166,6 @@ export const clients: Client[] = [
   // Awards & Industry Events
   c("Employee Happiness Awards", "employee-happiness-awards", "awards-events"),
   c("Business Frontier Leadership Conclave & Awards", "business-frontier", "awards-events"),
-  c("MMA MENA", "mma", "awards-events"),
   c("Eventyst Global", "eventyst", "awards-events"),
 ];
 
