@@ -32,7 +32,6 @@ export const clients: Client[] = [
   c("Digital Turbine", "digital-turbine", "consumer-electronics", true),
   c("Meridian", "meridian", "lifestyle", true),
   c("Sumo Sushi & Bento", "sumo-sushi-bento", "food-beverage", true),
-  c("GES", "ges", "awards-events", true),
   c("Eureka Forbes", "eureka-forbes", "consumer-electronics", true),
   c("Emaar", "emaar", "real-estate", true),
   c("Lufthansa", "lufthansa", "travel-aviation", true),
