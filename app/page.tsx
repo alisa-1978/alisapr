@@ -228,11 +228,10 @@ export default function Home() {
                 <p className="eyebrow">Recognition</p>
                 <h2 className="mt-4 font-display text-4xl font-medium leading-tight">PR & Marketing Recognition 2026</h2>
                 <p className="mt-3 text-muted">Business Frontier Leadership Conclave & Awards, Dubai</p>
-                <div className="mt-8 grid grid-cols-[1fr_auto] items-end gap-5">
+                <div className="mt-8">
                   <Tilt className="group max-w-[240px] rounded-2xl" max={14} scale={1.04}>
                     <Image placeholder={shimmer} src="/images/award-business-frontier-2026.webp" alt="Business Frontier Leadership Conclave & Awards certificate for ALISA PR" width={500} height={625} className="w-full rounded-2xl shadow-[0_30px_60px_-25px_rgba(60,25,5,0.5)]" />
                   </Tilt>
-                  <Image placeholder={shimmer} src="/images/award-employee-happiness.webp" alt="Employee Happiness Awards UAE badge" width={253} height={190} className="w-24 rounded-xl bg-white p-2" />
                 </div>
               </div>
             </Reveal>
