@@ -52,7 +52,6 @@ export const clients: Client[] = [
   // Design & Architecture
   c("LoveThatDesign", "lovethatdesign", "design-architecture"),
   c("Neocasa Interiors", "neocasa-interiors", "design-architecture"),
-  c("Designer's Hub – Al Shamsi Enterprises", null, "design-architecture"),
 
   // Fintech, Blockchain & Cryptocurrency
   c("Whish Money", "whish-money", "fintech"),
@@ -60,8 +59,8 @@ export const clients: Client[] = [
   c("Paxful", "paxful", "fintech"),
   c("Prepay Nation", "prepay-nation", "fintech"),
   c("TransCash", "transcash", "fintech"),
-  c("Wall Street Exchange", null, "fintech"),
-  c("Invest Bank", null, "fintech"),
+  c("Wall Street Exchange", "wall-street-exchange", "fintech"),
+  c("Invest Bank", "invest-bank", "fintech"),
 
   // Education
   c("University of Wollongong in Dubai", "university-of-wollongong", "education"),
@@ -71,7 +70,7 @@ export const clients: Client[] = [
   c("KITMEK", "kitmek", "education"),
   c("Royal Kids Nursery", "royal-kids-nursery", "education"),
   c("Jumeirah International Nurseries", "jumeirah-international-nurseries", "education"),
-  c("Fortes Education", null, "education"),
+  c("Fortes Education", "fortes-education", "education"),
 
   // Sports
   c("World Aquatics Swimming Championships Beijing 26", "world-aquatics-beijing-26", "sports"),
@@ -100,7 +99,7 @@ export const clients: Client[] = [
   c("BIC", "bic", "lifestyle-hospitality"),
   c("Vichy", "vichy", "lifestyle-hospitality"),
   c("Pet Corner", "pet-corner", "lifestyle-hospitality"),
-  c("Thonon", null, "lifestyle-hospitality"),
+  c("Thonon", "thonon", "lifestyle-hospitality"),
 
   // Travel & Aviation
   c("Lufthansa Technik", "lufthansa-technik", "travel-aviation"),
@@ -114,9 +113,9 @@ export const clients: Client[] = [
   c("Crocs", "crocs", "fashion-beauty"),
   c("FitFlop", "fitflop", "fashion-beauty"),
   c("BaByliss", "babyliss", "fashion-beauty"),
-  c("Scholl", null, "fashion-beauty"),
+  c("Scholl", "scholl", "fashion-beauty"),
   c("Allukas Jewellery", null, "fashion-beauty"),
-  c("RedTag", null, "fashion-beauty"),
+  c("RedTag", "redtag", "fashion-beauty"),
 
   // Food & Beverage
   c("The Coffee Club", "the-coffee-club", "food-beverage"),
@@ -140,7 +139,6 @@ export const clients: Client[] = [
   c("Life Dx", "life-dx", "healthcare"),
   c("Neck Doctor", "neck-doctor", "healthcare"),
   c("Welcare Hospital", "welcare-hospital", "healthcare"),
-  c("Belhoul Speciality Hospital", null, "healthcare"),
   c("LINET Group", "linet", "healthcare"),
 
   // Retail
