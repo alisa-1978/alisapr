@@ -55,7 +55,7 @@ export default function ClientsPage() {
 
       <section className="py-20 lg:py-28" id="clients">
         <div className="container-x">
-          <SectionHeading eyebrow="Client list" title="Brands we've represented" intro={`${clients.length}+ brands across ${industries.length} industries, from global names to regional leaders.`} />
+          <SectionHeading eyebrow="Client list" title="Brands we've represented" intro="100+ brands across 11 industry sectors, from global names to regional leaders." />
           <nav aria-label="Jump to an industry" className="mt-8 flex flex-wrap gap-2">
             {groups.map(({ ind, list }) => (
               <a key={ind.slug} href={`#${ind.slug}`} className="rounded-full border border-line bg-white px-3.5 py-1.5 text-sm font-medium text-ink/80 transition hover:border-orange hover:text-orange-deep">
