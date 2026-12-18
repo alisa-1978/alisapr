@@ -15,7 +15,7 @@ import { shimmer } from "@/lib/shimmer";
 export const metadata = pageMeta({
   title: "About ALISA PR | Alisa D'Souza, PR & Marketing Consultant, Dubai",
   description:
-    "ALISA PR is an independent PR and marketing consultancy established in Dubai in 2017 by Alisa D'Souza, with 20+ years of experience across 100+ brands and 20 industry sectors.",
+    "ALISA PR is an independent PR and marketing consultancy established in Dubai in 2017 by Alisa D'Souza, with 20+ years of experience across 100+ brands and 21+ industry sectors.",
   path: "/about",
 });
 
