@@ -61,6 +61,7 @@ export const clients: Client[] = [
   c("Wall Street Exchange", "wall-street-exchange", "fintech"),
   c("Invest Bank", "invest-bank", "fintech"),
   c("OSONX", "osonx", "fintech"),
+  c("Ruya Bank", "ruya-bank", "fintech"),
 
   // Education
   c("University of Wollongong in Dubai", "university-of-wollongong", "education"),
