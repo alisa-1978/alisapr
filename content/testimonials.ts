@@ -18,7 +18,7 @@ export type Testimonial = {
  */
 export const testimonials: Testimonial[] = [
   {
-    quote: "…add further value, build credibility and bring our brand story… go live and beyond.",
+    quote: "We look forward to working with ALISA PR to add further value, build credibility and bring our brand story live and beyond.",
     name: "Parvez Mhd",
     role: "Managing Director",
     company: "Bar Baar",
@@ -34,7 +34,7 @@ export const testimonials: Testimonial[] = [
     published: true,
   },
   {
-    quote: "…add further value, build strong relationships and bring our unique brand story…",
+    quote: "We look forward to working with ALISA PR to add further value, build strong relationships and bring our unique brand story of good people, good food and good fun.",
     name: "Julianne Holt-Kailihiwa",
     role: "CEO",
     company: "Sumo International",

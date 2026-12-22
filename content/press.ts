@@ -65,6 +65,55 @@ export const press: PressItem[] = [
     type: "Appointment",
     excerpt: "The charity, an Ajman Government entity, chose ALISA PR to promote its Ramadan giving campaigns, smart services and new identity.",
   },
+  {
+    title: "Top 10 Indian Leaders Revolutionizing the Gulf Region in 2024",
+    outlet: "The Emirates Times",
+    url: "https://theemiratestimes.com/top-10-indian-leaders-in-gulf/",
+    type: "Feature",
+    excerpt: "Alisa D'Souza is named among ten Indian leaders shaping the Gulf, for her work in PR and brand building.",
+  },
+  {
+    title: "Top 10 Indian Women Entrepreneurs in UAE",
+    outlet: "Best Startup Story",
+    url: "https://www.beststartupstory.com/top-10-indian-women-entrepreneurs-in-uae",
+    type: "Feature",
+    excerpt: "Alisa D'Souza is listed second in this round-up of Indian women founders building businesses in the UAE.",
+  },
+  {
+    title: "Alisa D'Souza: The woman behind brands' voice",
+    outlet: "Dubai Vibes Magazine",
+    url: "https://www.dubaivibesmagazine.ae/alisa-dsouza-the-woman-behind-brands-voice/",
+    type: "Feature",
+    excerpt: "An interview with Alisa on growing up in the UAE, starting out as a receptionist and launching her own agency.",
+  },
+  {
+    title: "Eros Group appoints ALISA PR as its PR agency",
+    outlet: "Campaign Middle East",
+    url: "https://campaignme.com/eros-group-appoints-alisa-pr-as-its-pr-agency/",
+    type: "Appointment",
+    excerpt: "The UAE electronics distributor and retailer brought in ALISA PR to run its public relations.",
+  },
+  {
+    title: "Telephony Communications Technologies (TCT) appoints ALISA PR",
+    outlet: "Eye of Riyadh",
+    url: "https://www.eyeofriyadh.com/news/details/telephony-communications-technologies-tct-appoints-alisa-pr-as-its-pr-agency",
+    type: "Appointment",
+    excerpt: "The ICT and telecoms provider hired ALISA PR to raise awareness of its work across the UAE.",
+  },
+  {
+    title: "Herman Miller Middle East appoints ALISA PR",
+    outlet: "Campaign Middle East",
+    url: "https://campaignme.com/herman-miller-middle-east-appoints-alisa-pr/",
+    type: "Appointment",
+    excerpt: "ALISA PR took on PR for the furniture brand, building its profile across the region.",
+  },
+  {
+    title: "ALISA PR wins Burjeel Hospital for Advanced Surgery",
+    outlet: "OMNES Media",
+    url: "https://omnesmedia.com/en/media-news/alisa-pr-wins-burjeel-hospital-for-advanced-surgery-pr-activities",
+    type: "Appointment",
+    excerpt: "The Dubai hospital chose ALISA PR to share its doctors' insights and rare surgical cases with the media.",
+  },
 ];
 
-export const pressOutlets = ["Campaign Middle East", "Communicate", "Arabian Marketer", "Women Entrepreneurs Review", "MediaAvataar MENA", "WOW Business"];
+export const pressOutlets = ["Campaign Middle East", "Communicate", "Arabian Marketer", "Women Entrepreneurs Review", "MediaAvataar MENA", "The Emirates Times", "Best Startup Story", "Dubai Vibes Magazine", "Eye of Riyadh", "OMNES Media", "WOW Business"];
