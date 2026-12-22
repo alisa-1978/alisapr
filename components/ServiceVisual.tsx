@@ -31,7 +31,11 @@ export function ServiceVisual({ kind, tag }: { kind: VisualKind; tag: string }) 
     case "poster":
       return (
         <div className="sv sv-poster" aria-hidden="true">
-          <div className="sv-stack"><span>Every</span><span>where</span><span className="sv-white">in</span><span>sync—</span></div>
+          <svg className="sv-ads" viewBox="0 -8 400 236" preserveAspectRatio="xMinYMid meet" fontWeight="900">
+            <text x="-2" y="116" fontSize="104" letterSpacing="-5" fill="#111">BE</text>
+            <text x="-1" y="180" fontSize="62" letterSpacing="-3" textLength="376" lengthAdjust="spacingAndGlyphs" fill="#fff">UNFORGETTABLE</text>
+            <rect x="375" y="154" width="60" height="10" fill="#111" />
+          </svg>
         </div>
       );
     case "calm":

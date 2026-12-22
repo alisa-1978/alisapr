@@ -20,7 +20,7 @@ export type ServiceVisual = {
 
 export const serviceVisuals: Record<string, ServiceVisual> = {
   "public-relations": { theme: "dark", kind: "press", line1: "Make headlines", line2: "that matter.", tag: "Press · Interviews · Features" },
-  "brand-strategy-communications": { theme: "orange", kind: "poster", line1: "One brand.", line2: "One voice.", tag: "Positioning · Messaging" },
+  "brand-strategy-communications": { theme: "orange", kind: "poster", line1: "Be", line2: "unmissable.", tag: "Positioning · Messaging" },
   "reputation-crisis-communication": { theme: "dark", kind: "calm", line1: "Stay calm.", line2: "Stay credible.", tag: "24/7 response plan" },
   "influencer-creator-marketing": { theme: "dark", kind: "tiles", line1: "Right creators.", line2: "Real reach.", tag: "Creators · UGC" },
   "media-training": { theme: "white", kind: "onair", line1: "Speak up.", line2: "Get quoted.", tag: "● On air" },

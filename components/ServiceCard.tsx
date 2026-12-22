@@ -13,7 +13,7 @@ export function ServiceCard({ s }: { s: Service; index?: number }) {
   const n = services.findIndex((x) => x.slug === s.slug) + 1;
   const pad = (x: number) => String(x).padStart(2, "0");
   return (
-    <Link href={`/services/${s.slug}`} className={`svc svc-${v.theme} group`}>
+    <Link href={`/services/${s.slug}`} className={`svc svc-${v.theme} svc-k-${v.kind} group`}>
       <div className="svc-hd">
         <b>ALISA PR.</b>
         <h3>{s.short}</h3>
