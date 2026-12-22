@@ -334,6 +334,7 @@
 .sv-poster .sv-stack{color:#111;padding-left:0;font-size:16cqi}
 .sv-stack span{display:block;white-space:nowrap}
 .sv-center{align-items:flex-start}.sv-xl{font-size:19cqi}.sv-bottom{justify-content:flex-end;padding-bottom:8px}
+.svc-v-wide .sv-xl{font-size:14cqi;padding-bottom:42px}
 .sv-stroke{color:transparent;-webkit-text-stroke:1.5px #fff}
 .sv-or{color:var(--color-orange)}
 .sv-poster .sv-white{color:#fff}
