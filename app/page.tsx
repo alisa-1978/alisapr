@@ -130,12 +130,6 @@ export default function Home() {
               <StaggerItem key={s.slug} className="h-full"><ServiceCard s={s} /></StaggerItem>
             ))}
           </Stagger>
-          <Reveal className="mt-5">
-            <Link href="/book" className="group flex flex-col items-start justify-between gap-4 rounded-[22px] bg-ink p-6 text-white transition hover:bg-ink-soft sm:flex-row sm:items-center sm:p-7">
-              <p className="text-2xl font-black uppercase leading-none tracking-[-0.04em] sm:text-3xl">Not sure what you need? <span className="text-orange">Ask Alisa.</span></p>
-              <span className="btn-primary shrink-0">Book a free consultation <ArrowUpRight className="h-4 w-4 transition-transform duration-500 group-hover:-translate-y-0.5 group-hover:translate-x-0.5" /></span>
-            </Link>
-          </Reveal>
 
           <Reveal className="mt-20">
             <p className="eyebrow">Growth & digital services</p>
@@ -145,6 +139,12 @@ export default function Home() {
               <StaggerItem key={s.slug} className="h-full"><ServiceCard s={s} /></StaggerItem>
             ))}
           </Stagger>
+          <Reveal className="mt-5">
+            <Link href="/book" className="group flex flex-col items-start justify-between gap-4 rounded-[22px] bg-ink p-6 text-white transition hover:bg-ink-soft sm:flex-row sm:items-center sm:p-7">
+              <p className="text-2xl font-black uppercase leading-none tracking-[-0.04em] sm:text-3xl">Not sure what you need? <span className="text-orange">Ask Alisa.</span></p>
+              <span className="btn-primary shrink-0">Book a free consultation <ArrowUpRight className="h-4 w-4 transition-transform duration-500 group-hover:-translate-y-0.5 group-hover:translate-x-0.5" /></span>
+            </Link>
+          </Reveal>
         </div>
       </section>
 
