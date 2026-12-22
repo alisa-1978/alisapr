@@ -1,3 +1,4 @@
+import { Fragment } from "react";
 import Link from "next/link";
 import { Mail, MapPin, Phone, ArrowUpRight } from "lucide-react";
 import { Logo } from "./Logo";
@@ -13,12 +14,37 @@ export const socials = [
   { label: "X · ALISA PR", handle: "@alisaprme", href: site.social.x, Icon: XIcon },
 ];
 
+/** Shows "A & B" as "A | B"; screen readers still hear "and". */
+function PipeLabel({ text }: { text: string }) {
+  return text.split(" & ").map((part, i) => (
+    <Fragment key={part}>
+      {i > 0 && <><span aria-hidden="true" className="text-orange"> | </span><span className="sr-only"> and </span></>}
+      {part}
+    </Fragment>
+  ));
+}
+
+function FooterList({ title, items, className }: { title: string; items: { key: string; label: string; href: string }[]; className: string }) {
+  return (
+    <div className="mt-12">
+      <h3 className="font-sans text-xs font-semibold tracking-[0.2em] uppercase text-white/45">{title}</h3>
+      <ul className={`mt-4 grid gap-x-5 text-[14px] leading-snug sm:grid-cols-2 lg:grid-cols-4 ${className}`}>
+        {items.map((x) => (
+          <li key={x.key} className="flex min-h-13 items-center border-t border-white/10 py-1.5">
+            <Link className="hover:text-white" href={x.href}><PipeLabel text={x.label} /></Link>
+          </li>
+        ))}
+      </ul>
+    </div>
+  );
+}
+
 export function Footer() {
   return (
     <footer className="relative overflow-clip bg-ink pb-28 pt-20 text-white/80 lg:pb-10">
       <div className="pointer-events-none absolute -top-40 right-[-10%] h-[520px] w-[520px] rounded-full bg-[radial-gradient(closest-side,rgba(236,91,19,0.28),rgba(236,91,19,0.1)_55%,transparent)]" />
       <div className="container-x relative">
-        <div className="grid gap-12 lg:grid-cols-[1.4fr_1fr_1fr_1.1fr]">
+        <div className="grid gap-12 lg:grid-cols-[2fr_1fr_1fr]">
           <div>
             <Logo light />
             <p className="mt-6 max-w-sm text-[15px] leading-relaxed text-white/65">
@@ -35,15 +61,6 @@ export function Footer() {
           </div>
 
           <div>
-            <h3 className="font-sans text-xs font-semibold tracking-[0.2em] uppercase text-white/45">Services</h3>
-            <ul className="mt-5 space-y-2.5 text-[15px]">
-              {services.map((s) => (
-                <li key={s.slug}><Link className="link-underline hover:text-white" href={`/services/${s.slug}`}>{s.short}</Link></li>
-              ))}
-            </ul>
-          </div>
-
-          <div>
             <h3 className="font-sans text-xs font-semibold tracking-[0.2em] uppercase text-white/45">Explore</h3>
             <ul className="mt-5 space-y-2.5 text-[15px]">
               {[
@@ -51,12 +68,6 @@ export function Footer() {
                 ["Blog", "/blog"], ["Contact", "/contact"], ["Book a call", "/book"],
               ].map(([l, h]) => (
                 <li key={h}><Link className="link-underline hover:text-white" href={h}>{l}</Link></li>
-              ))}
-            </ul>
-            <h3 className="mt-8 font-sans text-xs font-semibold tracking-[0.2em] uppercase text-white/45">Sectors</h3>
-            <ul className="mt-5 grid grid-cols-2 gap-x-5 gap-y-2.5 text-[14px] leading-snug sm:grid-cols-1">
-              {industries.map((i) => (
-                <li key={i.slug}><Link className="link-underline hover:text-white" href={i.href ?? `/client-experience#${i.slug}`}>{i.title}</Link></li>
               ))}
             </ul>
           </div>
@@ -72,6 +83,10 @@ export function Footer() {
             <Link href="/book" className="btn-primary mt-8">Book a free consultation <ArrowUpRight className="h-4 w-4" /></Link>
           </div>
         </div>
+
+        {/* Services and sectors share one column grid and row height, so every entry lines up */}
+        <FooterList title="Services" className="grid-cols-1" items={services.map((x) => ({ key: x.slug, label: x.short, href: `/services/${x.slug}` }))} />
+        <FooterList title="Sectors" className="grid-cols-2" items={industries.map((x) => ({ key: x.slug, label: x.title, href: x.href ?? `/client-experience#${x.slug}` }))} />
 
         <div className="mt-16 select-none font-display text-[18vw] font-medium leading-[0.8] tracking-tight text-white/[0.04] lg:text-[13rem]" aria-hidden>
           Be heard.

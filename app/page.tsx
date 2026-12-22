@@ -175,15 +175,15 @@ export default function Home() {
         <div className="absolute inset-0 bg-gradient-to-b from-ink via-ink/80 to-ink" />
         <div className="container-x relative">
           <SectionHeading light eyebrow="Specialist sectors" title={<>Deep expertise in <em className="text-orange-bright">{industries.length}</em> sectors.</>} intro="Years inside these industries mean we already know the media, the regulations and the stories that work." />
-          <Stagger className="mt-14 grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-4 lg:grid-cols-4">
+          <Stagger className="mt-14 grid auto-rows-fr grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-4 lg:grid-cols-4">
             {industries.map((ind) => {
               const names = clients.filter((c) => c.industry === ind.slug).slice(0, 2).map((c) => c.name);
               return (
                 <StaggerItem key={ind.slug} className="h-full">
                   <Link href={ind.href ?? `/client-experience#${ind.slug}`} className="group flex h-full flex-col rounded-[22px] border border-white/10 bg-white/[0.04] p-4 backdrop-blur transition-all duration-500 hover:-translate-y-1 hover:border-orange/60 hover:bg-white/[0.08] sm:p-5">
                     <span className="grid h-10 w-10 place-items-center rounded-xl bg-orange/15 text-orange-bright"><Icon name={ind.icon} className="h-5 w-5" /></span>
-                    <h3 className="mt-4 flex-1 text-base font-medium leading-snug sm:text-lg">{ind.title}</h3>
-                    {names.length > 0 && <p className="mt-3 border-t border-white/10 pt-3 text-xs leading-relaxed text-white/50">{names.join(" · ")}</p>}
+                    <h3 className="mt-4 flex-1 text-base font-medium leading-snug sm:text-lg">{ind.title.replace("Telecommunications", "Telecom\u00ADmunications")}</h3>
+                    {names.length > 0 && <p className="mt-3 min-h-[5.7rem] border-t border-white/10 pt-3 text-xs leading-relaxed text-white/50 sm:min-h-[3.3rem]">{names.join(" · ")}</p>}
                   </Link>
                 </StaggerItem>
               );
