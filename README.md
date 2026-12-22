@@ -69,5 +69,4 @@ Next steps from the SEO strategy doc: Google Business Profile, Clutch + UAE dire
 
 ## Assets
 
-- `../_archive` (next to this folder) holds a full mirror of the old alisapr.com (HTML, CSS, all images) plus `site-content.txt`.
 - Logo is unchanged (`/public/logo-alisa-pr.png`, light version for dark backgrounds).
