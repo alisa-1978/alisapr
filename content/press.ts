@@ -38,7 +38,7 @@ export const press: PressItem[] = [
     excerpt: "The global men's grooming brand chose ALISA PR to build brand recognition across the UAE and Saudi Arabia.",
   },
   {
-    title: "Sushi Sumo & Bento appoints ALISA PR",
+    title: "Sumo Sushi & Bento appoints ALISA PR",
     outlet: "Campaign Middle East",
     url: "https://campaignme.com/sumo-sushi-bento-appoints-alisa-pr-as-its-pr-agency/",
     type: "Appointment",
@@ -58,6 +58,13 @@ export const press: PressItem[] = [
     type: "Feature",
     excerpt: "A leadership profile of Alisa D'Souza, her years in Dubai and the founding of ALISA PR in 2017.",
   },
+  {
+    title: "ALISA PR wins Ramadan campaign for Human Appeal International",
+    outlet: "MediaAvataar MENA",
+    url: "https://mediaavataarme.com/news/print/6702/alisa-pr-wins-ramadan-campaign-pr-with-ajman-government-entity-human-appeal-international/",
+    type: "Appointment",
+    excerpt: "The charity, an Ajman Government entity, chose ALISA PR to promote its Ramadan giving campaigns, smart services and new identity.",
+  },
 ];
 
-export const pressOutlets = ["Campaign Middle East", "Communicate", "Arabian Marketer", "Women Entrepreneurs Review", "WOW Business"];
+export const pressOutlets = ["Campaign Middle East", "Communicate", "Arabian Marketer", "Women Entrepreneurs Review", "MediaAvataar MENA", "WOW Business"];
