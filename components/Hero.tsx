@@ -159,11 +159,11 @@ export function Hero() {
 
             {/* markets */}
             <Float mx={mx} my={my} depth={22} delay={0.7} className="-left-[22%] top-[14%] hidden sm:block">
-              <div className="glass w-56 p-4">
-                <p className="text-[10px] font-bold tracking-[0.2em] uppercase text-orange-deep">Reaching audiences in</p>
-                <div className="mt-3 flex flex-wrap gap-1.5">
-                  {["UAE & GCC", "KSA", "Europe", "Asia", "Americas"].map((m) => (
-                    <span key={m} className="rounded-full bg-peach-soft px-2.5 py-1 text-xs font-medium">{m}</span>
+              <div className="glass w-64 p-4 pb-5">
+                <p className="text-center text-[10px] font-semibold tracking-[0.2em] uppercase text-orange-deep">Reaching audiences in</p>
+                <div className="mt-3.5 grid grid-cols-3 gap-2">
+                  {["UAE", "GCC", "MENA", "Europe", "Asia", "Americas"].map((m) => (
+                    <span key={m} className="rounded-full bg-gradient-to-br from-[#f3e6d8] to-[#ecd9c1] py-1.5 text-center text-xs font-medium text-ink shadow-[0_3px_8px_-3px_rgba(90,55,20,0.35),inset_0_1px_0_rgba(255,255,255,0.7)]">{m}</span>
                   ))}
                 </div>
               </div>

@@ -1,6 +1,6 @@
 export const site = {
   name: "ALISA PR",
-  legalName: "ALISA PR Communication Consultancy",
+  legalName: "ALISA PUBLIC RELATIONS LLC",
   founder: "Alisa D'Souza",
   founderTitle: "Founder & PR Consultant",
   url: "https://www.alisapr.com",
@@ -28,7 +28,7 @@ export const site = {
     { value: 21, suffix: "+", label: "industry sectors" },
     { value: 2017, suffix: "", label: "ALISA PR established", plain: true },
   ],
-  markets: ["UAE & GCC", "Saudi Arabia", "Europe", "Asia", "Americas"],
+  markets: ["UAE", "GCC", "MENA", "Europe", "Asia", "Americas"],
 } as const;
 
 export type NavItem = { label: string; href: string; children?: { label: string; href: string; desc?: string }[] };
@@ -43,7 +43,6 @@ export const mainNav: NavItem[] = [
     children: [
       { label: "Blog", href: "/blog", desc: "Answers on PR, media & search" },
       { label: "Press", href: "/press", desc: "ALISA PR in the news" },
-      { label: "Events", href: "/events", desc: "Launches, media events & awards" },
     ],
   },
 ];

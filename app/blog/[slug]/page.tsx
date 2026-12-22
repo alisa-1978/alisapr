@@ -41,7 +41,7 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
           </Reveal>
         </header>
         <div className="container-x mt-10 max-w-6xl">
-          <div className="relative aspect-[21/9] overflow-clip rounded-[32px]"><Image placeholder={shimmer} src={p.image} alt="" fill priority sizes="(max-width: 1320px) 100vw, 1220px" className="object-cover" /></div>
+          <div className="relative aspect-[21/9] overflow-clip rounded-[32px]"><Image placeholder={shimmer} src={p.image} alt="" fill priority sizes="(max-width: 1320px) 100vw, 1220px" className="object-cover object-[50%_30%]" /></div>
         </div>
         <div className="container-x mt-14 grid max-w-6xl gap-12 lg:grid-cols-[1fr_300px]">
           <div className="max-w-3xl">

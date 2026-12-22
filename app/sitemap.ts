@@ -10,7 +10,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return [
     s("/", 1, "weekly"),
     s("/about", 0.9), s("/services", 0.9), s("/book", 0.9), s("/contact", 0.8),
-    s("/client-experience", 0.8), s("/press", 0.7, "weekly"), s("/events", 0.6), s("/blog", 0.7, "weekly"), s("/sectors", 0.7),
+    s("/client-experience", 0.8), s("/press", 0.7, "weekly"), s("/blog", 0.7, "weekly"), s("/sectors", 0.7),
     ...services.map((x) => s(`/services/${x.slug}`, 0.85)),
     ...sectors.map((x) => s(`/sectors/${x.slug}`, 0.7)),
     ...posts.map((p) => s(`/blog/${p.slug}`, 0.6, "monthly", new Date(p.date))),

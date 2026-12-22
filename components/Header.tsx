@@ -187,7 +187,6 @@ export function Header() {
                   { label: "Services", href: "/services" },
                   { label: "Clients & experience", href: "/client-experience" },
                   { label: "Press", href: "/press" },
-                  { label: "Events", href: "/events" },
                   { label: "Blog", href: "/blog" },
                   { label: "Contact", href: "/contact" },
                 ].map((l, i) => (

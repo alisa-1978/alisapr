@@ -19,23 +19,23 @@ export type Post = {
 
 export const posts: Post[] = [
   {
-    slug: "how-much-does-pr-cost-in-dubai",
-    title: "How much does PR cost in Dubai?",
-    description: "What shapes PR fees in Dubai and the UAE, retainer vs project pricing, and how to get a proposal that fits your goals.",
+    slug: "how-much-does-pr-cost",
+    title: "How much does PR cost?",
+    description: "What shapes PR fees, retainer vs project pricing, and how to get a proposal that fits your goals.",
     category: "PR",
     date: "2026-11-24",
     readMinutes: 5,
-    image: "/images/dubai-business-bay-dusk.webp",
+    image: "/images/blog/pr-cost.webp",
     answer:
-      "PR in Dubai is priced either as a monthly retainer for ongoing visibility or as a fixed project fee for launches, events and announcements. The cost depends on scope, number of markets, languages, seniority of the team and how much content and event work is involved.",
+      "PR is priced either as a monthly retainer for ongoing visibility or as a fixed project fee for launches, events and announcements. The cost depends on scope, number of markets, languages, seniority of the team and how much content and event work is involved.",
     body: [
       { type: "h2", text: "Retainer or project: which do you need?" },
       { type: "p", text: "A retainer suits brands that want steady coverage, thought leadership and a partner on call. A project suits a single moment: a product launch, an opening, a funding announcement or an event. Many brands start with a project and move to a retainer once they see results." },
       { type: "h2", text: "What drives the price" },
       { type: "ul", items: [
         "Scope: media relations only, or also content, social, events and reporting.",
-        "Markets: UAE only, the wider GCC, or international outreach.",
-        "Languages: English, Arabic or both.",
+        "Markets: one city, one country or several regions.",
+        "Languages: one, or several.",
         "Seniority: who actually runs your account day to day.",
         "Events and production: venues, photography, influencer fees and travel are usually billed separately.",
       ] },
@@ -53,18 +53,18 @@ export const posts: Post[] = [
   {
     slug: "seo-vs-aeo-vs-geo",
     title: "SEO vs AEO vs GEO: what's the difference and which do you need?",
-    description: "A plain-English guide to search engine, answer engine and generative engine optimisation for brands in the UAE and beyond.",
+    description: "A plain-English guide to search engine, answer engine and generative engine optimisation for growing brands.",
     category: "Search & AI",
     date: "2026-11-18",
     readMinutes: 6,
-    image: "/images/dubai-skyline-sunset.webp",
+    image: "/images/blog/seo-aeo-geo.webp",
     answer:
       "SEO helps your website rank in search results. AEO helps your content get quoted as the direct answer in featured snippets, AI Overviews and voice search. GEO helps AI assistants like ChatGPT, Gemini and Perplexity mention and recommend your brand. Most brands need all three, built on the same foundation.",
     body: [
       { type: "h2", text: "SEO: be found" },
       { type: "p", text: "Search Engine Optimisation covers technical health, keywords, content and links. It makes sure Google can crawl your site, understands what you offer, and ranks you for the searches that bring customers." },
       { type: "h2", text: "AEO: be the answer" },
-      { type: "p", text: "Answer Engine Optimisation structures your expertise as clear questions and answers, with schema markup, so search engines can lift your answer directly. Think of questions like 'How much does PR cost in Dubai?' or 'What is crisis communication?'" },
+      { type: "p", text: "Answer Engine Optimisation structures your expertise as clear questions and answers, with schema markup, so search engines can lift your answer directly. Think of questions like 'How much does PR cost?' or 'What is crisis communication?'" },
       { type: "h2", text: "GEO: be recommended" },
       { type: "p", text: "Generative Engine Optimisation focuses on how AI assistants describe your brand. They rely on consistent facts, credible third-party mentions and readable pages. That is why PR coverage is one of the strongest GEO signals." },
       { type: "h2", text: "A simple 90-day plan" },
@@ -82,11 +82,11 @@ export const posts: Post[] = [
   {
     slug: "what-is-crisis-communication",
     title: "What is crisis communication, and what should you do in the first hour?",
-    description: "A practical guide to crisis communication for UAE businesses: what it is, the first-hour checklist and how to rebuild trust.",
+    description: "A practical guide to crisis communication for any business: what it is, the first-hour checklist and how to rebuild trust.",
     category: "Reputation",
     date: "2026-11-10",
     readMinutes: 5,
-    image: "/images/dubai-burj-golden-hour.webp",
+    image: "/images/blog/crisis-first-hour.webp",
     answer:
       "Crisis communication is how an organisation speaks to media, customers, employees and authorities when something goes wrong. In the first hour, gather the facts, agree one spokesperson, issue a short holding statement, and monitor coverage and social conversation closely.",
     body: [
@@ -105,25 +105,25 @@ export const posts: Post[] = [
     ],
   },
   {
-    slug: "how-to-get-featured-in-uae-media",
-    title: "How to get your brand featured in UAE media",
-    description: "What journalists in Dubai and the UAE look for, how to pitch, and the mistakes that send press releases straight to the bin.",
+    slug: "how-to-get-featured-in-the-media",
+    title: "How to get your brand featured in the media",
+    description: "What journalists look for, how to pitch, and the mistakes that send press releases straight to the bin.",
     category: "PR",
     date: "2026-11-02",
     readMinutes: 6,
-    image: "/images/dubai-skyline-sunset.webp",
+    image: "/images/blog/media-coverage.webp",
     answer:
-      "To get featured in UAE media, offer a genuinely newsworthy angle with local relevance, a credible spokesperson, good visuals and data, and pitch the right journalist personally at the right time. Relationships and timing matter as much as the story.",
+      "To get featured in the media, offer a genuinely newsworthy angle that matters to the audience, a credible spokesperson, good visuals and data, and pitch the right journalist personally at the right time. Relationships and timing matter as much as the story.",
     body: [
-      { type: "h2", text: "What makes a story newsworthy here" },
+      { type: "h2", text: "What makes a story newsworthy" },
       { type: "ul", items: [
-        "Local relevance: why it matters to people in the UAE or GCC now.",
+        "Relevance: why it matters to the audience now.",
         "Firsts and milestones: launches, openings, expansions, investments.",
         "Data and insight: original research or numbers journalists can cite.",
         "People: founders and experts with a point of view.",
       ] },
       { type: "h2", text: "Pitch like a partner, not a broadcaster" },
-      { type: "p", text: "Mass-mailed releases rarely land. Know what each journalist covers, tailor the angle, keep the email short, and offer interviews, images and exclusives. After 20 years in the region, this is where relationships make the difference." },
+      { type: "p", text: "Mass-mailed releases rarely land. Know what each journalist covers, tailor the angle, keep the email short, and offer interviews, images and exclusives. After 20 years in PR, I know this is where relationships make the difference." },
       { type: "h2", text: "Common mistakes" },
       { type: "ul", items: [
         "Writing an advert instead of a news story.",
@@ -134,15 +134,15 @@ export const posts: Post[] = [
     ],
   },
   {
-    slug: "meta-ads-for-uae-brands",
-    title: "Meta ads for UAE brands: what actually works",
-    description: "Tracking, creative and testing principles for running profitable Facebook and Instagram ads in Dubai and the GCC.",
+    slug: "meta-ads-what-works",
+    title: "Meta ads: what actually works",
+    description: "Tracking, creative and testing principles for running profitable Facebook and Instagram ads.",
     category: "Social & Ads",
     date: "2026-10-27",
     readMinutes: 5,
-    image: "/images/dubai-business-bay-dusk.webp",
+    image: "/images/blog/meta-ads.webp",
     answer:
-      "Profitable Meta ads in the UAE start with accurate tracking (Pixel plus Conversions API), native-looking creative made for each placement, structured tests at controlled budgets, and fast scaling of what works. PR and social proof make ads convert better.",
+      "Profitable Meta ads start with accurate tracking (Pixel plus Conversions API), native-looking creative made for each placement, structured tests at controlled budgets, and fast scaling of what works. PR and social proof make ads convert better.",
     body: [
       { type: "h2", text: "Fix tracking first" },
       { type: "p", text: "Without the Pixel, Conversions API and GA4 events set up properly, Meta's algorithm optimises blind. Measure leads, calls, WhatsApp clicks and purchases from day one." },

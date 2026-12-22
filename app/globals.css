@@ -308,7 +308,7 @@
 .svc-hd{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.03em}
 .svc-hd b{font-size:16px;font-weight:900;letter-spacing:-.03em;color:var(--color-orange);white-space:nowrap}
 .svc-orange .svc-hd b{color:#fff}
-.svc-hd h3{margin:0;font:inherit;text-align:right;opacity:.85}
+.svc-hd h3{margin:0;font:inherit;font-size:min(11px,4cqi);text-align:right;opacity:.85}
 .svc-h{margin:14px 0;font-weight:900;text-transform:uppercase;letter-spacing:-.045em;line-height:.9;font-size:clamp(26px,10.5cqi,44px)}
 .svc-o{color:var(--color-orange)}
 .svc-orange .svc-o{color:#fff}

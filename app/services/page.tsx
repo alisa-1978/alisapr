@@ -34,7 +34,7 @@ export default function ServicesPage() {
 
       <section className="pb-20">
         <div className="container-x">
-          <SectionHeading eyebrow="Core" title="Public relations" intro="Media relations, reputation, spokespeople and events, led personally by Alisa." />
+          <SectionHeading eyebrow="Core" title="Public relations" />
           <Stagger className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
             {prServices.map((s) => <StaggerItem key={s.slug} className="h-full"><ServiceCard s={s} /></StaggerItem>)}
           </Stagger>
@@ -43,8 +43,8 @@ export default function ServicesPage() {
 
       <section className="bg-sand/60 py-20 lg:py-28">
         <div className="container-x">
-          <SectionHeading eyebrow="Growth" title="Digital marketing, search & web" intro="The channels that turn credibility into enquiries, delivered by specialists and coordinated by Alisa." />
-          <Stagger className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+          <SectionHeading eyebrow="Growth" title="Digital marketing, search & web" />
+          <Stagger className="mt-10 grid gap-5 sm:grid-cols-2 xl:grid-cols-4">
             {growthServices.map((s) => <StaggerItem key={s.slug} className="h-full"><ServiceCard s={s} /></StaggerItem>)}
           </Stagger>
         </div>

@@ -54,8 +54,8 @@ export function Footer() {
             <h3 className="font-sans text-xs font-semibold tracking-[0.2em] uppercase text-white/45">Explore</h3>
             <ul className="mt-5 space-y-2.5 text-[15px]">
               {[
-                ["About ALISA PR", "/about"], ["Client experience", "/client-experience"], ["Press", "/press"], ["Events", "/events"],
-                ["Blog", "/blog"], ["Contact", "/contact"], ["Book a call", "/book"],
+                ["About ALISA PR", "/about"], ["Client experience", "/client-experience"], ["Press", "/press"],
+                ["Blog", "/blog"], ["Contact", "/contact"],
               ].map(([l, h]) => (
                 <li key={h}><Link className="link-underline hover:text-white" href={h}>{l}</Link></li>
               ))}

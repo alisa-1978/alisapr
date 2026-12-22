@@ -8,8 +8,8 @@ import { posts } from "@/content/posts";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta({
-  title: "PR, Search & AI Insights Blog | ALISA PR Dubai",
-  description: "Straight answers on PR costs in Dubai, crisis communication, getting featured in UAE media, Meta ads, SEO, AEO and GEO from Alisa D'Souza.",
+  title: "PR, Search & AI Insights Blog | ALISA PR",
+  description: "Straight answers on PR costs, crisis communication, getting featured in the media, Meta ads, SEO, AEO and GEO from Alisa D'Souza.",
   path: "/blog",
 });
 

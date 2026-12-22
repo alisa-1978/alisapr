@@ -25,7 +25,6 @@ Deploy anywhere that runs Next.js (Vercel recommended). Add the same env vars fr
 | `/sectors`, `/sectors/[slug]` | Healthcare, Consumer & Lifestyle, Business & Finance, Trade & Technology, Corporate |
 | `/client-experience` | Experience journey, testimonials (`/testimonials` redirects here), full client logo wall by sector |
 | `/press` | Real coverage (Campaign ME, Communicate, Arabian Marketer, WER) + award |
-| `/events` | Event formats and highlights |
 | `/blog`, `/blog/[slug]` | 5 Q&A articles written for AEO (short answer first + FAQ schema) |
 | `/contact` | "Talk to Alisa" form → email (name, email, phone, company, services, query) |
 | `/book` | 3-step booking → Google Calendar event + Meet link, invites to both parties |

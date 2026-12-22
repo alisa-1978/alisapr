@@ -2,7 +2,7 @@ export type Service = {
   slug: string;
   title: string;
   short: string;
-  /** Shorter name for the Services menu and footer, so it fits on one line. Falls back to `short`. */
+  /** Shorter name for the Services menu, footer and cards, so it fits on one line. Falls back to `short`. */
   menu?: string;
   group: "pr" | "growth";
   icon: string;

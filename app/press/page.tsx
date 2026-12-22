@@ -52,15 +52,23 @@ export default function PressPage() {
               <p className="mt-5 font-display text-2xl">PR & Marketing Recognition 2026</p>
               <p className="mt-1 text-sm text-muted">Business Frontier Leadership Conclave & Awards, Dubai</p>
             </div>
-            <div className="mt-5 rounded-[28px] border border-white/15 bg-black bg-[radial-gradient(70%_70%_at_88%_18%,#303032,transparent),radial-gradient(60%_60%_at_15%_85%,#2a2a2c,transparent)] px-6 py-9 text-center text-white">
-              <div className="flex items-center gap-4">
-                <span aria-hidden="true" className="h-px flex-1 bg-gradient-to-r from-transparent to-peach/70" />
-                <p className="text-xs font-medium tracking-[0.2em] uppercase text-peach">Media enquiries</p>
-                <span aria-hidden="true" className="h-px flex-1 bg-gradient-to-l from-transparent to-peach/70" />
-              </div>
-              <h2 className="mt-6 font-display text-[1.75rem] font-light leading-[1.2] text-white sm:text-[2rem]">Want <strong className="font-bold">ALISA</strong> PR <br />for your next story?</h2>
-              <p className="mx-auto mt-4 max-w-xs text-sm leading-relaxed text-white/70">For interviews, speaking engagements, or expert comment, get in touch.</p>
-              <a href={`mailto:${site.email}?subject=Media%20enquiry`} className="btn-primary mt-6"><Mail className="h-4 w-4" /> {site.email}</a>
+          </Reveal>
+        </div>
+      </section>
+
+      <section className="pb-20">
+        <div className="container-x">
+          <Reveal>
+            <p className="mx-auto max-w-2xl text-center font-display text-xl leading-relaxed text-ink/80 sm:text-2xl">
+              Recent work and full portfolio available on request — see latest on{" "}
+              {[["Instagram", site.social.instagram], ["Facebook", site.social.facebook], ["LinkedIn", site.social.linkedinAlisa]].map(([label, href], i) => (
+                <span key={label}>{["", ", ", " and "][i]}<a href={href} target="_blank" rel="noopener" className="font-semibold text-orange-deep underline decoration-1 underline-offset-4 hover:text-orange">{label}</a></span>
+              ))}.
+            </p>
+            <div className="mt-10 rounded-[32px] border border-white/15 bg-black bg-[radial-gradient(70%_70%_at_88%_18%,#232325,transparent),radial-gradient(60%_60%_at_15%_85%,#1d1d1f,transparent)] px-6 py-16 text-center text-white sm:py-24">
+              <h2 className="font-display text-[2rem] font-light leading-[1.15] text-white sm:text-5xl lg:text-6xl">Want ALISA PR for your next story?</h2>
+              <p className="mt-5 tracking-[0.1em] text-white/70">Get in touch.</p>
+              <a href={`mailto:${site.email}`} className="btn-primary mt-8"><Mail className="h-4 w-4" /> {site.email}</a>
             </div>
           </Reveal>
         </div>
