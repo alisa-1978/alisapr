@@ -56,7 +56,7 @@ export function Footer() {
             <h3 className="mt-8 font-sans text-xs font-semibold tracking-[0.2em] uppercase text-white/45">Sectors</h3>
             <ul className="mt-5 grid grid-cols-2 gap-x-5 gap-y-2.5 text-[14px] leading-snug sm:grid-cols-1">
               {industries.map((i) => (
-                <li key={i.slug}><Link className="link-underline hover:text-white" href={`/client-experience#${i.slug}`}>{i.title}</Link></li>
+                <li key={i.slug}><Link className="link-underline hover:text-white" href={i.href ?? `/client-experience#${i.slug}`}>{i.title}</Link></li>
               ))}
             </ul>
           </div>

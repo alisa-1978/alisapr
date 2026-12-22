@@ -4,10 +4,11 @@ export type IndustrySlug =
   | "real-estate" | "design-architecture" | "fintech" | "education" | "sports" | "consumer-electronics"
   | "lifestyle" | "hospitality" | "travel-aviation" | "fashion-beauty" | "food-beverage" | "healthcare" | "retail"
   | "loyalty-rewards" | "motoring" | "oil-gas" | "telecommunications" | "sustainability" | "government-non-profit"
-  | "awards-events";
+  | "awards-events" | "celebrities";
 
-/** Client industries, in the order used on Alisa's CV. Each maps to one of the 5 sector pages. */
-export const industries: { slug: IndustrySlug; title: string; sector: SectorSlug; icon: string }[] = [
+/** Client industries, in the order used on Alisa's CV. Each maps to one of the 5 sector pages.
+ *  Set `href` while an industry has no clients listed, since it has no section on /client-experience to jump to. */
+export const industries: { slug: IndustrySlug; title: string; sector: SectorSlug; icon: string; href?: string }[] = [
   { slug: "real-estate", title: "Real Estate", sector: "business-finance", icon: "Building2" },
   { slug: "design-architecture", title: "Design & Architecture", sector: "consumer-lifestyle", icon: "PencilRuler" },
   { slug: "fintech", title: "Fintech, Blockchain & Cryptocurrency", sector: "business-finance", icon: "Wallet" },
@@ -28,4 +29,5 @@ export const industries: { slug: IndustrySlug; title: string; sector: SectorSlug
   { slug: "sustainability", title: "Sustainability", sector: "corporate", icon: "Leaf" },
   { slug: "government-non-profit", title: "Government & Non-Profit", sector: "corporate", icon: "Landmark" },
   { slug: "awards-events", title: "Awards & Industry Events", sector: "corporate", icon: "Award" },
+  { slug: "celebrities", title: "Celebrities", sector: "consumer-lifestyle", icon: "Star", href: "/sectors/consumer-lifestyle" },
 ];
