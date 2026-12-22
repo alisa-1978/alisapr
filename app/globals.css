@@ -342,6 +342,7 @@
 .sv-t-or{background:var(--color-orange);color:#000}.sv-t-or2{background:var(--color-orange);color:#fff}
 .sv-t-grey{background:#bdbab4;color:#000}.sv-t-wh{background:#fff;color:#000}.sv-t-ph{background:#2a2a2a}
 .sv-t-heart{background:#1c1c1c;color:var(--color-orange);align-items:center;justify-content:center;font-size:13cqi}
+.sv-shade{position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(0,0,0,.75),rgba(0,0,0,.15))}
 .sv-glow{position:absolute;inset:0;z-index:1;background:radial-gradient(60% 55% at 50% 100%,rgba(236,91,19,.85),transparent 70%)}
 .sv-pol{position:absolute;z-index:1;width:56%;aspect-ratio:1;border-radius:10px;overflow:hidden;border:5px solid #fff;background:#222}
 .sv-label{position:absolute;left:10%;top:7%;font-size:12px;font-weight:900;text-transform:uppercase;color:#111}
