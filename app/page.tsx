@@ -16,7 +16,7 @@ import { KineticBand } from "@/components/KineticBand";
 import { RevealImage, Parallax } from "@/components/Parallax";
 import { ProcessLine } from "@/components/ProcessLine";
 import { clients, featuredClients, logoClients } from "@/content/clients";
-import { getService, growthServices, prServices } from "@/content/services";
+import { growthServices, prServices } from "@/content/services";
 import { industries } from "@/content/industries";
 import { press } from "@/content/press";
 import { posts } from "@/content/posts";
@@ -40,7 +40,6 @@ const process = [
 ];
 
 export default function Home() {
-  const pr = getService("public-relations")!;
   const rest = logoClients.filter((c) => !c.featured);
   const half = Math.ceil(rest.length / 2);
 
@@ -126,47 +125,24 @@ export default function Home() {
             <Reveal><Link href="/services" className="btn-ghost shrink-0">All services <ArrowUpRight className="h-4 w-4" /></Link></Reveal>
           </div>
 
-          <div className="mt-14 grid gap-5 lg:grid-cols-[1.15fr_1fr]">
-            <Reveal className="h-full">
-              <Tilt className="group h-full rounded-[32px]" max={5}>
-              <Link href={`/services/${pr.slug}`} className="grain group relative flex h-full min-h-[520px] flex-col overflow-clip rounded-[32px] bg-gradient-to-br from-orange via-[#e8530f] to-orange-deep p-8 text-white sm:p-10">
-                <div className="absolute -right-24 -top-24 h-80 w-80 rounded-full border border-white/20" />
-                <div className="absolute -right-10 -top-10 h-56 w-56 rounded-full border border-white/20" />
-                <span className="text-xs font-semibold tracking-[0.22em] uppercase text-white/75">Primary service</span>
-                <h3 className="mt-5 max-w-md font-display text-4xl font-medium leading-[1.05] sm:text-5xl">Public relations that earns trust.</h3>
-                <p className="mt-5 max-w-lg text-lg leading-relaxed text-white/85">{pr.summary}</p>
-                <ul className="mt-8 grid gap-2.5 text-[15px] sm:grid-cols-2">
-                  {pr.included.slice(0, 8).map((i) => (
-                    <li key={i} className="flex items-start gap-2.5"><Check className="mt-0.5 h-4 w-4 shrink-0 text-peach" />{i}</li>
-                  ))}
-                </ul>
-                <span className="mt-auto inline-flex items-center gap-2 pt-10 font-semibold">
-                  Explore PR services
-                  <span className="grid h-10 w-10 place-items-center rounded-full bg-white text-orange transition-transform duration-500 group-hover:rotate-45"><ArrowUpRight className="h-5 w-5" /></span>
-                </span>
-              </Link>
-              </Tilt>
-            </Reveal>
-            <Stagger className="grid gap-5 sm:grid-cols-2">
-              {prServices.slice(1).map((s) => (
-                <StaggerItem key={s.slug}><ServiceCard s={s} /></StaggerItem>
-              ))}
-              <StaggerItem>
-                <Link href="/book" className="flex h-full flex-col justify-between rounded-[26px] bg-ink p-7 text-white transition hover:bg-ink-soft">
-                  <p className="font-display text-2xl leading-tight">Not sure what you need?</p>
-                  <p className="mt-3 text-[15px] text-white/70">Tell Alisa your goal. She&apos;ll recommend the right mix, honestly.</p>
-                  <span className="mt-6 inline-flex items-center gap-1.5 text-sm font-semibold text-peach">Book a free call <ArrowUpRight className="h-4 w-4" /></span>
-                </Link>
-              </StaggerItem>
-            </Stagger>
-          </div>
+          <Stagger className="mt-14 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+            {prServices.map((s) => (
+              <StaggerItem key={s.slug} className="h-full"><ServiceCard s={s} /></StaggerItem>
+            ))}
+          </Stagger>
+          <Reveal className="mt-5">
+            <Link href="/book" className="group flex flex-col items-start justify-between gap-4 rounded-[22px] bg-ink p-6 text-white transition hover:bg-ink-soft sm:flex-row sm:items-center sm:p-7">
+              <p className="text-2xl font-black uppercase leading-none tracking-[-0.04em] sm:text-3xl">Not sure what you need? <span className="text-orange">Ask Alisa.</span></p>
+              <span className="inline-flex shrink-0 items-center gap-1.5 text-sm font-semibold text-peach">Book a free call <ArrowUpRight className="h-4 w-4 transition-transform duration-500 group-hover:-translate-y-0.5 group-hover:translate-x-0.5" /></span>
+            </Link>
+          </Reveal>
 
           <Reveal className="mt-20">
             <p className="eyebrow">Growth & digital services</p>
           </Reveal>
           <Stagger className="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
-            {growthServices.map((s, i) => (
-              <StaggerItem key={s.slug}><ServiceCard s={s} index={i} /></StaggerItem>
+            {growthServices.map((s) => (
+              <StaggerItem key={s.slug} className="h-full"><ServiceCard s={s} /></StaggerItem>
             ))}
           </Stagger>
         </div>

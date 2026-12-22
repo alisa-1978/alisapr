@@ -13,7 +13,7 @@ export function PageHero({
       <div className="pointer-events-none absolute -left-32 top-40 h-[320px] w-[320px] rounded-full bg-[radial-gradient(closest-side,rgba(236,91,19,0.12),transparent)]" />
       <div className="container-x relative">
         <Breadcrumbs items={crumbs} />
-        <div className={`mt-8 grid gap-12 ${aside ? "lg:grid-cols-[1.25fr_1fr] lg:items-end" : ""}`}>
+        <div className={`mt-8 grid gap-12 ${aside ? "lg:grid-cols-[1.25fr_1fr] lg:items-center" : ""}`}>
           <Reveal immediate>
             {eyebrow && <p className="eyebrow">{eyebrow}</p>}
             <h1 className="h-display mt-5 max-w-5xl">{title}</h1>

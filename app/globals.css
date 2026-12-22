@@ -298,3 +298,59 @@
     transition-duration: 0.01ms !important;
   }
 }
+
+/* ───────── Editorial service cards (Gen Z energy, grown-up credibility) ───────── */
+.svc{container-type:inline-size;position:relative;display:flex;flex-direction:column;height:100%;border-radius:22px;padding:18px;overflow:clip;background:#111;color:#fff;border:1px solid #232323;transition:transform .5s var(--ease-out-expo),box-shadow .5s var(--ease-out-expo)}
+.svc:hover{transform:translateY(-6px);box-shadow:0 30px 60px -28px rgba(17,17,17,.55)}
+.svc:focus-visible{outline:3px solid var(--color-orange);outline-offset:3px}
+.svc-orange{background:var(--color-orange);border-color:var(--color-orange);color:#111}
+.svc-white{background:#fff;border-color:#e7e1db;color:#111}
+.svc-hd{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.03em}
+.svc-hd b{font-size:16px;font-weight:900;letter-spacing:-.03em;color:var(--color-orange);white-space:nowrap}
+.svc-orange .svc-hd b{color:#fff}
+.svc-hd h3{margin:0;font:inherit;text-align:right;opacity:.85}
+.svc-h{margin:14px 0;font-weight:900;text-transform:uppercase;letter-spacing:-.045em;line-height:.9;font-size:clamp(26px,10.5cqi,44px)}
+.svc-o{color:var(--color-orange)}
+.svc-orange .svc-o{color:#fff}
+.svc-v{position:relative;aspect-ratio:4/3;border-radius:14px;overflow:hidden}
+.svc-p{margin:14px 0 0;flex:1;font-size:14px;line-height:1.5;opacity:.72}
+.svc-orange .svc-p{opacity:.85}
+.svc-ft{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:14px;font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.02em}
+.svc-cta{display:inline-flex;align-items:center;gap:6px}
+.svc-n{color:var(--color-orange);font-size:13px}
+.svc-orange .svc-n{color:#fff}
+
+/* scenes */
+.sv{position:absolute;inset:0;overflow:hidden;isolation:isolate;font-family:var(--font-sans)}
+.sv-black{background:#000}.sv-orange{background:var(--color-orange)}.sv-paper{background:#fff;border:1px solid #e7e1db;border-radius:14px}
+.sv-poster{background:transparent;border-top:2px solid #111;border-radius:0;color:#111}
+.sv-img{position:absolute;max-width:none;width:auto;transition:transform .8s var(--ease-out-expo)}
+.svc:hover .sv-img{transform:scale(1.04)}
+.sv-flash{position:absolute;inset:0;z-index:2;pointer-events:none;background:radial-gradient(45% 40% at var(--fx,30%) var(--fy,20%),rgba(255,255,255,.4),transparent 70%)}
+.sv-chip{position:absolute;z-index:4;left:10px;bottom:10px;max-width:calc(100% - 20px);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;background:rgba(10,10,10,.85);color:#fff;font-size:11px;font-weight:600;border-radius:99px;padding:6px 11px}
+.sv-chip-or{background:var(--color-orange)}.sv-chip-wh{background:#fff;color:#111}
+.sv-chip-tr{left:auto;right:10px;bottom:auto;top:10px}.sv-chip-r{left:auto;right:10px}
+.sv-stack{position:absolute;inset:0;z-index:1;display:flex;flex-direction:column;justify-content:center;padding:6px 10px;font-weight:900;text-transform:uppercase;letter-spacing:-.05em;line-height:.82;font-size:15cqi;color:#fff}
+.sv-poster .sv-stack{color:#111;padding-left:0;font-size:16cqi}
+.sv-stack span{display:block;white-space:nowrap}
+.sv-center{align-items:flex-start}.sv-xl{font-size:19cqi}.sv-bottom{justify-content:flex-end;padding-bottom:8px}
+.sv-stroke{color:transparent;-webkit-text-stroke:1.5px #fff}
+.sv-or{color:var(--color-orange)}
+.sv-poster .sv-white{color:#fff}
+.sv-tiles{display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(3,1fr);gap:5px;padding:5px;background:#000}
+.sv-t{position:relative;overflow:hidden;border-radius:8px;display:flex;align-items:flex-end;padding:7px;font-weight:900;text-transform:uppercase;letter-spacing:-.03em;line-height:.92;font-size:5cqi}
+.sv-t-or{background:var(--color-orange);color:#000}.sv-t-or2{background:var(--color-orange);color:#fff}
+.sv-t-grey{background:#bdbab4;color:#000}.sv-t-wh{background:#fff;color:#000}.sv-t-ph{background:#2a2a2a}
+.sv-t-heart{background:#1c1c1c;color:var(--color-orange);align-items:center;justify-content:center;font-size:13cqi}
+.sv-glow{position:absolute;inset:0;z-index:1;background:radial-gradient(60% 55% at 50% 100%,rgba(236,91,19,.85),transparent 70%)}
+.sv-pol{position:absolute;z-index:1;width:56%;aspect-ratio:1;border-radius:10px;overflow:hidden;border:5px solid #fff;background:#222}
+.sv-label{position:absolute;left:10%;top:7%;font-size:12px;font-weight:900;text-transform:uppercase;color:#111}
+.sv-bars{position:absolute;inset:18% 10% 12%;display:flex;align-items:flex-end;gap:8px;border-bottom:3px solid #111}
+.sv-bars i{flex:1;background:#111}.sv-bars .sv-bar-or{background:var(--color-orange)}
+.sv-search{position:absolute;z-index:2;left:10px;right:10px;top:10px;background:#fff;color:#555;border-radius:99px;padding:7px 12px;font-size:11px}
+.sv-answer{position:absolute;z-index:2;left:10px;right:26px;top:46px;background:#1f1f1f;color:#ddd;border-radius:10px;padding:8px 11px;font-size:11px;line-height:1.4}
+.sv-answer b:last-of-type{color:#fff}
+.sv-corner{position:absolute;z-index:3;width:24px;height:24px;border-style:solid;border-color:#fff}
+.sv-rec{position:absolute;z-index:3;left:42px;top:14px;color:#fff;font-size:10px;font-weight:700}
+.sv-tc{position:absolute;z-index:3;right:42px;top:14px;color:#fff;font:600 10px ui-monospace,Menlo,monospace}
+@media (prefers-reduced-motion:reduce){.svc,.sv-img{transition:none}.svc:hover{transform:none}.svc:hover .sv-img{transform:none}}

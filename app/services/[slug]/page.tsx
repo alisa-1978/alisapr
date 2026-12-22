@@ -6,6 +6,8 @@ import { PageHero } from "@/components/PageHero";
 import { SectionHeading } from "@/components/SectionHeading";
 import { Reveal, Stagger, StaggerItem } from "@/components/Reveal";
 import { ServiceCard } from "@/components/ServiceCard";
+import { ServiceVisual } from "@/components/ServiceVisual";
+import { getServiceVisual } from "@/content/serviceVisuals";
 import { FAQ } from "@/components/FAQ";
 import { CTASection } from "@/components/CTASection";
 import { LogoMarquee } from "@/components/LogoMarquee";
@@ -34,6 +36,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 export default async function ServicePage({ params }: { params: Promise<{ slug: string }> }) {
   const s = getService((await params).slug);
   if (!s) notFound();
+  const v = getServiceVisual(s.slug);
   const related = services.filter((x) => x.slug !== s.slug && (x.group === s.group || x.slug === "public-relations")).slice(0, 3);
 
   return (
@@ -44,8 +47,10 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
         title={s.headline}
         intro={s.intro}
         aside={
-          <div className="relative overflow-clip rounded-[32px] bg-ink p-8 text-white">
+          <div className="relative overflow-clip rounded-[32px] bg-ink p-8 text-white [container-type:inline-size]">
             <div className="absolute -right-16 -top-16 h-56 w-56 rounded-full bg-orange/30 blur-3xl" />
+            <p className="svc-h relative !mt-0">{v.line1}<br /><span className="svc-o">{v.line2}</span></p>
+            <div className="svc-v relative mb-6 !aspect-[16/9]"><ServiceVisual kind={v.kind} tag={v.tag} /></div>
             <div className="relative flex flex-wrap items-center gap-3">
               <span className="grid h-14 w-14 place-items-center rounded-2xl bg-orange text-white"><Icon name={s.icon} className="h-7 w-7" /></span>
               {s.highlight && <span className="inline-flex items-center gap-1.5 rounded-full bg-orange/20 px-3.5 py-1.5 text-sm font-semibold text-orange-bright ring-1 ring-orange/40"><Zap className="h-4 w-4" />{s.highlight}</span>}
@@ -249,7 +254,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
             <SectionHeading eyebrow="Pairs well with" title="Related services" />
             <Link href="/services" className="hidden items-center gap-1 font-semibold text-orange-deep hover:underline sm:inline-flex">All services <ArrowUpRight className="h-4 w-4" /></Link>
           </div>
-          <div className="mt-10 grid gap-5 md:grid-cols-3">
+          <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
             {related.map((r) => <ServiceCard key={r.slug} s={r} />)}
           </div>
         </div>
