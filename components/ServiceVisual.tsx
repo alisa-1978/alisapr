@@ -1,24 +1,14 @@
 import Image from "next/image";
 import type { VisualKind } from "@/content/serviceVisuals";
 
-const ALISA = "/images/visuals/alisa-bw.webp";
 const SKYLINE = "/images/visuals/skyline-bw.webp";
 const BURJ = "/images/visuals/burj-bw.webp";
+const STUDIO = "/images/visuals/media-production.webp";
 
 /** Black-and-white flash photo, absolutely positioned inside the visual frame. */
 function Photo({ src, w, h, style, sizes = "420px" }: { src: string; w: number; h: number; style: React.CSSProperties; sizes?: string }) {
   return <Image src={src} alt="" width={w} height={h} sizes={sizes} className="sv-img" style={style} />;
 }
-const Alisa = (style: React.CSSProperties, sizes?: string) => <Photo src={ALISA} w={760} h={1135} style={style} sizes={sizes} />;
-
-const Corners = () => (
-  <>
-    <i className="sv-corner" style={{ left: 10, top: 10, borderWidth: "3px 0 0 3px" }} />
-    <i className="sv-corner" style={{ right: 10, top: 10, borderWidth: "3px 3px 0 0" }} />
-    <i className="sv-corner" style={{ left: 10, bottom: 10, borderWidth: "0 0 3px 3px" }} />
-    <i className="sv-corner" style={{ right: 10, bottom: 10, borderWidth: "0 3px 3px 0" }} />
-  </>
-);
 
 /** Decorative editorial scene for a service. Purely visual: hidden from assistive tech. */
 export function ServiceVisual({ kind, tag }: { kind: VisualKind; tag: string }) {
@@ -26,8 +16,17 @@ export function ServiceVisual({ kind, tag }: { kind: VisualKind; tag: string }) 
     case "press":
       return (
         <div className="sv sv-black" aria-hidden="true">
-          {Alisa({ height: "150%", left: "50%", top: "-4%", translate: "-46% 0" })}
-          <div className="sv-flash" style={{ ["--fx" as string]: "60%" }} />
+          <Photo src={SKYLINE} w={1100} h={733} style={{ height: "100%", left: "50%", translate: "-50% 0", opacity: 0.55 }} />
+          <div className="sv-clip" style={{ left: "8%", top: "12%", width: "62%", rotate: "-5deg" }}>
+            <small>The Morning Edition</small>
+            <b>Local brand,<br />global stage</b>
+            <i /><i style={{ width: "70%" }} />
+          </div>
+          <div className="sv-clip sv-clip-or" style={{ right: "8%", top: "44%", width: "44%", rotate: "5deg" }}>
+            <small>Exclusive</small>
+            <b>The interview</b>
+          </div>
+          <div className="sv-flash" style={{ ["--fx" as string]: "70%" }} />
           <span className="sv-chip">{tag}</span>
         </div>
       );
@@ -53,7 +52,7 @@ export function ServiceVisual({ kind, tag }: { kind: VisualKind; tag: string }) 
       return (
         <div className="sv sv-tiles" aria-hidden="true">
           <div className="sv-t sv-t-or" style={{ gridColumn: "span 2" }}>No filter.<br />Just story.</div>
-          <div className="sv-t sv-t-ph">{Alisa({ height: "240%", left: "-60%", top: "-6%" }, "160px")}</div>
+          <div className="sv-t sv-t-ph"><Photo src={BURJ} w={1100} h={687} sizes="160px" style={{ height: "100%", left: "-80%" }} /></div>
           <div className="sv-t sv-t-grey">@creator ✓</div>
           <div className="sv-t sv-t-heart" style={{ gridRow: "span 2" }}>♥</div>
           <div className="sv-t sv-t-wh">Collab</div>
@@ -64,8 +63,9 @@ export function ServiceVisual({ kind, tag }: { kind: VisualKind; tag: string }) 
     case "onair":
       return (
         <div className="sv sv-orange" aria-hidden="true">
-          {Alisa({ height: "230%", left: "-48%", top: "-8%" })}
-          <div className="sv-flash" style={{ ["--fx" as string]: "40%", ["--fy" as string]: "25%" }} />
+          <div className="sv-stack sv-onair"><span>On</span><span className="sv-white">air</span></div>
+          <svg className="sv-mic" viewBox="0 0 80 160" aria-hidden="true"><rect x="14" y="4" width="52" height="70" rx="26" fill="#111" /><g stroke="#3a3a3a" strokeWidth="2"><path d="M20 24h40M18 34h44M18 44h44M20 54h40" /></g><rect x="34" y="74" width="12" height="86" fill="#111" /><rect x="26" y="74" width="28" height="10" rx="3" fill="#fff" /></svg>
+          <div className="sv-flash" style={{ ["--fx" as string]: "70%", ["--fy" as string]: "20%" }} />
           <span className="sv-chip">{tag}</span>
         </div>
       );
@@ -82,7 +82,7 @@ export function ServiceVisual({ kind, tag }: { kind: VisualKind; tag: string }) 
       return (
         <div className="sv sv-black" aria-hidden="true">
           <div className="sv-pol" style={{ left: "8%", top: "8%", rotate: "-6deg" }}><Photo src={SKYLINE} w={1100} h={733} sizes="240px" style={{ height: "100%", left: "-30%" }} /></div>
-          <div className="sv-pol" style={{ right: "8%", bottom: "8%", rotate: "5deg" }}>{Alisa({ height: "200%", left: "-30%", top: "-8%" }, "240px")}</div>
+          <div className="sv-pol" style={{ right: "8%", bottom: "8%", rotate: "5deg" }}><Photo src={BURJ} w={1100} h={687} sizes="240px" style={{ height: "100%", left: "-40%" }} /></div>
           <span className="sv-chip sv-chip-or sv-chip-tr">{tag}</span>
         </div>
       );
@@ -108,11 +108,7 @@ export function ServiceVisual({ kind, tag }: { kind: VisualKind; tag: string }) 
     case "viewfinder":
       return (
         <div className="sv sv-black" aria-hidden="true">
-          {Alisa({ height: "140%", left: "50%", top: "-2%", translate: "-50% 0" })}
-          <Corners />
-          <span className="sv-rec"><span className="sv-or">●</span> REC</span>
-          <span className="sv-tc">00:01:24:08</span>
-          <div className="sv-flash" style={{ ["--fx" as string]: "50%", ["--fy" as string]: "30%" }} />
+          <Photo src={STUDIO} w={1100} h={703} style={{ height: "100%", left: "50%", translate: "-50% 0" }} />
           <span className="sv-chip">{tag}</span>
         </div>
       );
