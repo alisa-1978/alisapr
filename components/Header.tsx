@@ -82,9 +82,9 @@ export function Header() {
                           animate={{ opacity: 1, y: 0 }}
                           exit={{ opacity: 0, y: 6 }}
                           transition={{ duration: 0.25, ease: [0.16, 1, 0.3, 1] }}
-                          className="absolute left-1/2 top-full w-[760px] -translate-x-1/2 pt-3"
+                          className="absolute left-1/2 top-full w-[720px] -translate-x-1/2 pt-3"
                         >
-                          <div className="grid grid-cols-[1.05fr_1fr] gap-2 rounded-3xl border border-line bg-white p-3 shadow-[0_30px_80px_-30px_rgba(60,25,5,0.4)]">
+                          <div className="grid grid-cols-2 gap-2 rounded-3xl border border-line bg-white p-3 shadow-[0_30px_80px_-30px_rgba(60,25,5,0.4)]">
                             <div className="rounded-2xl bg-gradient-to-br from-orange to-orange-deep p-5 text-white">
                               <p className="text-[11px] font-semibold tracking-[0.2em] uppercase text-white/75">Core · Public relations</p>
                               <ul className="mt-3 space-y-1">
@@ -92,7 +92,7 @@ export function Header() {
                                   <li key={s.slug}>
                                     <Link href={`/services/${s.slug}`} className="group flex items-center gap-3 rounded-xl px-2 py-2 hover:bg-white/10">
                                       <Icon name={s.icon} className="h-5 w-5 text-white/90" />
-                                      <span className="font-medium"><PipeLabel text={s.short} /></span>
+                                      <span className="whitespace-nowrap font-medium"><PipeLabel text={s.menu ?? s.short} /></span>
                                       <ArrowUpRight className="ml-auto h-4 w-4 opacity-0 transition group-hover:opacity-100" />
                                     </Link>
                                   </li>
@@ -102,17 +102,15 @@ export function Header() {
                                 All services <ArrowUpRight className="h-4 w-4" />
                               </Link>
                             </div>
-                            <div className="p-3">
+                            <div className="rounded-2xl bg-peach-soft p-5">
                               <p className="text-[11px] font-semibold tracking-[0.2em] uppercase text-muted">Growth · Digital</p>
-                              <ul className="mt-2 grid gap-0.5">
+                              <ul className="mt-3 space-y-1">
                                 {growthServices.map((s) => (
                                   <li key={s.slug}>
-                                    <Link href={`/services/${s.slug}`} className="flex items-start gap-3 rounded-xl px-2 py-2.5 hover:bg-peach-soft">
-                                      <Icon name={s.icon} className="mt-0.5 h-[18px] w-[18px] shrink-0 text-orange" />
-                                      <span>
-                                        <span className="block text-[15px] font-medium text-ink"><PipeLabel text={s.title.replace(" (SEO · AEO · GEO)", "")} barClass="text-orange" /></span>
-                                        <span className="mt-0.5 block text-[13px] leading-snug text-muted line-clamp-2"><PipeLabel text={s.summary} /></span>
-                                      </span>
+                                    <Link href={`/services/${s.slug}`} className="group flex items-center gap-3 rounded-xl px-2 py-2 text-ink hover:bg-white">
+                                      <Icon name={s.icon} className="h-5 w-5 text-orange" />
+                                      <span className="whitespace-nowrap font-medium"><PipeLabel text={s.menu ?? s.short} barClass="text-orange" /></span>
+                                      <ArrowUpRight className="ml-auto h-4 w-4 opacity-0 transition group-hover:opacity-100" />
                                     </Link>
                                   </li>
                                 ))}

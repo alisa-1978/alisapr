@@ -2,6 +2,8 @@ export type Service = {
   slug: string;
   title: string;
   short: string;
+  /** Shorter name for the Services menu and footer, so it fits on one line. Falls back to `short`. */
+  menu?: string;
   group: "pr" | "growth";
   icon: string;
   summary: string;
@@ -70,6 +72,7 @@ export const services: Service[] = [
     slug: "brand-strategy-communications",
     title: "Brand Strategy & Communications",
     short: "Brand Strategy & Communications",
+    menu: "Brand Strategy & Comms",
     group: "pr",
     icon: "Palette",
     summary: "Brand positioning, messaging, corporate profiling, communications strategy and brand development.",
@@ -106,6 +109,7 @@ export const services: Service[] = [
     slug: "reputation-crisis-communication",
     title: "Reputation & Crisis Management",
     short: "Reputation & Crisis Management",
+    menu: "Reputation & Crisis",
     group: "pr",
     icon: "ShieldCheck",
     summary: "Reputation building, crisis communication, stakeholder engagement and reputation protection.",
@@ -140,6 +144,7 @@ export const services: Service[] = [
     slug: "influencer-creator-marketing",
     title: "Influencer & Creator Marketing",
     short: "Influencer & Creator Marketing",
+    menu: "Influencer & Creators",
     group: "pr",
     icon: "Clapperboard",
     summary: "Influencer partnerships, creator collaborations, brand advocacy and audience engagement.",
@@ -177,6 +182,7 @@ export const services: Service[] = [
     slug: "media-training",
     title: "Media Training & Executive Profiling",
     short: "Media Training & Executive Profiling",
+    menu: "Media Training & Profiling",
     group: "pr",
     icon: "Mic",
     summary: "Spokesperson training, executive visibility, leadership profiling and interview preparation.",
@@ -210,6 +216,7 @@ export const services: Service[] = [
     slug: "events-launches",
     title: "Events, Launches & Experiential Marketing",
     short: "Events, Launches & Experiential",
+    menu: "Events & Experiential",
     group: "pr",
     icon: "PartyPopper",
     summary: "Product launches, media events, press conferences, brand activations and experiential campaigns.",
@@ -243,6 +250,7 @@ export const services: Service[] = [
     slug: "social-media-content",
     title: "Social Media & Content Marketing",
     short: "Social Media & Content Marketing",
+    menu: "Social & Content",
     group: "growth",
     icon: "Sparkles",
     summary: "Content strategy, social media management, digital storytelling and community engagement.",
@@ -285,6 +293,7 @@ export const services: Service[] = [
     slug: "meta-ads-performance-marketing",
     title: "Digital Marketing & Paid Advertising",
     short: "Digital Marketing & Paid Advertising",
+    menu: "Digital & Paid Ads",
     group: "growth",
     icon: "Target",
     summary: "Meta Ads, paid campaigns, audience targeting, campaign optimisation and performance marketing.",
@@ -326,6 +335,7 @@ export const services: Service[] = [
     slug: "seo-aeo-geo-website-development",
     title: "SEO, AEO, GEO & Website Development",
     short: "SEO, AEO, GEO & Website Development",
+    menu: "SEO & Websites",
     group: "growth",
     icon: "Search",
     summary: "Search engine optimisation, answer engine optimisation, generative engine optimisation, AI search visibility and website development.",
@@ -427,6 +437,7 @@ export const services: Service[] = [
     slug: "media-production",
     title: "Media Production",
     short: "Media Production",
+    menu: "Media Production & Content",
     group: "growth",
     icon: "Camera",
     summary: "Photography, Videography, Creative Design & Content",

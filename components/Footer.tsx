@@ -75,8 +75,8 @@ export function Footer() {
         </div>
 
         {/* Services and sectors share one column grid and row height, so every entry lines up */}
-        <FooterList title="Services" className="grid-cols-1" items={services.map((x) => ({ key: x.slug, label: x.short, href: `/services/${x.slug}` }))} />
-        <FooterList title="Sectors" className="grid-cols-2" items={industries.map((x) => ({ key: x.slug, label: x.title.replace("Fintech, ", "Fintech & "), href: x.href ?? `/client-experience#${x.slug}` }))} />
+        <FooterList title="Services" className="grid-cols-1" items={services.map((x) => ({ key: x.slug, label: x.menu ?? x.short, href: `/services/${x.slug}` }))} />
+        <FooterList title="Sectors" className="grid-cols-2" items={industries.map((x) => ({ key: x.slug, label: x.title, href: x.href ?? `/client-experience#${x.slug}` }))} />
 
         <div className="mt-16 select-none font-display text-[18vw] font-medium leading-[0.8] tracking-tight text-white/[0.04] lg:text-[13rem]" aria-hidden>
           Be heard.
