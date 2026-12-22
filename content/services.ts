@@ -423,6 +423,51 @@ export const services: Service[] = [
       "SEO, Answer Engine Optimisation, Generative Engine Optimisation, AI search visibility and website development in Dubai. Basic websites live in 48 hours, powered by PR-led authority.",
     keywords: ["SEO agency Dubai", "AEO", "GEO", "AI search optimisation UAE", "website development Dubai", "website in 48 hours Dubai", "web app development UAE"],
   },
+  {
+    slug: "media-production",
+    title: "Media Production",
+    short: "Media Production",
+    group: "growth",
+    icon: "Camera",
+    summary: "Photography, Videography, Creative Design & Content",
+    headline: "Your story, brought to life.",
+    intro:
+      "Bringing your brand story to life through compelling visuals and creative content that make your PR campaigns, events and announcements stand out.",
+    included: [
+      "Corporate & executive photography",
+      "Event photography & videography",
+      "Interviews, promotional videos & Reels",
+      "Campaign creatives & social media visuals",
+      "Press kits & branded assets",
+      "Video editing & highlight films",
+      "Media walls, backdrops & stage branding",
+      "Signage, banners & event materials",
+      "Concept, styling & on-site direction",
+    ],
+    pillars: [
+      { icon: "Camera", title: "Photography", text: "Corporate, executive, event and brand photography.", items: ["Corporate & executive portraits", "Event photography", "Brand photography"] },
+      { icon: "Video", title: "Videography", text: "Professional interviews, promotional videos, Reels and event highlights.", items: ["Professional interviews", "Promotional videos & Reels", "Event highlights"] },
+      { icon: "Palette", title: "Design & Graphics", text: "Campaign creatives, social media visuals, press kits and branded assets.", items: ["Campaign creatives", "Social media visuals", "Press kits & branded assets"] },
+      { icon: "Clapperboard", title: "Media Production", text: "Video editing, storytelling, highlight films and ready-to-publish content.", items: ["Video editing", "Storytelling & highlight films", "Ready-to-publish content"] },
+      { icon: "PartyPopper", title: "Event Branding & Collateral", text: "Media walls, backdrops, stage branding, signage, banners and event materials.", items: ["Media walls & backdrops", "Stage branding & signage", "Banners & event materials"] },
+      { icon: "WandSparkles", title: "Creative Direction & Coordination", text: "Concept development, styling, production planning and on-site direction.", items: ["Concept development & styling", "Production planning", "On-site direction"] },
+    ],
+    approach: [
+      { title: "Brief", text: "What the content needs to achieve, who it is for and where it will be used." },
+      { title: "Concept", text: "Creative direction, styling and a production plan agreed before the shoot." },
+      { title: "Produce", text: "Photography, filming and design delivered with on-site direction." },
+      { title: "Deliver", text: "Edited, ready-to-publish assets for media, social, events and your website." },
+    ],
+    outcomes: ["Visuals that make PR stories stand out", "Consistent, on-brand assets across channels", "Ready-to-publish content for media and social"],
+    faqs: [
+      { q: "Can media production be combined with a PR campaign or event?", a: "Yes. Photography, video and design are planned alongside your PR, launch or event, so the same story carries through press, social and on-site branding." },
+      { q: "Do you handle event branding as well as content?", a: "Yes. We coordinate media walls, backdrops, stage branding, signage, banners and event materials, as well as photography and video on the day." },
+    ],
+    metaTitle: "Media Production, Photography & Videography Dubai | ALISA PR",
+    metaDescription:
+      "Media production in Dubai: corporate and event photography, videography, Reels, design and graphics, event branding and creative direction for PR campaigns.",
+    keywords: ["media production Dubai", "corporate photography Dubai", "videography Dubai", "event branding UAE", "creative direction Dubai"],
+  },
 ];
 
 export const getService = (slug: string) => services.find((s) => s.slug === slug);

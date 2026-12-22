@@ -164,7 +164,7 @@ export default function Home() {
           <Reveal className="mt-20">
             <p className="eyebrow">Growth & digital services</p>
           </Reveal>
-          <Stagger className="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+          <Stagger className="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
             {growthServices.map((s, i) => (
               <StaggerItem key={s.slug}><ServiceCard s={s} index={i} /></StaggerItem>
             ))}
