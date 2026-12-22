@@ -23,7 +23,7 @@ export function ServiceVisual({ kind, tag }: { kind: VisualKind; tag: string }) 
     case "press":
       return (
         <div className="sv sv-black" aria-hidden="true">
-          <Cover src="pr.webp" pos="50% 40%" />
+          <Cover src="pr.webp" pos="50% 50%" />
           <div className="sv-flash" style={{ ["--fx" as string]: "70%" }} />
           <span className="sv-chip">{tag}</span>
         </div>
