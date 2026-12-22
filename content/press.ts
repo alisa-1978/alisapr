@@ -45,13 +45,6 @@ export const press: PressItem[] = [
     excerpt: "One of the region's original Japanese restaurant brands appointed ALISA PR for PR across its UAE outlets.",
   },
   {
-    title: "Bar Baar appoints ALISA PR as its PR Agency",
-    outlet: "Communicate Online",
-    url: "https://communicateonline.me/news/bar-baar-appoints-alisa-pr-as-its-pr-agency/",
-    type: "Appointment",
-    excerpt: "Regional marketing title Communicate reported on the Bar Baar mandate and the brand's plans with ALISA PR.",
-  },
-  {
     title: "Alisa D'Souza: Impacting society for the betterment of tomorrow",
     outlet: "Women Entrepreneurs Review",
     url: "https://womenentrepreneursreview.com/leader/alisa-d-souza-impacting-society-for-the-betterment-of-tomorrow-vid-2817.html",

@@ -18,11 +18,11 @@ export type Testimonial = {
  */
 export const testimonials: Testimonial[] = [
   {
-    quote: "We look forward to working with ALISA PR to add further value, build credibility and bring our brand story live and beyond.",
-    name: "Parvez Mhd",
-    role: "Managing Director",
-    company: "Bar Baar",
-    source: { label: "Communicate Online", url: "https://communicateonline.me/news/bar-baar-appoints-alisa-pr-as-its-pr-agency/" },
+    quote: "As we assessed PR agencies, ALISA PR by far demonstrated a clear understanding of our brief and was the exceptional choice to enhance Eros Group’s brand image. I am very excited about the prospect of working together and anticipate a highly successful collaboration.",
+    name: "Deepak J Babani",
+    role: "Executive Vice-Chairman",
+    company: "Eros Group",
+    source: { label: "Campaign Middle East", url: "https://campaignme.com/eros-group-appoints-alisa-pr-as-its-pr-agency/" },
     published: true,
   },
   {
