@@ -82,7 +82,7 @@ function signature() {
     </td>
     <td style="vertical-align:middle;padding-top:24px">
       <p style="margin:0;font-family:${SERIF};font-size:20px;font-style:italic;color:${C.ink}">Alisa D'Souza</p>
-      <p style="margin:2px 0 0;font-family:${SANS};font-size:13px;color:${C.muted}">Founder &amp; PR Consultant, ALISA PR · Dubai</p>
+      <p style="margin:2px 0 0;font-family:${SANS};font-size:13px;color:${C.muted}">Founder | PR and Marketing Consultant, ALISA PR · Dubai</p>
     </td>
   </tr></table>`;
 }

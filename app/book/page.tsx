@@ -32,7 +32,7 @@ export default function BookPage() {
             </ul>
             <div className="mt-10 flex items-center gap-4 rounded-[24px] border border-line bg-white p-4">
               <Image placeholder={shimmer} src="/images/alisa-portrait.webp" alt="Alisa D'Souza" width={72} height={72} className="h-16 w-16 rounded-2xl object-cover object-top" />
-              <div><p className="font-semibold">Alisa D&apos;Souza</p><p className="text-sm text-muted">Founder & PR Consultant · 20 years in PR</p></div>
+              <div><p className="font-semibold">Alisa D&apos;Souza</p><p className="text-sm text-muted">Founder | PR and Marketing Consultant · 20 years in PR</p></div>
             </div>
           </Reveal>
           <Reveal immediate delay={0.1}>

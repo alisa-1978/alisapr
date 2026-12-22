@@ -49,7 +49,7 @@ export default function PressPage() {
           <Reveal className="lg:sticky lg:top-32 lg:self-start">
             <div className="rounded-[28px] bg-peach-soft p-7">
               <Image placeholder={shimmer} src="/images/award-business-frontier-2026.webp" alt="Business Frontier Awards 2026 certificate presented to ALISA PR" width={500} height={625} className="w-full rounded-2xl shadow-lg" />
-              <p className="mt-5 font-display text-2xl">PR & Marketing Recognition 2026</p>
+              <p className="mt-5 font-display text-2xl">PR | Marketing Recognition 2026</p>
               <p className="mt-1 text-sm text-muted">Business Frontier Leadership Conclave & Awards, Dubai</p>
             </div>
           </Reveal>

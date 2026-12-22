@@ -199,7 +199,7 @@ export default function Home() {
             <Reveal>
               <div className="relative overflow-clip rounded-[32px] bg-peach-soft p-8 sm:p-10">
                 <p className="eyebrow">Recognition</p>
-                <h2 className="mt-4 font-display text-4xl font-medium leading-tight">PR & Marketing Recognition 2026</h2>
+                <h2 className="mt-4 font-display text-4xl font-medium leading-tight">PR | Marketing Recognition 2026</h2>
                 <p className="mt-3 text-muted">Business Frontier Leadership Conclave & Awards, Dubai</p>
                 <div className="mt-8">
                   <Tilt className="group max-w-[240px] rounded-2xl" max={14} scale={1.04}>

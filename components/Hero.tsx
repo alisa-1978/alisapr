@@ -148,11 +148,11 @@ export function Hero() {
 
             {/* founder tag */}
             <Float mx={mx} my={my} depth={-14} delay={0.9} className="-bottom-6 left-1/2 w-max -translate-x-1/2 sm:-left-10 sm:translate-x-0">
-              <div className="glass flex items-center gap-3 py-3 pl-3 pr-5">
-                <span className="grid h-11 w-11 place-items-center rounded-full bg-gradient-to-br from-orange to-orange-deep font-display text-lg text-white">AD</span>
+              <div className="flex items-center gap-3 rounded-full bg-white py-2.5 pl-2.5 pr-7 shadow-[0_22px_45px_-18px_rgba(60,25,5,0.45)]">
+                <span className="grid h-13 w-13 shrink-0 place-items-center rounded-full bg-orange font-display text-2xl text-white"><span className="-translate-x-[0.05em] tracking-[-0.13em]">AD</span></span>
                 <div>
-                  <p className="font-semibold leading-tight">Alisa D&apos;Souza</p>
-                  <p className="text-sm text-muted">Founder & PR Consultant</p>
+                  <p className="text-lg font-semibold leading-tight">Alisa D’Souza</p>
+                  <p className="text-[13px] text-muted sm:text-sm">Founder | PR and Marketing Consultant</p>
                 </div>
               </div>
             </Float>
@@ -174,7 +174,7 @@ export function Hero() {
               <div className="glass flex w-60 items-start gap-3 p-4">
                 <span className="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-peach-soft text-orange"><Award className="h-5 w-5" /></span>
                 <div>
-                  <p className="text-sm font-semibold leading-snug">PR & Marketing Recognition</p>
+                  <p className="text-sm font-semibold leading-snug">PR | Marketing Recognition</p>
                   <p className="mt-0.5 text-xs text-muted">Business Frontier Awards, Dubai 2026</p>
                 </div>
               </div>

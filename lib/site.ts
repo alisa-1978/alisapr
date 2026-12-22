@@ -2,7 +2,7 @@ export const site = {
   name: "ALISA PR",
   legalName: "ALISA PUBLIC RELATIONS LLC",
   founder: "Alisa D'Souza",
-  founderTitle: "Founder & PR Consultant",
+  founderTitle: "Founder, PR and Marketing Consultant",
   url: "https://www.alisapr.com",
   tagline: "Your story, heard around the world.",
   description:

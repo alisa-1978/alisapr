@@ -49,7 +49,7 @@ export const personLd = {
   "@type": "Person",
   "@id": site.url + "/#alisa",
   name: site.founder,
-  jobTitle: "Founder & PR Consultant",
+  jobTitle: "Founder, PR and Marketing Consultant",
   worksFor: { "@id": site.url + "/#organization" },
   image: site.url + "/images/alisa-portrait.webp",
   url: site.url + "/about",
