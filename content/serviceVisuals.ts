@@ -5,7 +5,7 @@
  * repeated outlined words and bold grid tiles.
  */
 export type VisualKind =
-  | "press" | "poster" | "calm" | "tiles" | "onair" | "launch" | "scroll" | "bars" | "found" | "viewfinder";
+  | "press" | "poster" | "calm" | "tiles" | "onair" | "launch" | "scroll" | "target" | "found" | "viewfinder";
 
 export type ServiceVisual = {
   theme: "dark" | "orange" | "white";
@@ -26,7 +26,7 @@ export const serviceVisuals: Record<string, ServiceVisual> = {
   "media-training": { theme: "white", kind: "onair", line1: "Speak up.", line2: "Get quoted.", tag: "● On air" },
   "events-launches": { theme: "dark", kind: "launch", line1: "Launch loud.", line2: "Be remembered.", tag: "Launches · Media wall · Stage" },
   "social-media-content": { theme: "orange", kind: "scroll", line1: "Content that", line2: "stops the scroll.", tag: "New Reel ▶" },
-  "meta-ads-performance-marketing": { theme: "dark", kind: "bars", line1: "Spend smart.", line2: "Scale fast.", tag: "Sponsored" },
+  "meta-ads-performance-marketing": { theme: "dark", kind: "target", line1: "Ads that", line2: "perform.", tag: "Sponsored" },
   "seo-aeo-geo-website-development": { theme: "white", kind: "found", line1: "Get found.", line2: "On Google & AI.", tag: "Web in 48h" },
   "media-production": { theme: "dark", kind: "viewfinder", line1: "Make your story", line2: "impossible to ignore.", tag: "Photography · Film · Design" },
 };

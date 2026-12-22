@@ -50,7 +50,7 @@ export function ServiceVisual({ kind, tag }: { kind: VisualKind; tag: string }) 
     case "tiles":
       return (
         <div className="sv sv-black" aria-hidden="true">
-          <Cover src="creators.webp" pos="50% 45%" />
+          <Cover src="creators.webp" pos="50% 50%" />
           <span className="sv-chip sv-chip-or sv-chip-tr">@creator ✓</span>
           <span className="sv-chip">{tag}</span>
         </div>
@@ -74,16 +74,39 @@ export function ServiceVisual({ kind, tag }: { kind: VisualKind; tag: string }) 
     case "scroll":
       return (
         <div className="sv sv-black" aria-hidden="true">
-          <Cover src="social.webp" pos="50% 40%" />
+          <Cover src="social.webp" pos="50% 45%" />
           <div className="sv-flash" style={{ ["--fx" as string]: "60%", ["--fy" as string]: "20%" }} />
           <span className="sv-chip sv-chip-or sv-chip-tr">{tag}</span>
         </div>
       );
-    case "bars":
+    case "target":
       return (
         <div className="sv sv-paper" aria-hidden="true">
-          <span className="sv-label">{tag} ·</span>
-          <div className="sv-bars"><i style={{ height: "24%" }} /><i style={{ height: "40%" }} /><i style={{ height: "58%" }} /><i className="sv-bar-or" style={{ height: "100%" }} /></div>
+          <svg className="sv-ads" viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice">
+            {/* Results target: reach, clicks, sales */}
+            <circle cx="272" cy="150" r="108" fill="#111" />
+            <circle cx="272" cy="150" r="75" fill="#fff" />
+            <circle cx="272" cy="150" r="42" fill="var(--color-orange)" />
+            <g textAnchor="middle" fontSize="14" fontWeight="900">
+              <text x="290" y="64" fill="#fff">Reach</text>
+              <text x="286" y="98" fill="#111">Clicks</text>
+              <text x="274" y="155" fill="#fff" fontSize="17">Sales</text>
+            </g>
+            {/* The ad */}
+            <g transform="rotate(-4 118 150)">
+              <rect x="42" y="56" width="154" height="190" rx="14" fill="#fff" stroke="#111" strokeWidth="3" />
+              <circle cx="62" cy="78" r="10" fill="var(--color-orange)" />
+              <text x="79" y="76" fontSize="11" fontWeight="900" fill="#111">Your brand</text>
+              <text x="79" y="88" fontSize="9" fontWeight="600" fill="#666">{tag}</text>
+              <rect x="43.5" y="98" width="151" height="102" fill="var(--color-orange)" />
+              <text x="54" y="146" fontSize="29" fontWeight="900" letterSpacing="-1.6" fill="#111">SEEN.</text>
+              <text x="54" y="174" fontSize="29" fontWeight="900" letterSpacing="-1.6" fill="#fff">CLICKED.</text>
+              <rect x="54" y="210" width="130" height="25" rx="12.5" fill="#111" />
+              <text x="112" y="226.5" textAnchor="middle" fontSize="11" fontWeight="800" fill="#fff">Learn more</text>
+            </g>
+            {/* The click */}
+            <path d="M170 212v35l8.5-8 6 14 7.5-3.200-6-13.800h12z" fill="#fff" stroke="#111" strokeWidth="3" strokeLinejoin="round" />
+          </svg>
         </div>
       );
     case "found":
