@@ -27,7 +27,7 @@ export default function ClientsPage() {
   const groups = industries.map((ind) => ({ ind, list: clients.filter((c) => c.industry === ind.slug) })).filter((g) => g.list.length);
   return (
     <>
-      <PageHero crumbs={[{ label: "Client experience", href: "/client-experience" }]} eyebrow="Clients & experience" title={<>100+ brands. <em className="text-orange">One trusted voice.</em></>} intro="From global electronics leaders and hospital groups to Dubai's favourite restaurants and fashion weeks, here's who has trusted ALISA PR with their story." />
+      <PageHero crumbs={[{ label: "Client experience", href: "/client-experience" }]} eyebrow="Clients & experience" title={<>100+ brands. <em className="text-orange">One trusted voice.</em></>} intro="From global brands and technology leaders to healthcare, real estate, sports, hospitality, fashion and beyond, here’s who has trusted ALISA PR with their story." />
 
       <section className="pb-20">
         <div className="container-x">

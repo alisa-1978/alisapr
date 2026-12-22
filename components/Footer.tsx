@@ -1,7 +1,7 @@
-import { Fragment } from "react";
 import Link from "next/link";
 import { Mail, MapPin, Phone, ArrowUpRight } from "lucide-react";
 import { Logo } from "./Logo";
+import { PipeLabel } from "./PipeLabel";
 import { site } from "@/lib/site";
 import { services } from "@/content/services";
 import { industries } from "@/content/industries";
@@ -14,16 +14,6 @@ export const socials = [
   { label: "X · ALISA PR", handle: "@alisaprme", href: site.social.x, Icon: XIcon },
 ];
 
-/** Shows "A & B" as "A | B"; screen readers still hear "and". */
-function PipeLabel({ text }: { text: string }) {
-  return text.split(" & ").map((part, i) => (
-    <Fragment key={part}>
-      {i > 0 && <><span aria-hidden="true" className="text-orange"> | </span><span className="sr-only"> and </span></>}
-      {part}
-    </Fragment>
-  ));
-}
-
 function FooterList({ title, items, className }: { title: string; items: { key: string; label: string; href: string }[]; className: string }) {
   return (
     <div className="mt-12">
@@ -31,7 +21,7 @@ function FooterList({ title, items, className }: { title: string; items: { key: 
       <ul className={`mt-4 grid gap-x-5 text-[14px] leading-snug sm:grid-cols-2 lg:grid-cols-4 ${className}`}>
         {items.map((x) => (
           <li key={x.key} className="flex min-h-13 items-center border-t border-white/10 py-1.5">
-            <Link className="hover:text-white" href={x.href}><PipeLabel text={x.label} /></Link>
+            <Link className="hover:text-white" href={x.href}><PipeLabel text={x.label} barClass="text-orange" /></Link>
           </li>
         ))}
       </ul>

@@ -9,6 +9,7 @@ import { Logo } from "./Logo";
 import { mainNav, site } from "@/lib/site";
 import { prServices, growthServices } from "@/content/services";
 import { Icon } from "./Icon";
+import { PipeLabel } from "./PipeLabel";
 import { InstagramIcon, LinkedInIcon, WhatsAppIcon } from "./SocialIcons";
 
 export function Header() {
@@ -91,7 +92,7 @@ export function Header() {
                                   <li key={s.slug}>
                                     <Link href={`/services/${s.slug}`} className="group flex items-center gap-3 rounded-xl px-2 py-2 hover:bg-white/10">
                                       <Icon name={s.icon} className="h-5 w-5 text-white/90" />
-                                      <span className="font-medium">{s.short}</span>
+                                      <span className="font-medium"><PipeLabel text={s.short} /></span>
                                       <ArrowUpRight className="ml-auto h-4 w-4 opacity-0 transition group-hover:opacity-100" />
                                     </Link>
                                   </li>
@@ -109,8 +110,8 @@ export function Header() {
                                     <Link href={`/services/${s.slug}`} className="flex items-start gap-3 rounded-xl px-2 py-2.5 hover:bg-peach-soft">
                                       <Icon name={s.icon} className="mt-0.5 h-[18px] w-[18px] shrink-0 text-orange" />
                                       <span>
-                                        <span className="block text-[15px] font-medium text-ink">{s.title.replace(" (SEO · AEO · GEO)", "")}</span>
-                                        <span className="mt-0.5 block text-[13px] leading-snug text-muted line-clamp-2">{s.summary}</span>
+                                        <span className="block text-[15px] font-medium text-ink"><PipeLabel text={s.title.replace(" (SEO · AEO · GEO)", "")} barClass="text-orange" /></span>
+                                        <span className="mt-0.5 block text-[13px] leading-snug text-muted line-clamp-2"><PipeLabel text={s.summary} /></span>
                                       </span>
                                     </Link>
                                   </li>
@@ -194,7 +195,7 @@ export function Header() {
                 ].map((l, i) => (
                   <motion.li key={l.href} initial={{ opacity: 0, x: -16 }} animate={{ opacity: 1, x: 0 }} transition={{ delay: 0.15 + i * 0.04 }}>
                     <Link href={l.href} className="flex items-center justify-between py-4 font-display text-[1.9rem] leading-none">
-                      {l.label}
+                      <span><PipeLabel text={l.label} barClass="text-orange" /></span>
                       <ArrowUpRight className="h-5 w-5 text-orange" />
                     </Link>
                   </motion.li>

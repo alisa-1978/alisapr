@@ -52,11 +52,15 @@ export default function PressPage() {
               <p className="mt-5 font-display text-2xl">PR & Marketing Recognition 2026</p>
               <p className="mt-1 text-sm text-muted">Business Frontier Leadership Conclave & Awards, Dubai</p>
             </div>
-            <div className="mt-5 rounded-[28px] bg-ink p-7 text-white">
-              <p className="text-xs font-semibold tracking-[0.2em] uppercase text-peach">Media enquiries</p>
-              <p className="mt-3 font-display text-2xl">Journalist or event organiser?</p>
-              <p className="mt-2 text-sm text-white/70">For interviews, speaking or comment from Alisa, get in touch directly.</p>
-              <a href={`mailto:${site.email}?subject=Media%20enquiry`} className="btn-primary mt-5 w-full"><Mail className="h-4 w-4" /> {site.email}</a>
+            <div className="mt-5 rounded-[28px] border border-white/15 bg-black bg-[radial-gradient(70%_70%_at_88%_18%,#303032,transparent),radial-gradient(60%_60%_at_15%_85%,#2a2a2c,transparent)] px-6 py-9 text-center text-white">
+              <div className="flex items-center gap-4">
+                <span aria-hidden="true" className="h-px flex-1 bg-gradient-to-r from-transparent to-peach/70" />
+                <p className="text-xs font-medium tracking-[0.2em] uppercase text-peach">Media enquiries</p>
+                <span aria-hidden="true" className="h-px flex-1 bg-gradient-to-l from-transparent to-peach/70" />
+              </div>
+              <h2 className="mt-6 font-display text-[1.75rem] font-light leading-[1.2] text-white sm:text-[2rem]">Want <strong className="font-bold">ALISA</strong> PR <br />for your next story?</h2>
+              <p className="mx-auto mt-4 max-w-xs text-sm leading-relaxed text-white/70">For interviews, speaking engagements, or expert comment, get in touch.</p>
+              <a href={`mailto:${site.email}?subject=Media%20enquiry`} className="btn-primary mt-6"><Mail className="h-4 w-4" /> {site.email}</a>
             </div>
           </Reveal>
         </div>
