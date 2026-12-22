@@ -63,7 +63,7 @@ export default function Home() {
 
       {/* FOUNDER */}
       <section className="relative overflow-clip py-24 lg:py-32">
-        <div className="container-x grid items-center gap-14 lg:grid-cols-[1fr_1.1fr] lg:gap-20">
+        <div className="container-x grid items-center gap-14 lg:grid-cols-[1fr_1.2fr] lg:gap-16">
           <Reveal className="relative">
             <RevealImage className="aspect-[4/5] rounded-[32px]">
               <Image placeholder={shimmer} src="/images/dubai-burj-golden-hour.webp" alt="Dubai skyline with the Burj Khalifa at golden hour" fill sizes="(max-width:1024px) 100vw, 45vw" className="object-cover" />
@@ -91,22 +91,22 @@ export default function Home() {
             <SectionHeading
               eyebrow="Meet your PR partner"
               title={<>One founder. <em className="text-orange">Twenty years</em> of headlines.</>}
-              intro="When you work with ALISA PR, you work with Alisa. No hand-offs to junior account teams, no layers between your story and the people who tell it."
+              intro="When you work with ALISA PR, you work with Alisa. No hand-offs, no junior teams, no layers between your story and the people who tell it."
             />
             <Reveal delay={0.1}>
               <p className="mt-5 text-[17px] leading-relaxed text-muted">
-                Armed with 20 years in PR and a rich portfolio across multinational, regional and local brands, Alisa D&apos;Souza brings strategic perspective, hard-core PR operations and deep knowledge of the region&apos;s media to every brief. She founded ALISA PR in Dubai in 2017 to give brands senior expertise with personal attention.
+                With 20 years in PR across multinational, regional and local brands, Alisa D’Souza brings strategy, strong PR operations and deep knowledge of the region’s media to every brief. She founded ALISA PR in Dubai in 2017 to give brands senior expertise with personal attention.
               </p>
-              <ul className="mt-8 grid gap-3 sm:grid-cols-2">
-                {["Direct access to Alisa, always", "Relationships with regional media", "Research-driven, newsworthy ideas", "PR + digital under one roof"].map((x) => (
-                  <li key={x} className="flex items-center gap-3 rounded-2xl border border-line bg-white px-4 py-3.5 text-[15px] font-medium">
+              <ul className="mt-8 grid auto-rows-fr gap-3 sm:grid-cols-2 lg:grid-cols-1 xl:grid-cols-2">
+                {["Direct access to Alisa, always", "Relationships with regional media", "Research-driven, newsworthy ideas", "PR and digital under one roof"].map((x) => (
+                  <li key={x} className="flex h-14 items-center justify-start gap-2.5 whitespace-nowrap rounded-full border border-line bg-white px-3.5 text-[13.5px] font-medium xl:text-[13px]">
                     <span className="grid h-6 w-6 shrink-0 place-items-center rounded-full bg-orange text-white"><Check className="h-3.5 w-3.5" strokeWidth={3} /></span>{x}
                   </li>
                 ))}
               </ul>
               <div className="mt-9 flex flex-wrap gap-3">
                 <Link href="/about" className="btn-dark">Alisa&apos;s story <ArrowUpRight className="h-4 w-4" /></Link>
-                <Link href="/book" className="btn-ghost">Book a free consultation</Link>
+                <Link href="/book" className="btn-primary">Book a free consultation <ArrowUpRight className="h-4 w-4" /></Link>
               </div>
             </Reveal>
           </div>
@@ -133,7 +133,7 @@ export default function Home() {
           <Reveal className="mt-5">
             <Link href="/book" className="group flex flex-col items-start justify-between gap-4 rounded-[22px] bg-ink p-6 text-white transition hover:bg-ink-soft sm:flex-row sm:items-center sm:p-7">
               <p className="text-2xl font-black uppercase leading-none tracking-[-0.04em] sm:text-3xl">Not sure what you need? <span className="text-orange">Ask Alisa.</span></p>
-              <span className="inline-flex shrink-0 items-center gap-1.5 text-sm font-semibold text-peach">Book a free consultation <ArrowUpRight className="h-4 w-4 transition-transform duration-500 group-hover:-translate-y-0.5 group-hover:translate-x-0.5" /></span>
+              <span className="btn-primary shrink-0">Book a free consultation <ArrowUpRight className="h-4 w-4 transition-transform duration-500 group-hover:-translate-y-0.5 group-hover:translate-x-0.5" /></span>
             </Link>
           </Reveal>
 
