@@ -27,8 +27,8 @@ export function CTASection({
               <p className="mt-6 max-w-xl text-lg leading-relaxed text-white/85">{text}</p>
             </div>
             <div className="flex flex-col gap-3 sm:flex-row lg:flex-col lg:items-stretch">
-              <Magnetic className="w-full sm:w-auto lg:w-full"><Link href="/book" className="btn-light w-full !py-4 text-base"><CalendarDays className="h-5 w-5" /> Book a call</Link></Magnetic>
-              <a href={site.whatsapp} target="_blank" rel="noopener" className="btn border border-white/40 !py-4 text-base text-white hover:bg-white/10"><WhatsAppIcon className="h-5 w-5" /> WhatsApp</a>
+              <Magnetic className="w-full sm:w-auto lg:w-full"><Link href="/book" className="btn-light w-full !py-4 text-base"><CalendarDays className="h-5 w-5" /> Book a free consultation</Link></Magnetic>
+              <a href={site.whatsapp} target="_blank" rel="noopener" className="btn border border-white/40 !py-4 text-base text-white hover:bg-white/10"><WhatsAppIcon className="h-5 w-5" /> Chat on WhatsApp</a>
               <Link href="/contact" className="inline-flex items-center justify-center gap-1 py-2 text-sm font-semibold text-white/85 hover:text-white">or send a message <ArrowUpRight className="h-4 w-4" /></Link>
             </div>
           </div>

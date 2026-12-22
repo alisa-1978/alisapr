@@ -19,7 +19,7 @@ export default function BookPage() {
     <section className="relative overflow-clip pb-24 pt-32 sm:pt-40">
       <div className="pointer-events-none absolute -left-40 top-0 h-[600px] w-[600px] rounded-full bg-[radial-gradient(closest-side,rgba(255,217,189,0.75),rgba(255,217,189,0.3)_55%,transparent)]" />
       <div className="container-x relative">
-        <Breadcrumbs items={[{ label: "Book a call", href: "/book" }]} />
+        <Breadcrumbs items={[{ label: "Book a free consultation", href: "/book" }]} />
         <div className="mt-10 grid gap-12 lg:grid-cols-[0.85fr_1.15fr]">
           <Reveal immediate>
             <p className="eyebrow">Free consultation</p>

@@ -17,18 +17,18 @@ export const metadata = pageMeta({
 export default function ContactPage() {
   return (
     <>
-      <PageHero crumbs={[{ label: "Contact", href: "/contact" }]} eyebrow="Talk to ALISA PR" title={<>Let&apos;s talk about <em className="text-orange">your story.</em></>} intro="Tell Alisa what you're working on. She reads every message herself and replies within one business day." />
+      <PageHero crumbs={[{ label: "Contact", href: "/contact" }]} eyebrow="Contact ALISA PR" title={<>Let&apos;s talk about <em className="text-orange">your story.</em></>} intro="Tell Alisa what you're working on. She reads every message herself and replies within one business day." />
       <section className="pb-24">
         <div className="container-x grid gap-10 lg:grid-cols-[1.35fr_0.9fr]">
           <Reveal immediate><ContactForm /></Reveal>
           <Reveal immediate delay={0.1} className="space-y-4">
             <a href={site.whatsapp} target="_blank" rel="noopener" className="flex items-center gap-4 rounded-[24px] bg-[#25D366] p-6 text-white transition hover:-translate-y-0.5">
               <WhatsAppIcon className="h-8 w-8" />
-              <div><p><span>Talk to <strong className="font-bold">ALISA PR</strong> on WhatsApp</span></p><p className="text-sm text-white/85">Fastest reply · {site.phone}</p></div>
+              <div><p className="font-semibold">Chat on WhatsApp</p><p className="text-sm text-white/85">Fastest reply · {site.phone}</p></div>
             </a>
             <Link href="/book" className="flex items-center gap-4 rounded-[24px] bg-orange p-6 text-white transition hover:-translate-y-0.5">
               <CalendarDays className="h-8 w-8" />
-              <div><p className="font-semibold">Book a call</p><p className="text-sm text-white/85">Free, 1 hour · Google Meet link sent instantly</p></div>
+              <div><p className="font-semibold">Book a free consultation</p><p className="text-sm text-white/85">1 hour · Google Meet link sent instantly</p></div>
             </Link>
             <div className="rounded-[24px] border border-line bg-white p-6">
               <ul className="space-y-4 text-[15px]">

@@ -60,7 +60,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
               {s.outcomes.map((o) => <li key={o} className="flex gap-2.5"><Check className="mt-0.5 h-4 w-4 shrink-0 text-orange-bright" />{o}</li>)}
             </ul>
             <div className="relative mt-8 flex flex-wrap gap-3">
-              <Link href={`/book?service=${encodeURIComponent(s.short)}`} className="btn-primary"><CalendarDays className="h-4 w-4" /> Book a call</Link>
+              <Link href={`/book?service=${encodeURIComponent(s.short)}`} className="btn-primary"><CalendarDays className="h-4 w-4" /> Book a free consultation</Link>
               <a href={site.whatsapp} target="_blank" rel="noopener" className="btn border border-white/25 text-white hover:bg-white/10"><WhatsAppIcon className="h-4 w-4" /> WhatsApp</a>
             </div>
           </div>

@@ -152,7 +152,7 @@ export function contactThanksEmail(o: { name: string; services: string[]; messag
     `<p style="margin:0 0 8px;font-family:${SANS};font-size:13px;color:${C.muted}">Your message</p>` +
     quote(esc(o.message.length > 600 ? o.message.slice(0, 600) + "…" : o.message)) +
     p(`Want to talk sooner? Pick a time that suits you for a <strong>free 1-hour consultation</strong>, or message me on WhatsApp.`) +
-    button("Book a call", `${site.url}/book`) +
+    button("Book a free consultation", `${site.url}/book`) +
     button("WhatsApp Alisa", site.whatsappPlain, "outline") +
     steps("What happens next", [
       ["I review your brief", "I'll look at your brand, your market and the goals you've shared."],

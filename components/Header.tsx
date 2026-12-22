@@ -193,8 +193,8 @@ export function Header() {
                 ))}
               </ul>
               <div className="mt-6 grid gap-3">
-                <Link href="/book" className="btn-primary w-full"><CalendarDays className="h-4 w-4" /> Book a call</Link>
-                <a href={site.whatsapp} target="_blank" rel="noopener" className="btn-ghost w-full"><WhatsAppIcon className="h-4 w-4 text-[#25D366]" /> <span>Talk to <strong className="font-bold">ALISA PR</strong> on WhatsApp</span></a>
+                <Link href="/book" className="btn-primary w-full"><CalendarDays className="h-4 w-4" /> Book a free consultation</Link>
+                <a href={site.whatsapp} target="_blank" rel="noopener" className="btn-ghost w-full"><WhatsAppIcon className="h-4 w-4 text-[#25D366]" /> Chat on WhatsApp</a>
               </div>
               <div className="mt-6 flex gap-3">
                 <a href={site.social.instagram} target="_blank" rel="noopener" aria-label="Instagram" className="grid h-11 w-11 place-items-center rounded-full border border-line"><InstagramIcon /></a>

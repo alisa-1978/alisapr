@@ -5,9 +5,10 @@ import Link from "next/link";
 import { motion, useMotionValue, useSpring, useTransform, useReducedMotion } from "motion/react";
 import { Orbs } from "./Orbs";
 import { Magnetic } from "./Magnetic";
-import { ArrowRight, Award } from "lucide-react";
+import { ArrowRight, Award, Mail } from "lucide-react";
 import { site } from "@/lib/site";
 import { Counter } from "./Counter";
+import { WhatsAppIcon } from "./SocialIcons";
 import { shimmer } from "@/lib/shimmer";
 
 function Float({ children, depth = 20, className = "", delay = 0, mx, my }: {
@@ -86,10 +87,23 @@ export function Hero() {
           >
             <Magnetic>
               <Link href="/book" className="btn-primary !px-7 !py-4 text-base">
-                Book a call <ArrowRight className="h-4 w-4" />
+                Book a free consultation <ArrowRight className="h-4 w-4" />
+              </Link>
+            </Magnetic>
+            <Magnetic strength={0.2}>
+              <Link href="/contact" className="btn-ghost !px-7 !py-4 text-base">
+                <Mail className="h-4 w-4" /> Contact ALISA PR
               </Link>
             </Magnetic>
           </div>
+
+          <a
+            href={site.whatsapp} target="_blank" rel="noopener"
+            style={{ animationDelay: "0.6s" }}
+            className="animate-fade-in mt-5 inline-flex items-center gap-2 text-[15px] font-semibold text-ink/80 hover:text-ink"
+          >
+            <WhatsAppIcon className="h-[18px] w-[18px] text-[#25D366]" /> Chat on WhatsApp
+          </a>
 
           <dl
             style={{ animationDelay: "0.7s" }}

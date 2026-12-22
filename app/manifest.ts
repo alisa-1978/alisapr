@@ -16,8 +16,8 @@ export default function manifest(): MetadataRoute.Manifest {
       { src: "/icon-maskable-512.png", sizes: "512x512", type: "image/png", purpose: "maskable" },
     ],
     shortcuts: [
-      { name: "Book a call", url: "/book" },
-      { name: "Talk to ALISA PR on WhatsApp", url: "https://wa.me/971507858298" },
+      { name: "Book a free consultation", url: "/book" },
+      { name: "Chat on WhatsApp", url: "https://wa.me/971507858298" },
     ],
   };
 }

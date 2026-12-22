@@ -19,12 +19,12 @@ export function FloatingActions() {
         href={site.whatsapp}
         target="_blank"
         rel="noopener"
-        aria-label="Talk to ALISA PR on WhatsApp"
+        aria-label="Chat on WhatsApp"
         className="group fixed bottom-6 right-6 z-40 hidden items-center gap-2 rounded-full bg-[#25D366] p-3.5 text-white shadow-[0_15px_35px_-10px_rgba(37,211,102,0.7)] transition hover:scale-105 lg:flex"
       >
         <span className="absolute inset-0 animate-ping rounded-full bg-[#25D366]/40 [animation-duration:2.6s]" />
         <WhatsAppIcon className="relative h-6 w-6" />
-        <span className="relative hidden max-w-0 overflow-clip whitespace-nowrap text-sm font-semibold transition-all duration-500 group-hover:max-w-48 lg:inline"><span>Talk to <strong className="font-bold">ALISA PR</strong></span></span>
+        <span className="relative hidden max-w-0 overflow-clip whitespace-nowrap text-sm font-semibold transition-all duration-500 group-hover:max-w-48 lg:inline">Chat on WhatsApp</span>
       </a>
 
       <div
@@ -32,7 +32,7 @@ export function FloatingActions() {
           show ? "translate-y-0 opacity-100" : "translate-y-24 opacity-0"
         }`}
       >
-        <Link href="/book" className="btn-primary !py-3 text-sm"><CalendarDays className="h-4 w-4" /> Book a call</Link>
+        <Link href="/book" className="btn-primary whitespace-nowrap !px-4 !py-3 text-sm max-[374px]:[&_svg]:hidden"><CalendarDays className="h-4 w-4" /> Book a free consultation</Link>
         <a href={site.phoneHref} aria-label="Call Alisa" className="grid h-12 w-12 place-items-center rounded-full bg-ink text-white"><Phone className="h-5 w-5" /></a>
         <a href={site.whatsapp} target="_blank" rel="noopener" aria-label="WhatsApp" className="grid h-12 w-12 place-items-center rounded-full bg-[#25D366] text-white"><WhatsAppIcon className="h-5 w-5" /></a>
       </div>
