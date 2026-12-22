@@ -32,7 +32,7 @@ export function FloatingActions() {
           show ? "translate-y-0 opacity-100" : "translate-y-24 opacity-0"
         }`}
       >
-        <Link href="/book" className="btn-primary !py-3 text-sm"><CalendarDays className="h-4 w-4" /> Book a free call</Link>
+        <Link href="/book" className="btn-primary !py-3 text-sm"><CalendarDays className="h-4 w-4" /> Book a call</Link>
         <a href={site.phoneHref} aria-label="Call Alisa" className="grid h-12 w-12 place-items-center rounded-full bg-ink text-white"><Phone className="h-5 w-5" /></a>
         <a href={site.whatsapp} target="_blank" rel="noopener" aria-label="WhatsApp" className="grid h-12 w-12 place-items-center rounded-full bg-[#25D366] text-white"><WhatsAppIcon className="h-5 w-5" /></a>
       </div>

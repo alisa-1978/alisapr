@@ -106,7 +106,7 @@ export default function Home() {
               </ul>
               <div className="mt-9 flex flex-wrap gap-3">
                 <Link href="/about" className="btn-dark">Alisa&apos;s story <ArrowUpRight className="h-4 w-4" /></Link>
-                <Link href="/book" className="btn-ghost">Book a call with her</Link>
+                <Link href="/book" className="btn-ghost">Book a call</Link>
               </div>
             </Reveal>
           </div>
@@ -133,7 +133,7 @@ export default function Home() {
           <Reveal className="mt-5">
             <Link href="/book" className="group flex flex-col items-start justify-between gap-4 rounded-[22px] bg-ink p-6 text-white transition hover:bg-ink-soft sm:flex-row sm:items-center sm:p-7">
               <p className="text-2xl font-black uppercase leading-none tracking-[-0.04em] sm:text-3xl">Not sure what you need? <span className="text-orange">Ask Alisa.</span></p>
-              <span className="inline-flex shrink-0 items-center gap-1.5 text-sm font-semibold text-peach">Book a free call <ArrowUpRight className="h-4 w-4 transition-transform duration-500 group-hover:-translate-y-0.5 group-hover:translate-x-0.5" /></span>
+              <span className="inline-flex shrink-0 items-center gap-1.5 text-sm font-semibold text-peach">Book a call <ArrowUpRight className="h-4 w-4 transition-transform duration-500 group-hover:-translate-y-0.5 group-hover:translate-x-0.5" /></span>
             </Link>
           </Reveal>
 

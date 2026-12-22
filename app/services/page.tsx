@@ -27,7 +27,7 @@ export default function ServicesPage() {
         intro="PR is our core. Around it, a full set of digital services, from social and paid ads to SEO, AEO, GEO and websites, so your reputation turns into real growth."
       >
         <div className="mt-9 flex flex-wrap gap-3">
-          <Link href="/book" className="btn-primary">Book a free consultation</Link>
+          <Link href="/book" className="btn-primary">Book a call</Link>
           <Link href="/contact" className="btn-ghost">Ask a question</Link>
         </div>
       </PageHero>

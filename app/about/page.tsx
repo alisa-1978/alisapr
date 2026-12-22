@@ -53,7 +53,7 @@ export default function AboutPage() {
                 <p>At the heart of it all is experience, insight and an understanding of what makes communication work.</p>
               </div>
               <div className="mt-9 flex flex-wrap gap-3">
-                <Link href="/book" className="btn-primary"><CalendarDays className="h-4 w-4" /> Book a Call</Link>
+                <Link href="/book" className="btn-primary"><CalendarDays className="h-4 w-4" /> Book a call</Link>
                 <a href={site.whatsapp} target="_blank" rel="noopener" className="btn-ghost"><WhatsAppIcon className="h-4 w-4 text-[#25D366]" /> WhatsApp Me</a>
                 <Link href="/contact" className="btn-ghost"><MessageSquareText className="h-4 w-4" /> <span>Talk to <strong className="font-bold">ALISA PR</strong></span></Link>
               </div>

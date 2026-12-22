@@ -5,10 +5,9 @@ import Link from "next/link";
 import { motion, useMotionValue, useSpring, useTransform, useReducedMotion } from "motion/react";
 import { Orbs } from "./Orbs";
 import { Magnetic } from "./Magnetic";
-import { ArrowRight, Award, MessageSquareText } from "lucide-react";
+import { ArrowRight, Award } from "lucide-react";
 import { site } from "@/lib/site";
 import { Counter } from "./Counter";
-import { WhatsAppIcon } from "./SocialIcons";
 import { shimmer } from "@/lib/shimmer";
 
 function Float({ children, depth = 20, className = "", delay = 0, mx, my }: {
@@ -87,23 +86,10 @@ export function Hero() {
           >
             <Magnetic>
               <Link href="/book" className="btn-primary !px-7 !py-4 text-base">
-                Book a free consultation <ArrowRight className="h-4 w-4" />
-              </Link>
-            </Magnetic>
-            <Magnetic strength={0.2}>
-              <Link href="/contact" className="btn-ghost !px-7 !py-4 text-base">
-                <MessageSquareText className="h-4 w-4" /> <span>Talk to <strong className="font-bold">ALISA PR</strong></span>
+                Book a call <ArrowRight className="h-4 w-4" />
               </Link>
             </Magnetic>
           </div>
-
-          <a
-            href={site.whatsapp} target="_blank" rel="noopener"
-            style={{ animationDelay: "0.6s" }}
-            className="animate-fade-in mt-5 inline-flex items-center gap-2 text-sm font-medium text-muted hover:text-ink"
-          >
-            <WhatsAppIcon className="h-4 w-4 text-[#25D366]" /> Prefer WhatsApp? <span>Talk to <strong className="font-bold text-ink">ALISA PR</strong></span>
-          </a>
 
           <dl
             style={{ animationDelay: "0.7s" }}
@@ -192,23 +178,6 @@ export function Hero() {
               </div>
             </Float>
 
-            {/* rotating badge */}
-            <Link
-              href="/book"
-              aria-label="Book a free call"
-              className="group absolute -left-[12%] bottom-[18%] hidden h-28 w-28 lg:block"
-            >
-              <svg viewBox="0 0 100 100" className="h-full w-full animate-spin-slow">
-                <defs><path id="circ" d="M50,50 m-38,0 a38,38 0 1,1 76,0 a38,38 0 1,1 -76,0" /></defs>
-                <circle cx="50" cy="50" r="49" fill="#16120f" />
-                <text fontSize="9" fontWeight="600" fill="#ffd9bd">
-                  <textPath href="#circ" textLength="232" lengthAdjust="spacing">BOOK A FREE CALL • BOOK A FREE CALL •</textPath>
-                </text>
-              </svg>
-              <span className="absolute inset-0 m-auto grid h-11 w-11 place-items-center rounded-full bg-orange text-white transition-transform duration-500 group-hover:rotate-[-45deg] group-hover:scale-110">
-                <ArrowRight className="h-5 w-5" />
-              </span>
-            </Link>
           </motion.div>
         </div>
       </div>

@@ -45,7 +45,7 @@ export function Header() {
       >
         <div className="container-x">
           <div
-            className={`flex items-center justify-between rounded-full pl-5 pr-2 transition-all duration-500 ease-out-expo sm:pl-6 ${
+            className={`flex items-center justify-between rounded-full pl-5 pr-2 transition-all duration-500 ease-out-expo sm:pl-6 lg:grid lg:grid-cols-[1fr_auto_1fr] lg:justify-items-start lg:pr-6 ${
               scrolled
                 ? "border border-line/80 bg-white/80 py-2 shadow-[0_10px_40px_-20px_rgba(60,25,5,0.35)] backdrop-blur-xl"
                 : "border border-transparent py-2"
@@ -145,13 +145,7 @@ export function Header() {
               })}
             </nav>
 
-            <div className="flex items-center gap-2">
-              <Link href="/contact" className="hidden px-3 py-2 text-[15px] font-medium text-ink/80 hover:text-ink md:inline-flex">
-                Talk to&nbsp;<strong className="font-bold">ALISA PR</strong>
-              </Link>
-              <Link href="/book" className="btn-primary hidden !py-2.5 sm:inline-flex">
-                <CalendarDays className="h-4 w-4" /> Book a call
-              </Link>
+            <div className="flex items-center gap-2 lg:hidden">
               <button
                 onClick={() => setMobile(true)}
                 className="inline-flex h-11 w-11 items-center justify-center rounded-full bg-ink text-white lg:hidden"
@@ -199,7 +193,7 @@ export function Header() {
                 ))}
               </ul>
               <div className="mt-6 grid gap-3">
-                <Link href="/book" className="btn-primary w-full"><CalendarDays className="h-4 w-4" /> Book a free consultation</Link>
+                <Link href="/book" className="btn-primary w-full"><CalendarDays className="h-4 w-4" /> Book a call</Link>
                 <a href={site.whatsapp} target="_blank" rel="noopener" className="btn-ghost w-full"><WhatsAppIcon className="h-4 w-4 text-[#25D366]" /> <span>Talk to <strong className="font-bold">ALISA PR</strong> on WhatsApp</span></a>
               </div>
               <div className="mt-6 flex gap-3">
