@@ -5,7 +5,7 @@ import Link from "next/link";
 import { motion, useMotionValue, useSpring, useTransform, useReducedMotion } from "motion/react";
 import { Orbs } from "./Orbs";
 import { Magnetic } from "./Magnetic";
-import { ArrowRight, Award, Mail } from "lucide-react";
+import { ArrowRight, Award, MessageCircleMore } from "lucide-react";
 import { site } from "@/lib/site";
 import { Counter } from "./Counter";
 import { WhatsAppIcon } from "./SocialIcons";
@@ -61,7 +61,7 @@ export function Hero() {
       <div className="container-x relative grid items-center gap-14 lg:grid-cols-[1.08fr_1fr] lg:gap-8">
         {/* copy */}
         <div className="sd-hero-copy relative z-10">
-          <h1 className="font-display text-[3.1rem] font-medium leading-[0.98] sm:text-7xl lg:text-[5.2rem] xl:text-[5.8rem]">
+          <h1 className="font-display text-[3.1rem] font-medium !leading-[1.02] !tracking-[-0.005em] sm:text-7xl lg:text-[5.2rem] xl:text-[5.8rem]">
             {words.map((w, i) => (
               <span key={w.t} className="block overflow-clip pb-[0.14em]">
                 <span
@@ -78,7 +78,7 @@ export function Hero() {
             style={{ ["--rise-from" as string]: "16px", animationDelay: "0.35s" }}
             className="animate-rise mt-7 max-w-xl text-lg leading-relaxed text-muted sm:text-xl"
           >
-            Research-driven PR, media relations and digital marketing that helps brands <strong className="font-semibold text-ink">evolve, promote and protect</strong> their reputation, from the UAE to every market that matters.
+            Research-driven PR, media relations and digital marketing that helps brands evolve, promote and protect their reputation, from the UAE to every market that matters.
           </p>
 
           <div
@@ -92,7 +92,7 @@ export function Hero() {
             </Magnetic>
             <Magnetic strength={0.2}>
               <Link href="/contact" className="btn-ghost !px-7 !py-4 text-base">
-                <Mail className="h-4 w-4" /> Contact ALISA PR
+                <MessageCircleMore className="h-5 w-5" /> Contact ALISA PR
               </Link>
             </Magnetic>
           </div>
@@ -100,20 +100,20 @@ export function Hero() {
           <a
             href={site.whatsapp} target="_blank" rel="noopener"
             style={{ animationDelay: "0.6s" }}
-            className="animate-fade-in mt-5 inline-flex items-center gap-2 text-[15px] font-semibold text-ink/80 hover:text-ink"
+            className="animate-fade-in group mt-5 inline-flex items-center gap-2 text-[15px] text-muted hover:text-ink"
           >
-            <WhatsAppIcon className="h-[18px] w-[18px] text-[#25D366]" /> Chat on WhatsApp
+            <WhatsAppIcon className="h-5 w-5 text-[#25D366]" /> <span>Prefer WhatsApp? <span className="font-semibold text-ink/85 underline decoration-ink/35 underline-offset-4 group-hover:decoration-ink">Chat on WhatsApp</span></span>
           </a>
 
           <dl
             style={{ animationDelay: "0.7s" }}
-            className="animate-fade-in mt-12 grid max-w-xl grid-cols-3 gap-6 border-t border-ink/10 pt-8"
+            className="animate-fade-in mt-10 grid max-w-xl grid-cols-3 gap-4 border-t border-ink/10 pt-7 sm:flex sm:gap-0 sm:divide-x sm:divide-ink/15 sm:max-w-none sm:border-0 sm:pt-0"
           >
             {site.stats.slice(0, 3).map((s) => (
-              <div key={s.label}>
+              <div key={s.label} className="flex flex-col gap-1.5 sm:flex-row sm:items-center sm:shrink-0 sm:gap-3 sm:px-5 sm:first:pl-0 sm:last:pr-0 lg:shrink lg:flex-col lg:items-start lg:gap-1.5 xl:shrink-0 xl:flex-row xl:items-center xl:gap-3">
                 <dt className="sr-only">{s.label}</dt>
-                <dd className="font-display text-4xl font-medium sm:text-5xl"><Counter to={s.value} suffix={s.suffix} /></dd>
-                <p className="mt-1 text-[13px] leading-snug text-muted sm:text-sm">{s.label}</p>
+                <dd className="font-display text-4xl font-medium leading-none"><Counter to={s.value} suffix={s.suffix} /></dd>
+                <p className={`text-[13px] leading-snug text-muted ${s.label.length > 20 ? "sm:w-[8.6rem] lg:w-auto xl:w-[8.6rem]" : "sm:w-[4.8rem]"}`}>{s.label}</p>
               </div>
             ))}
           </dl>
@@ -158,7 +158,7 @@ export function Hero() {
             </Float>
 
             {/* markets */}
-            <Float mx={mx} my={my} depth={22} delay={0.7} className="-left-[22%] top-[14%] hidden sm:block">
+            <Float mx={mx} my={my} depth={22} delay={0.7} className="-left-[22%] top-[14%] hidden sm:block lg:max-xl:hidden">
               <div className="glass w-64 p-4 pb-5">
                 <p className="text-center text-[10px] font-semibold tracking-[0.2em] uppercase text-orange-deep">Reaching audiences in</p>
                 <div className="mt-3.5 grid grid-cols-3 gap-2">
@@ -170,7 +170,7 @@ export function Hero() {
             </Float>
 
             {/* award */}
-            <Float mx={mx} my={my} depth={28} delay={0.85} className="-right-[16%] top-[4%] hidden md:block">
+            <Float mx={mx} my={my} depth={28} delay={0.85} className="-right-[16%] top-[4%] hidden md:block lg:max-xl:hidden">
               <div className="glass flex w-60 items-start gap-3 p-4">
                 <span className="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-peach-soft text-orange"><Award className="h-5 w-5" /></span>
                 <div>

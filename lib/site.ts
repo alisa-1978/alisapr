@@ -23,7 +23,7 @@ export const site = {
     x: "https://x.com/alisaprme",
   },
   stats: [
-    { value: 20, suffix: "+", label: "years of PR & Marketing experience" },
+    { value: 20, suffix: "+", label: "years of PR and Marketing experience" },
     { value: 100, suffix: "+", label: "brands represented" },
     { value: 21, suffix: "+", label: "industry sectors" },
     { value: 2017, suffix: "", label: "ALISA PR established", plain: true },

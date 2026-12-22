@@ -6,7 +6,6 @@ export function Orbs() {
     <div aria-hidden className="pointer-events-none absolute inset-0 overflow-clip">
       <span style={d(-160)} className={`${sphere} sd-page-y right-[46%] top-[18%] hidden h-10 w-10 lg:block`} />
       <span style={d(-60)} className={`${sphere} sd-page-y right-[45%] bottom-[22%] hidden h-14 w-14 opacity-90 lg:block`} />
-      <span style={d(-240)} className={`${sphere} sd-page-y left-[44%] bottom-[8%] hidden h-6 w-6 lg:block`} />
       <span style={d(-60)} className="sd-page-y absolute right-[38%] top-[8%] hidden h-24 w-24 rounded-full border border-orange/25 lg:block"><span className="block h-full w-full rounded-full [transform:rotateX(65deg)]" /></span>
     </div>
   );
