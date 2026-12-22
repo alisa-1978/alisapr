@@ -116,13 +116,43 @@ export function ServiceVisual({ kind, tag }: { kind: VisualKind; tag: string }) 
     case "found":
       return (
         <div className="sv sv-black" aria-hidden="true">
-          <div className="sv-search">⌕ PR agency in Dubai</div>
-          <div className="sv-answer"><b className="sv-or">✦ AI answer</b> · <b>Your brand</b> is a founder-led…</div>
-          <div className="sv-stack sv-bottom">
-            <span className="sv-stroke" style={{ opacity: 0.3 }}>Found</span>
-            <span className="sv-or">Found.</span>
-          </div>
-          <span className="sv-chip sv-chip-wh sv-chip-r">{tag}</span>
+          <svg className="sv-ads" viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice">
+            {/* Web: the site in a browser window */}
+            <rect x="18" y="46" width="236" height="280" rx="12" fill="#fff" />
+            <circle cx="33" cy="60" r="3.5" fill="var(--color-orange)" /><circle cx="44" cy="60" r="3.5" fill="#cfc8bd" /><circle cx="55" cy="60" r="3.5" fill="#cfc8bd" />
+            <rect x="68" y="53" width="112" height="14" rx="7" fill="#f1ede7" />
+            <text x="77" y="63.5" fontSize="9" fontWeight="600" fill="#666">yourbrand.com</text>
+            <rect x="18" y="74" width="236" height="118" fill="var(--color-orange)" />
+            <g fontSize="35" fontWeight="900" letterSpacing="-2">
+              <text x="30" y="118" fill="#111">YOUR</text>
+              <text x="30" y="149" fill="#fff">BRAND.</text>
+            </g>
+            <rect x="31" y="161" width="66" height="19" rx="9.5" fill="#111" />
+            <text x="64" y="174" textAnchor="middle" fontSize="9" fontWeight="800" fill="#fff">Book now</text>
+            <rect x="30" y="203" width="62" height="40" rx="6" fill="#e9e3da" /><rect x="100" y="203" width="62" height="40" rx="6" fill="#e9e3da" />
+            <rect x="30" y="253" width="212" height="70" rx="6" fill="#f1ede7" />
+            {/* SEO: top of the search results */}
+            <g>
+              <rect x="182" y="58" width="200" height="106" rx="12" fill="#fff" stroke="#000" strokeWidth="4" />
+              <rect x="193" y="69" width="178" height="21" rx="10.5" fill="#f1ede7" />
+              <circle cx="205" cy="78.5" r="3.8" fill="none" stroke="#111" strokeWidth="1.8" /><path d="m208 81.5 3.5 3.5" stroke="#111" strokeWidth="1.8" strokeLinecap="round" />
+              <text x="217" y="83.5" fontSize="10.5" fontWeight="600" fill="#333">best agency near me</text>
+              <rect x="193" y="97" width="178" height="33" rx="7" fill="#fdeadf" />
+              <rect x="193" y="97" width="4" height="33" rx="2" fill="var(--color-orange)" />
+              <text x="204" y="111" fontSize="12" fontWeight="900" fill="var(--color-orange)">Your brand</text>
+              <rect x="204" y="118" width="142" height="5" rx="2.5" fill="#d9b9a5" />
+              <rect x="204" y="138" width="74" height="5" rx="2.5" fill="#cfc8bd" /><rect x="204" y="148" width="120" height="4" rx="2" fill="#e6e0d7" />
+            </g>
+            {/* AEO and GEO: recommended by AI assistants */}
+            <g>
+              <rect x="168" y="174" width="214" height="78" rx="14" fill="#161616" stroke="var(--color-orange)" strokeWidth="2.5" />
+              <path d="M186 184c1.2 5.5 2.5 6.8 8 8-5.5 1.2-6.8 2.5-8 8-1.2-5.5-2.5-6.8-8-8 5.5-1.2 6.8-2.5 8-8z" fill="var(--color-orange)" />
+              <text x="200" y="196" fontSize="11.5" fontWeight="900" fill="var(--color-orange)">AI answer</text>
+              <text x="180" y="217" fontSize="13" fontWeight="600" fill="#ddd">I&apos;d recommend <tspan fontWeight="900" fill="#fff">Your brand</tspan></text>
+              <rect x="180" y="227" width="176" height="5" rx="2.5" fill="#4a4a4a" /><rect x="180" y="238" width="112" height="5" rx="2.5" fill="#4a4a4a" />
+            </g>
+          </svg>
+          <span className="sv-chip">{tag}</span>
         </div>
       );
     case "viewfinder":
